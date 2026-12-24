@@ -3,10 +3,10 @@
  * Navigation menus for the Build4U header and footer.
  *
  * The links are managed in Appearance > Menus. Each location below is a menu slot:
- *   primary            Header menu. Top-level items with children become the Services dropdown,
+ *   primary            Header menu. Top-level items with children become the Solutions dropdown,
  *                      and the same menu feeds the mobile drawer. The item description (Description
  *                      field, shown in Screen Options) is the small line under each service.
- *   footer-services    Footer column "Services".
+ *   footer-services    Footer column "Solutions".
  *   footer-company     Footer column "Company".
  *   footer-resources   Footer column "Resources".
  *   footer-legal       Footer bottom links (Privacy Policy, Terms, WhatsApp).
@@ -28,7 +28,7 @@ function build4u_register_menus() {
 	register_nav_menus(
 		array(
 			'primary'          => __( 'Header menu (Build4U)', 'build4u' ),
-			'footer-services'  => __( 'Footer: Services column (Build4U)', 'build4u' ),
+			'footer-services'  => __( 'Footer: Solutions column (Build4U)', 'build4u' ),
 			'footer-company'   => __( 'Footer: Company column (Build4U)', 'build4u' ),
 			'footer-resources' => __( 'Footer: Resources column (Build4U)', 'build4u' ),
 			'footer-legal'     => __( 'Footer: bottom links (Build4U)', 'build4u' ),
@@ -65,7 +65,6 @@ function build4u_menu_node( $title, $url, $desc = '', $children = array() ) {
  */
 function build4u_menu_fallback( $location ) {
 	$services = array(
-		build4u_menu_node( 'CRM4U', '/services/crm4u/', 'Every Lead in One Pipeline' ),
 		build4u_menu_node( 'Website4U', '/services/website4u/', 'Fast, Secure, Connected Websites' ),
 		build4u_menu_node( 'SEO4U', '/services/seo4u/', 'Rank on Real Search Behaviour' ),
 		build4u_menu_node( 'WhatsApp4U', '/services/whatsapp4u/', 'Conversations That Convert' ),
@@ -75,7 +74,7 @@ function build4u_menu_fallback( $location ) {
 
 	$fallbacks = array(
 		'primary'          => array(
-			build4u_menu_node( 'Services', '/services/', '', $services ),
+			build4u_menu_node( 'Solutions', '/solutions/', '', $services ),
 			build4u_menu_node( 'Solutions', '/solutions/' ),
 			build4u_menu_node( 'Case Studies', '/case-studies/' ),
 			build4u_menu_node( 'Pricing', '/pricing/' ),
@@ -84,7 +83,6 @@ function build4u_menu_fallback( $location ) {
 			build4u_menu_node( 'Contact us', '/contact/' ),
 		),
 		'footer-services'  => array(
-			build4u_menu_node( 'CRM4U', '/services/crm4u/' ),
 			build4u_menu_node( 'Website4U', '/services/website4u/' ),
 			build4u_menu_node( 'SEO4U', '/services/seo4u/' ),
 			build4u_menu_node( 'WhatsApp4U', '/services/whatsapp4u/' ),
@@ -241,13 +239,13 @@ function build4u_navigation_icon( $name, $size = 24, $class = '' ) {
 }
 
 /**
- * The service slug, when a menu link points to one of the six core services.
+ * The solution slug, when a menu link points to one of the five core solutions.
  *
  * @param string $url Service URL.
  * @return string
  */
 function build4u_service_slug( $url ) {
-	foreach ( array( 'crm4u', 'website4u', 'seo4u', 'whatsapp4u', 'smo4u', 'marketing4u' ) as $slug ) {
+	foreach ( array( 'website4u', 'seo4u', 'whatsapp4u', 'smo4u', 'marketing4u' ) as $slug ) {
 		if ( false !== strpos( $url, '/' . $slug . '/' ) || false !== strpos( $url, '/' . $slug ) ) {
 			return $slug;
 		}
@@ -263,7 +261,6 @@ function build4u_service_slug( $url ) {
  */
 function build4u_desktop_service_description( $child ) {
 	$desktop = array(
-		'crm4u' => 'Smart CRM Solutions for Your Business',
 		'website4u' => 'Modern, Fast & Responsive Websites',
 		'seo4u' => 'Rank Higher, Get More Traffic',
 		'whatsapp4u' => 'Automate Conversations and Engage Customers',
@@ -271,7 +268,6 @@ function build4u_desktop_service_description( $child ) {
 		'marketing4u' => 'Data-Driven Digital Marketing',
 	);
 	$fallback = array(
-		'crm4u' => 'Every Lead in One Pipeline',
 		'website4u' => 'Fast, Secure, Connected Websites',
 		'seo4u' => 'Rank on Real Search Behaviour',
 		'whatsapp4u' => 'Conversations That Convert',
@@ -294,7 +290,6 @@ function build4u_desktop_service_description( $child ) {
  */
 function build4u_desktop_description_markup( $description ) {
 	$lines = array(
-		'Smart CRM Solutions for Your Business' => array( 'Smart CRM Solutions for', 'Your Business' ),
 		'Modern, Fast & Responsive Websites' => array( 'Modern, Fast & Responsive', 'Websites' ),
 		'Automate Conversations and Engage Customers' => array( 'Automate Conversations', 'and Engage Customers' ),
 	);
@@ -312,7 +307,6 @@ function build4u_desktop_description_markup( $description ) {
  */
 function build4u_service_icon( $url ) {
 	$map = array(
-		'crm4u'       => 'users',
 		'website4u'   => 'globe',
 		'seo4u'       => 'search',
 		'whatsapp4u'  => 'whatsapp',
@@ -382,7 +376,7 @@ function build4u_render_desktop_panels() {
 		echo '<a href="' . esc_url( $item['url'] ) . '" class="mega-cta mega-explore">Explore Our Services ' . build4u_navigation_icon( 'arrow', 19 ) . '</a>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 		echo '<svg class="mega-wave mega-wave-left" viewBox="0 0 370 115" preserveAspectRatio="none" aria-hidden="true" focusable="false"><defs><linearGradient id="mega-left-wave" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08baf0"/><stop offset="1" stop-color="#8edcff"/></linearGradient></defs><path d="M0 35C55 42 100 78 145 100c65 30 145 18 225 15v28H0Z" fill="#89dfff" opacity=".68"/><path d="M0 42C45 48 80 70 120 90c65 32 155 25 250 25v28H0Z" fill="url(#mega-left-wave)"/></svg>';
 		echo '</div><div class="mega-grid">';
-		$solid = array( 'crm4u' => 'code', 'website4u' => 'globe-solid', 'seo4u' => 'search-solid', 'whatsapp4u' => 'whatsapp-solid', 'smo4u' => 'share-solid', 'marketing4u' => 'chart' );
+		$solid = array( 'website4u' => 'globe-solid', 'seo4u' => 'search-solid', 'whatsapp4u' => 'whatsapp-solid', 'smo4u' => 'share-solid', 'marketing4u' => 'chart' );
 		foreach ( $item['children'] as $child ) {
 			$slug = build4u_service_slug( $child['url'] );
 			$icon = isset( $solid[ $slug ] ) ? $solid[ $slug ] : build4u_service_icon( $child['url'] );

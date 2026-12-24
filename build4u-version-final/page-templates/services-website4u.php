@@ -5,7 +5,7 @@
  */
 defined( 'ABSPATH' ) || exit;
 build4u_use_page( 'services-website4u' );
-get_header();
+get_header;
 ?>
 <main id="main" class="b4u-final-content">
 <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><defs><symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
@@ -47,15 +47,11 @@ get_header();
 <section class="tech-hero" aria-labelledby="tech-title">
     <div class="container tech-hero-grid">
       <div class="tech-hero-copy">
-        <span class="eyebrow eyebrow--light reveal">PROFESSIONAL WEBSITE DEVELOPMENT SERVICES</span>
-        <h1 class="tech-title reveal" id="tech-title" style="--delay:60ms"><span>Powerful Website Development</span><span>That Helps Your Business</span><span class="gradient">Grow.</span></h1>
-        <p class="reveal" style="--delay:120ms">Build a modern, responsive, and SEO-friendly website with professional website development services. Website4U creates custom digital experiences that strengthen your online presence, engage visitors, and help generate valuable business enquiries.</p>
+        <span class="eyebrow eyebrow--light reveal">WEBSITE DEVELOPMENT</span>
+        <h1 class="tech-title reveal" id="tech-title" style="--delay:60ms"><span>Websites Built</span><span>for Business</span><span class="gradient">Growth.</span></h1>
+        <p class="reveal" style="--delay:120ms">Fast, mobile-first websites that explain what you do, earn trust quickly and make it easy for the right customers to contact you.</p>
         <div class="tech-hero-actions reveal" style="--delay:180ms"><a class="btn btn-primary" href="#contact">Build My Website <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a><a class="btn btn-outline-light" href="#connected">Explore Website Solutions <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a></div>
-        <ul class="tech-hero-points reveal" style="--delay:240ms">
-        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Custom Web Development</li>
-        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Responsive Design</li>
-        <li><svg aria-hidden="true"><use href="#i-check"/></svg>SEO-Friendly Websites</li>
-        </ul>
+        <ul class="tech-hero-points reveal" style="--delay:240ms"><li><svg aria-hidden="true"><use href="#i-check"/></svg>Business &amp; corporate websites</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Landing pages &amp; e-commerce</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>SEO-ready architecture</li></ul>
       </div>
 
       <div class="tech-stage reveal" id="dashboard" style="--delay:140ms" aria-label="Illustrative Website development console">
@@ -115,12 +111,12 @@ get_header();
     </figure>
 
     <div class="w4u-split-copy reveal" style="--delay:80ms">
-      <span class="eyebrow">01 · WEBSITES DESIGNED FOR BUSINESS GROWTH</span>
-      <h2 class="section-title" id="split-craft-title">Build professional websites that attract, engage, <span class="text-gradient">and convert.</span></h2>
-      <p class="section-copy">Your website is often the first interaction customers have with your business. We combine modern UI/UX design, advanced development techniques, and industry best practices to create websites that look professional and work smoothly.</p>
+      <span class="eyebrow">01 · BUILD YOUR DIGITAL FOUNDATION</span>
+      <h2 class="section-title" id="split-craft-title">Professional websites that attract visitors <span class="text-gradient">and convert them into enquiries.</span></h2>
+      <p class="section-copy">Your website is often the first interaction a customer has with your business. We build it mobile-first, with clear calls to action and WhatsApp entry points on every important page.</p>
       <div class="w4u-split-points">
-        <div class="w4u-split-point w4u-tilt"><strong>User-Friendly Website Design</strong><p>Create intuitive layouts, clear navigation, and engaging website experiences that help visitors explore your services easily.</p></div>
-        <div class="w4u-split-point w4u-tilt"><strong>Conversion-Focused Development</strong><p>Turn website visits into business opportunities with strategic calls to action, enquiry forms, and customer-focused content.</p></div>
+        <div class="w4u-split-point w4u-tilt"><strong>Business &amp; corporate websites</strong><p>Explain what you do clearly, earn trust quickly and make it easy for the right customers to contact you.</p></div>
+        <div class="w4u-split-point w4u-tilt"><strong>Landing pages &amp; e-commerce</strong><p>Focused pages for campaigns, and online stores with organised catalogues and supported payment integrations.</p></div>
       </div>
       <a class="btn btn-secondary" href="#contact" style="margin-top:24px">Explore Website Solutions <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
     </div>
@@ -407,12 +403,12 @@ get_header();
 <section class="w4u-section w4u-split w4u-split--reverse" id="split-scale" aria-labelledby="split-scale-title">
   <div class="container w4u-split-grid">
     <div class="w4u-split-copy reveal">
-      <span class="eyebrow">03 · ADVANCED CUSTOM WEBSITE SOLUTIONS</span>
-      <h2 class="section-title" id="split-scale-title">Clean code, modern design, <span class="text-gradient">and powerful business functionality.</span></h2>
-      <p class="section-copy">We develop custom websites that combine professional design, responsive layouts, and advanced functionality. Every website is built around your business needs, helping you create a stronger and more effective digital presence.</p>
+      <span class="eyebrow">03 · WHAT'S INCLUDED</span>
+      <h2 class="section-title" id="split-scale-title">Everything a business website needs, <span class="text-gradient">nothing it does not.</span></h2>
+      <p class="section-copy">Every build is scoped to your business — from a landing page to a full e-commerce store — and handed over with the pages, forms and integrations you actually agreed.</p>
       <div class="w4u-split-points">
-        <div class="w4u-split-point w4u-tilt"><strong>Custom Website Development</strong><p>Get a website tailored to your business requirements, brand identity, and customer expectations.</p></div>
-        <div class="w4u-split-point w4u-tilt"><strong>Future-Ready Website Architecture</strong><p>Build flexible website structures that support new features, integrations, and future improvements.</p></div>
+        <div class="w4u-split-point w4u-tilt"><strong>Scoped to your business</strong><p>Business websites, corporate websites, landing pages, e-commerce and redesigns — chosen for your goals, not a fixed package.</p></div>
+        <div class="w4u-split-point w4u-tilt"><strong>Built to be found and maintained</strong><p>SEO-ready architecture, analytics integration, website maintenance and domain &amp; hosting guidance after launch.</p></div>
       </div>
       <a class="btn btn-secondary" href="#contact" style="margin-top:24px">Plan Your Website <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
     </div>
@@ -436,10 +432,10 @@ get_header();
   <div class="container">
     <header class="w4u-head reveal">
       <div>
-        <span class="eyebrow">04 · ADVANCED WEBSITE DEVELOPMENT FEATURES</span>
-        <h2 class="section-title" id="bento-title">Five powerful features. <span class="text-gradient">One professional business website.</span></h2>
+        <span class="eyebrow">04 · WHAT'S INCLUDED</span>
+        <h2 class="section-title" id="bento-title">Twelve inclusions. <span class="text-gradient">One working website.</span></h2>
       </div>
-      <p class="section-copy">Combine essential website capabilities for a professional digital experience.</p>
+      <p class="section-copy">Every Website4U build draws from the same agreed list of inclusions.</p>
     </header>
 
     <div class="w4u-bento-grid reveal" style="--delay:80ms" data-spot-group>
@@ -449,9 +445,9 @@ get_header();
             <span class="w4u-bento-ico"><svg aria-hidden="true"><use href="#i-web"/></svg></span>
             <span class="w4u-bento-kicker">01 · Connected Feature</span><span class="w4u-bento-pill">Connected</span>
           </div>
-          <h3>Responsive Web Design</h3>
-          <p>Deliver seamless browsing experiences across smartphones, tablets, and desktops.</p>
-          <div class="w4u-bento-vitals" aria-hidden="true"><div class="w4u-bvital"><div class="w4u-bvital-head"><span>Responsive Web Design</span><strong>✓</strong></div><i class="w4u-bvital-bar"><b style="--bw:94%"></b></i><small>Seamless across devices.</small></div><div class="w4u-bvital"><div class="w4u-bvital-head"><span>SEO-Friendly Development</span><strong>✓</strong></div><i class="w4u-bvital-bar w4u-bvital-bar--cyan"><b style="--bw:96%"></b></i><small>Structured for search engines.</small></div><div class="w4u-bvital"><div class="w4u-bvital-head"><span>CRM Integration</span><strong>✓</strong></div><i class="w4u-bvital-bar"><b style="--bw:100%"></b></i><small>Connect enquiries with your CRM.</small></div></div><div class="w4u-bento-tags"><span>Performance Optimization</span><span>Secure Enquiry Forms</span></div>
+          <h3>Business &amp; corporate websites</h3>
+          <p>Professional websites that explain what you do and earn trust quickly.</p>
+          <div class="w4u-bento-vitals" aria-hidden="true"><div class="w4u-bvital"><div class="w4u-bvital-head"><span>Responsive Web Design</span><strong>✓</strong></div><i class="w4u-bvital-bar"><b style="--bw:94%"></b></i><small>Seamless across devices.</small></div><div class="w4u-bvital"><div class="w4u-bvital-head"><span>SEO-Friendly Development</span><strong>✓</strong></div><i class="w4u-bvital-bar w4u-bvital-bar--cyan"><b style="--bw:96%"></b></i><small>Structured for search engines.</small></div><div class="w4u-bvital"><div class="w4u-bvital-head"><span>WhatsApp Integration</span><strong>✓</strong></div><i class="w4u-bvital-bar"><b style="--bw:100%"></b></i><small>Connect enquiries with WhatsApp.</small></div></div><div class="w4u-bento-tags"><span>Performance Optimization</span><span>Secure Enquiry Forms</span></div>
         </div>
       </article>
 
@@ -461,8 +457,8 @@ get_header();
             <span class="w4u-bento-ico"><svg aria-hidden="true"><use href="#i-seo"/></svg></span>
             <span class="w4u-bento-kicker">02 · Connected Feature</span>
           </div>
-          <h3>SEO-Friendly Development</h3>
-          <p>Improve search accessibility through structured content, semantic HTML, and technical best practices.</p>
+          <h3>Landing pages</h3>
+          <p>Focused pages that communicate your offer clearly and support lead generation.</p>
           <div class="w4u-bento-ledger" aria-hidden="true"><div><span>SEO-Friendly Development</span><strong>✓ Included</strong></div><div><span>Improve search accessibility through structured content, semantic HTML, and technical best practices.</span><strong>✓</strong></div></div>
         </div>
       </article>
@@ -473,9 +469,9 @@ get_header();
             <span class="w4u-bento-ico"><svg aria-hidden="true"><use href="#i-users"/></svg></span>
             <span class="w4u-bento-kicker">03 · Connected Feature</span>
           </div>
-          <h3>CRM Integration</h3>
-          <p>Connect website enquiries directly with supported customer relationship management systems.</p>
-          <div class="w4u-bento-ledger" aria-hidden="true"><div><span>CRM Integration</span><strong>✓ Included</strong></div><div><span>Connect website enquiries directly with supported customer relationship management systems.</span><strong>✓</strong></div></div>
+          <h3>E-commerce websites</h3>
+          <p>Online stores with organised catalogues, shopping flows and supported payments.</p>
+          <div class="w4u-bento-ledger" aria-hidden="true"><div><span>WhatsApp Integration</span><strong>✓ Included</strong></div><div><span>Lead-generation forms and WhatsApp integration so enquiries reach you directly.</span><strong>✓</strong></div></div>
         </div>
       </article>
 
@@ -485,8 +481,8 @@ get_header();
             <span class="w4u-bento-ico"><svg aria-hidden="true"><use href="#i-bolt"/></svg></span>
             <span class="w4u-bento-kicker">04 · Connected Feature</span>
           </div>
-          <h3>Performance Optimization</h3>
-          <p>Improve loading efficiency through optimized images, scripts, and website resources.</p>
+          <h3>Mobile-responsive &amp; performance</h3>
+          <p>Mobile-first layouts and performance optimisation for fast pages on phones.</p>
           <div class="w4u-bento-ledger" aria-hidden="true"><div><span>Performance Optimization</span><strong>✓ Included</strong></div><div><span>Improve loading efficiency through optimized images, scripts, and website resources.</span><strong>✓</strong></div></div>
         </div>
       </article>
@@ -497,9 +493,9 @@ get_header();
             <span class="w4u-bento-ico"><svg aria-hidden="true"><use href="#i-shield"/></svg></span>
             <span class="w4u-bento-kicker">05 · Connected Feature</span>
           </div>
-          <h3>Secure Enquiry Forms</h3>
-          <p>Capture customer information using appropriate validation and secure data handling.</p>
-          <div class="w4u-bento-payload" aria-hidden="true"><code>responsive_web_design: true</code><code>seo_friendly_development: true</code><code>crm_integration: true</code><code>secure_enquiry_forms: true</code></div>
+          <h3>Lead forms &amp; WhatsApp</h3>
+          <p>Lead-generation forms and WhatsApp integration so enquiries reach you directly.</p>
+          <div class="w4u-bento-payload" aria-hidden="true"><code>responsive_web_design: true</code><code>seo_friendly_development: true</code><code>whatsapp_integration: true</code><code>secure_enquiry_forms: true</code></div>
         </div>
       </article>
     </div>
@@ -508,237 +504,26 @@ get_header();
 
 <!-- ==========================================================================
      SECTION 05: Case Studies & Deployments — 10-Card Infinite 3D Cover Flow (#case-studies)
-     ========================================================================== -->
-<section class="w4u-section w4u-cases" id="case-studies" aria-labelledby="cases-title">
+     ========================================================================== --><section class="w4u-section w4u-cases" id="case-studies" aria-labelledby="cases-title">
   <div class="container">
     <header class="w4u-head reveal">
       <div>
-        <span class="eyebrow">05 · Case Studies &amp; Deployments</span>
-        <h2 class="section-title" id="cases-title">Professional Website Solutions <span class="text-gradient">Websites built for better business growth.</span></h2>
+        <span class="eyebrow">05 · Case Studies</span>
+        <h2 class="section-title" id="cases-title">Verified results <span class="text-gradient">only.</span></h2>
       </div>
-      <p class="section-copy">Explore modern website solutions designed for different business requirements.</p>
+      <p class="section-copy">We publish case studies with client approval and verified numbers. Until then, we would rather show you real work in your assessment than an illustrative one here.</p>
     </header>
 
-    <div class="w4u-cases-grid reveal" style="--delay:80ms" data-coverflow="cases">
-      <article class="w4u-case-card w4u-tilt">
-        <div class="w4u-case-media">
-          <span class="w4u-case-num">01 / 10</span>
-          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/website4u-case-1.jpg' ) ); ?>" width="800" height="500" alt="Business Website Development case visual" loading="eager" decoding="async">
-        </div>
-        <div class="w4u-case-body">
-          <span class="w4u-kicker">PROFESSIONAL WEBSITE DEVELOPMENT SOLUTIONS</span>
-          <h3>Business Website Development</h3>
-          <p>Create professional business websites that showcase your services, strengthen credibility, and encourage customer enquiries.</p>
-          <div class="w4u-case-tags">
-            <span>Custom Web Development</span>
-            <span>Responsive Design</span>
-            <span>SEO-Friendly Websites</span>
-          </div>
-          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
-          <div class="w4u-case-drawer" hidden>
-            <p><strong>Challenge:</strong> Your website is often the first interaction customers have with your business. We combine modern UI/UX design, advanced development techniques, and industry best practices to create websites that look professional and work smoothly.<br><strong>Solution:</strong> Create professional business websites that showcase your services, strengthen credibility, and encourage customer enquiries.</p>
-          </div>
-        </div>
-      </article>
-      <article class="w4u-case-card w4u-tilt">
-        <div class="w4u-case-media">
-          <span class="w4u-case-num">02 / 10</span>
-          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/website4u-case-2.jpg' ) ); ?>" width="800" height="500" alt="E-commerce Website Development case visual" loading="eager" decoding="async">
-        </div>
-        <div class="w4u-case-body">
-          <span class="w4u-kicker">PROFESSIONAL WEBSITE DEVELOPMENT SOLUTIONS</span>
-          <h3>E-commerce Website Development</h3>
-          <p>Build modern online stores with organized product catalogs, user-friendly shopping experiences, and supported payment integrations.</p>
-          <div class="w4u-case-tags">
-            <span>Custom Web Development</span>
-            <span>Responsive Design</span>
-            <span>SEO-Friendly Websites</span>
-          </div>
-          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
-          <div class="w4u-case-drawer" hidden>
-            <p><strong>Challenge:</strong> Your website is often the first interaction customers have with your business. We combine modern UI/UX design, advanced development techniques, and industry best practices to create websites that look professional and work smoothly.<br><strong>Solution:</strong> Build modern online stores with organized product catalogs, user-friendly shopping experiences, and supported payment integrations.</p>
-          </div>
-        </div>
-      </article>
-      <article class="w4u-case-card w4u-tilt">
-        <div class="w4u-case-media">
-          <span class="w4u-case-num">03 / 10</span>
-          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/website4u-case-3.jpg' ) ); ?>" width="800" height="500" alt="Landing Page Development case visual" loading="eager" decoding="async">
-        </div>
-        <div class="w4u-case-body">
-          <span class="w4u-kicker">PROFESSIONAL WEBSITE DEVELOPMENT SOLUTIONS</span>
-          <h3>Landing Page Development</h3>
-          <p>Create high-converting landing pages designed to communicate your offerings clearly and support lead generation campaigns.</p>
-          <div class="w4u-case-tags">
-            <span>Custom Web Development</span>
-            <span>Responsive Design</span>
-            <span>SEO-Friendly Websites</span>
-          </div>
-          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
-          <div class="w4u-case-drawer" hidden>
-            <p><strong>Challenge:</strong> Your website is often the first interaction customers have with your business. We combine modern UI/UX design, advanced development techniques, and industry best practices to create websites that look professional and work smoothly.<br><strong>Solution:</strong> Create high-converting landing pages designed to communicate your offerings clearly and support lead generation campaigns.</p>
-          </div>
-        </div>
-      </article>
-      <article class="w4u-case-card w4u-tilt">
-        <div class="w4u-case-media">
-          <span class="w4u-case-num">04 / 10</span>
-          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/website4u-case-4.svg' ) ); ?>" width="800" height="500" alt="Mobile-First Design case visual" loading="eager" decoding="async">
-        </div>
-        <div class="w4u-case-body">
-          <span class="w4u-kicker">RESPONSIVE WEBSITE DESIGN &amp; OPTIMIZATION</span>
-          <h3>Mobile-First Design</h3>
-          <p>Responsive layouts that adapt to different devices and screen sizes.</p>
-          <div class="w4u-case-tags">
-            <span>Custom Web Development</span>
-            <span>Responsive Design</span>
-            <span>SEO-Friendly Websites</span>
-          </div>
-          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
-          <div class="w4u-case-drawer" hidden>
-            <p><strong>Challenge:</strong> Your website is often the first interaction customers have with your business. We combine modern UI/UX design, advanced development techniques, and industry best practices to create websites that look professional and work smoothly.<br><strong>Solution:</strong> Responsive layouts that adapt to different devices and screen sizes.</p>
-          </div>
-        </div>
-      </article>
-      <article class="w4u-case-card w4u-tilt">
-        <div class="w4u-case-media">
-          <span class="w4u-case-num">05 / 10</span>
-          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/website4u-case-5.svg' ) ); ?>" width="800" height="500" alt="Fast Website Performance case visual" loading="eager" decoding="async">
-        </div>
-        <div class="w4u-case-body">
-          <span class="w4u-kicker">RESPONSIVE WEBSITE DESIGN &amp; OPTIMIZATION</span>
-          <h3>Fast Website Performance</h3>
-          <p>Optimized website resources and development practices that support efficient loading.</p>
-          <div class="w4u-case-tags">
-            <span>Custom Web Development</span>
-            <span>Responsive Design</span>
-            <span>SEO-Friendly Websites</span>
-          </div>
-          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
-          <div class="w4u-case-drawer" hidden>
-            <p><strong>Challenge:</strong> Your website is often the first interaction customers have with your business. We combine modern UI/UX design, advanced development techniques, and industry best practices to create websites that look professional and work smoothly.<br><strong>Solution:</strong> Optimized website resources and development practices that support efficient loading.</p>
-          </div>
-        </div>
-      </article>
-      <article class="w4u-case-card w4u-tilt">
-        <div class="w4u-case-media">
-          <span class="w4u-case-num">06 / 10</span>
-          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/website4u-case-6.svg' ) ); ?>" width="800" height="500" alt="SEO-Ready Architecture case visual" loading="eager" decoding="async">
-        </div>
-        <div class="w4u-case-body">
-          <span class="w4u-kicker">RESPONSIVE WEBSITE DESIGN &amp; OPTIMIZATION</span>
-          <h3>SEO-Ready Architecture</h3>
-          <p>Clean navigation, structured headings, and accessible website content.</p>
-          <div class="w4u-case-tags">
-            <span>Custom Web Development</span>
-            <span>Responsive Design</span>
-            <span>SEO-Friendly Websites</span>
-          </div>
-          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
-          <div class="w4u-case-drawer" hidden>
-            <p><strong>Challenge:</strong> Your website is often the first interaction customers have with your business. We combine modern UI/UX design, advanced development techniques, and industry best practices to create websites that look professional and work smoothly.<br><strong>Solution:</strong> Clean navigation, structured headings, and accessible website content.</p>
-          </div>
-        </div>
-      </article>
-      <article class="w4u-case-card w4u-tilt">
-        <div class="w4u-case-media">
-          <span class="w4u-case-num">07 / 10</span>
-          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/website4u-case-7.svg' ) ); ?>" width="800" height="500" alt="Professional website development designed for business growth case visual" loading="eager" decoding="async">
-        </div>
-        <div class="w4u-case-body">
-          <span class="w4u-kicker">WHY CHOOSE WEBSITE4U</span>
-          <h3>Professional website development designed for business growth.</h3>
-          <p>Website4U combines modern website design, advanced development, and business-focused functionality to create websites that support your online goals.</p>
-          <div class="w4u-case-tags">
-            <span>Custom Web Development</span>
-            <span>Responsive Design</span>
-            <span>SEO-Friendly Websites</span>
-          </div>
-          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
-          <div class="w4u-case-drawer" hidden>
-            <p><strong>Challenge:</strong> Your website is often the first interaction customers have with your business. We combine modern UI/UX design, advanced development techniques, and industry best practices to create websites that look professional and work smoothly.<br><strong>Solution:</strong> Website4U combines modern website design, advanced development, and business-focused functionality to create websites that support your online goals.</p>
-          </div>
-        </div>
-      </article>
-      <article class="w4u-case-card w4u-tilt">
-        <div class="w4u-case-media">
-          <span class="w4u-case-num">08 / 10</span>
-          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/website4u-case-8.svg' ) ); ?>" width="800" height="500" alt="SEO-Friendly Websites case visual" loading="eager" decoding="async">
-        </div>
-        <div class="w4u-case-body">
-          <span class="w4u-kicker">WHY CHOOSE WEBSITE4U</span>
-          <h3>SEO-Friendly Websites</h3>
-          <p>Develop websites using search engine optimization best practices.</p>
-          <div class="w4u-case-tags">
-            <span>Custom Web Development</span>
-            <span>Responsive Design</span>
-            <span>SEO-Friendly Websites</span>
-          </div>
-          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
-          <div class="w4u-case-drawer" hidden>
-            <p><strong>Challenge:</strong> Your website is often the first interaction customers have with your business. We combine modern UI/UX design, advanced development techniques, and industry best practices to create websites that look professional and work smoothly.<br><strong>Solution:</strong> Develop websites using search engine optimization best practices.</p>
-          </div>
-        </div>
-      </article>
-      <article class="w4u-case-card w4u-tilt">
-        <div class="w4u-case-media">
-          <span class="w4u-case-num">09 / 10</span>
-          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/website4u-case-9.svg' ) ); ?>" width="800" height="500" alt="Custom Business Solutions case visual" loading="eager" decoding="async">
-        </div>
-        <div class="w4u-case-body">
-          <span class="w4u-kicker">WHY CHOOSE WEBSITE4U</span>
-          <h3>Custom Business Solutions</h3>
-          <p>Build functionality based on your specific requirements.</p>
-          <div class="w4u-case-tags">
-            <span>Custom Web Development</span>
-            <span>Responsive Design</span>
-            <span>SEO-Friendly Websites</span>
-          </div>
-          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
-          <div class="w4u-case-drawer" hidden>
-            <p><strong>Challenge:</strong> Your website is often the first interaction customers have with your business. We combine modern UI/UX design, advanced development techniques, and industry best practices to create websites that look professional and work smoothly.<br><strong>Solution:</strong> Build functionality based on your specific requirements.</p>
-          </div>
-        </div>
-      </article>
-      <article class="w4u-case-card w4u-tilt">
-        <div class="w4u-case-media">
-          <span class="w4u-case-num">10 / 10</span>
-          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/website4u-case-10.svg' ) ); ?>" width="800" height="500" alt="Connected Digital Experience case visual" loading="eager" decoding="async">
-        </div>
-        <div class="w4u-case-body">
-          <span class="w4u-kicker">WHY CHOOSE WEBSITE4U</span>
-          <h3>Connected Digital Experience</h3>
-          <p>Integrate enquiry forms, CRM systems, and supported business tools.</p>
-          <div class="w4u-case-tags">
-            <span>Custom Web Development</span>
-            <span>Responsive Design</span>
-            <span>SEO-Friendly Websites</span>
-          </div>
-          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
-          <div class="w4u-case-drawer" hidden>
-            <p><strong>Challenge:</strong> Your website is often the first interaction customers have with your business. We combine modern UI/UX design, advanced development techniques, and industry best practices to create websites that look professional and work smoothly.<br><strong>Solution:</strong> Integrate enquiry forms, CRM systems, and supported business tools.</p>
-          </div>
-        </div>
-      </article>
-    </div>
-
-    <div class="w4u-cf-bar" data-cf-bar="cases" aria-label="Case studies slider controls">
-      <div class="w4u-cf-controls">
-        <button class="w4u-cf-nav" type="button" data-cf-prev aria-label="Previous case study"><svg aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
-        <span class="w4u-cf-count" data-cf-count>01 / 10</span>
-        <div class="w4u-cf-dots" data-cf-dots></div>
-        <button class="w4u-cf-nav w4u-cf-nav--next" type="button" data-cf-next aria-label="Next case study"><svg aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+    <div class="w4u-cases-placeholder reveal" style="--delay:80ms">
+      <span class="w4u-cases-placeholder-badge"><svg aria-hidden="true"><use href="#i-shield"/></svg>No published case studies yet</span>
+      <p>Every result shown here has to be approved by the client and backed by verified numbers before it appears. Ask for the free digital presence assessment and we will walk you through comparable Website4U work for your industry.</p>
+      <div class="w4u-cases-placeholder-actions">
+        <a class="btn btn-primary" href="#contact">Request the assessment <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+        <a class="btn btn-secondary" href="https://wa.me/917007607191?text=Hello%20Build4U%20team%2C%20I%27d%20like%20to%20see%20verified%20Website4U%20results." target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Chat on WhatsApp</a>
       </div>
-      <span class="w4u-cf-swipe" aria-hidden="true"><i></i>Drag, swipe or click any side card to browse all 10 deployments</span>
-    </div>
-
-    <div class="w4u-cases-footer reveal" style="--delay:120ms">
-      <a class="btn btn-primary" href="#contact">Explore Website Solutions <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
     </div>
   </div>
-</section>
-
-<!-- ==========================================================================
+</section><!-- ==========================================================================
      SECTION 06: Craft & Standards (#device-lab)
      ========================================================================== -->
 <section class="w4u-section w4u-standards" id="device-lab" aria-labelledby="standards-title">
@@ -746,52 +531,40 @@ get_header();
     <header class="w4u-head w4u-head--dark reveal">
       <div>
         <span class="eyebrow eyebrow--light">06 · Craft &amp; Standards</span>
-        <h2 class="section-title section-title--light" id="standards-title">Built for better mobile performance, speed, <span class="w4u-cyan-grad">and usability.</span></h2>
+        <h2 class="section-title section-title--light" id="standards-title">Mobile-first, fast, <span class="w4u-cyan-grad">and search-ready.</span></h2>
       </div>
-      <p class="section-copy">Deliver a smooth browsing experience with advanced responsive design and performance best practices.</p>
+      <p class="section-copy">Our technology approach is mobile-first, fast, secure and integration-ready, using official platforms and maintainable tools.</p>
     </header>
 
     <div class="w4u-standards-grid reveal" style="--delay:80ms">
       <article class="w4u-std-card w4u-tilt" data-std-card>
         <div class="w4u-std-top">
-          <span class="w4u-std-num">01 · MOBILE-FIRST DESIGN</span>
+          <span class="w4u-std-num">01 · MOBILE-FIRST</span>
           <button class="w4u-std-toggle" type="button" aria-expanded="false" data-std-btn>View standard</button>
         </div>
         <h3>Mobile-First Design</h3>
-        <p class="w4u-std-summary">Responsive layouts that adapt to different devices and screen sizes.</p>
-        <ul class="w4u-std-list" hidden>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Deliver seamless browsing experiences across smartphones, tablets, and desktops.</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Improve search accessibility through structured content, semantic HTML, and technical best practices.</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Connect website enquiries directly with supported customer relationship management systems.</li>
-        </ul>
+        <p class="w4u-std-summary">Websites that work properly on the phones your customers actually use.</p>
+        <ul class="w4u-std-list" hidden><li><svg aria-hidden="true"><use href="#i-check"/></svg>Mobile-responsive development on every build</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Layouts tested on small screens first</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Clear calls to action on every important page</li></ul>
       </article>
 
       <article class="w4u-std-card w4u-tilt" data-std-card>
         <div class="w4u-std-top">
-          <span class="w4u-std-num">02 · FAST PERFORMANCE</span>
+          <span class="w4u-std-num">02 · FAST &amp; SECURE</span>
           <button class="w4u-std-toggle" type="button" aria-expanded="false" data-std-btn>View standard</button>
         </div>
-        <h3>Fast Website Performance</h3>
-        <p class="w4u-std-summary">Optimized website resources and development practices that support efficient loading.</p>
-        <ul class="w4u-std-list" hidden>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Deliver seamless browsing experiences across smartphones, tablets, and desktops.</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Improve search accessibility through structured content, semantic HTML, and technical best practices.</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Connect website enquiries directly with supported customer relationship management systems.</li>
-        </ul>
+        <h3>Performance &amp; Security</h3>
+        <p class="w4u-std-summary">Lean pages and secure enquiry handling, without unnecessary plugins.</p>
+        <ul class="w4u-std-list" hidden><li><svg aria-hidden="true"><use href="#i-check"/></svg>Performance optimisation on images and scripts</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Secure enquiry forms with validation</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Maintainable tools instead of plugin bloat</li></ul>
       </article>
 
       <article class="w4u-std-card w4u-tilt" data-std-card>
         <div class="w4u-std-top">
-          <span class="w4u-std-num">03 · SEO ARCHITECTURE</span>
+          <span class="w4u-std-num">03 · SEARCH-READY</span>
           <button class="w4u-std-toggle" type="button" aria-expanded="false" data-std-btn>View standard</button>
         </div>
         <h3>SEO-Ready Architecture</h3>
-        <p class="w4u-std-summary">Clean navigation, structured headings, and accessible website content.</p>
-        <ul class="w4u-std-list" hidden>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Deliver seamless browsing experiences across smartphones, tablets, and desktops.</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Improve search accessibility through structured content, semantic HTML, and technical best practices.</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Connect website enquiries directly with supported customer relationship management systems.</li>
-        </ul>
+        <p class="w4u-std-summary">A structure search engines and AI assistants can read clearly.</p>
+        <ul class="w4u-std-list" hidden><li><svg aria-hidden="true"><use href="#i-check"/></svg>SEO-ready page architecture from day one</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Clean headings and semantic structure</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Analytics integration to track enquiries, not just visits</li></ul>
       </article>
 
     </div>
@@ -805,10 +578,10 @@ get_header();
   <div class="container">
     <header class="w4u-head reveal">
       <div>
-        <span class="eyebrow">07 · Why Choose Website4U</span>
-        <h2 class="section-title" id="hbento-title">Build clean, connected websites <span class="text-gradient">designed for growth.</span></h2>
+        <span class="eyebrow">07 · WHY CHOOSE WEBSITE4U</span>
+        <h2 class="section-title" id="hbento-title">A website that works as a business asset, <span class="text-gradient">not a brochure.</span></h2>
       </div>
-      <p class="section-copy">Professional development combines modern design, powerful features, and clear customer journeys.</p>
+      <p class="section-copy">We start from enquiries, then choose the pages, forms and integrations that move them.</p>
     </header>
 
     <div class="w4u-bento-grid w4u-hbento-grid reveal" style="--delay:80ms" data-spot-group>
@@ -819,8 +592,8 @@ get_header();
             <span class="w4u-bento-ico"><svg aria-hidden="true"><use href="#i-code"/></svg></span>
             <span class="w4u-bento-kicker">01 · Full Ownership</span>
           </div>
-          <h3>Websites That Work for Your Business</h3>
-          <p>Create a professional website with responsive layouts, custom functionality, and connected enquiry forms.</p>
+          <h3>Your website, your domain, your code.</h3>
+          <p>The domain, hosting, website code and analytics accounts stay in your name — no page-builder lock-in, and no dependence on us to keep the site running.</p>
           <div class="w4u-hbento-metrics" aria-hidden="true">
             <div><strong>100%</strong><span>Client-owned repo</span></div><div><strong>14 KB</strong><span>Custom bridge</span></div><div><strong>Zero</strong><span>Vendor lock-in</span></div>
           </div>
@@ -838,10 +611,10 @@ get_header();
         <div class="w4u-bento-inner w4u-hbento-graphic-inner">
           <div class="w4u-hbento-ghead">
             <span class="w4u-hbento-gbadge"><i></i>Live Architecture Blueprint</span>
-            <span class="w4u-hbento-gmeta">Clean WordPress Core → Direct Integrations</span>
+            <span class="w4u-hbento-gmeta">Your Website → Enquiry → Follow-Up</span>
           </div>
           <div class="w4u-hbento-art">
-            <svg viewBox="-12 -6 692 348" role="img" aria-label="Website4U architectural graphic showing desktop and mobile storefront connected through a lean 14 KB WordPress core to Google and AI Schema, Direct UPI and Card Checkout, and CRM plus WhatsApp alerts">
+            <svg viewBox="-12 -6 692 348" role="img" aria-label="Website4U architectural graphic showing desktop and mobile storefront connected through a lean 14 KB WordPress core to Google and AI Schema, Direct UPI and Card Checkout, and WhatsApp follow-up alerts">
               <defs>
                 <linearGradient id="w4uHbCore" x1="278" y1="110" x2="394" y2="226" gradientUnits="userSpaceOnUse">
                   <stop offset="0%" stop-color="#06B6E8"/><stop offset="100%" stop-color="#006D9C"/>
@@ -949,13 +722,13 @@ get_header();
                 <circle cx="448" cy="168" r="3" fill="#34D399"/>
               </g>
 
-              <!-- Node: CRM + WhatsApp -->
+              <!-- Node: WhatsApp Follow-Up -->
               <g>
                 <rect x="448" y="224" width="192" height="74" rx="18" fill="#102545"/>
                 <rect x="463" y="242" width="38" height="38" rx="12" fill="#0F3D2E"/>
                 <use href="#i-whatsapp" x="473" y="252" width="18" height="18" color="#4ADE80"/>
-                <text x="513" y="257" fill="#FFFFFF" font-family="IBM Plex Sans,sans-serif" font-size="12" font-weight="700">CRM + WhatsApp</text>
-                <text x="513" y="275" fill="#86EFAC" font-family="Inter,sans-serif" font-size="10.5">Deal Assigned · 1.2s Ping</text>
+                <text x="513" y="257" fill="#FFFFFF" font-family="IBM Plex Sans,sans-serif" font-size="12" font-weight="700">WhatsApp Follow-Up</text>
+                <text x="513" y="275" fill="#86EFAC" font-family="Inter,sans-serif" font-size="10.5">Enquiry Routed · Instant</text>
                 <circle cx="448" cy="261" r="4.8" fill="#0A1E3A"/>
                 <circle cx="448" cy="261" r="3" fill="#25D366"/>
               </g>
@@ -995,7 +768,7 @@ get_header();
             <span class="w4u-bento-kicker">04 · Launch &amp; Care</span>
           </div>
           <h3>Connected Enquiries</h3>
-          <p>Send customer enquiries to supported CRM systems.</p>
+          <p>Enquiries reach you directly, by email and WhatsApp.</p>
           <div class="w4u-hbento-pill" aria-hidden="true"><span>Admin Video Tour</span><i>→</i><b>Optional Care Plan</b></div>
         </div>
       </article>
@@ -1012,12 +785,12 @@ get_header();
     <aside class="w4u-pfaq-aside reveal">
       <span class="eyebrow">08 · Frequently Asked Questions</span>
       <h2 class="section-title" id="faq-title">Answers <span class="text-gradient">before you build.</span></h2>
-      <p class="section-copy">Build a professional, responsive, and connected website with Website4U.</p>
+      <p class="section-copy">The questions Indian SMEs ask us most about a new business website.</p>
 
       <div class="w4u-pfaq-concierge">
         <div class="w4u-pfaq-status"><i></i>Website4U desk online</div>
-        <strong>Your website deserves more than a beautiful design. Build a powerful digital business asset.</strong>
-        <p>Create a professional, SEO-friendly, and responsive website with advanced development solutions designed to support your business growth.</p>
+        <strong>Not sure whether to start with the website or the audit?</strong>
+        <p>Ask for the free digital presence assessment. We review your current website, enquiries and search visibility, then tell you what to fix first — including when a smaller first step makes more sense.</p>
         <div class="w4u-pfaq-actions">
           <a class="btn btn-primary" href="#contact">Build My Website <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
           <a class="btn btn-secondary" href="https://wa.me/917007607191?text=Hello%20Build4U%20team%2C%20I%27d%20like%20to%20discuss%20a%20Website4U%20project." target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Chat on WhatsApp</a>
@@ -1030,13 +803,13 @@ get_header();
         <h3>
           <button class="faq-q w4u-pfaq-q" type="button" aria-expanded="true" aria-controls="website-faq-answer-1">
             <span class="w4u-pfaq-num">01</span>
-            <span class="w4u-pfaq-question">What are professional website development services?</span>
+            <span class="w4u-pfaq-question">How long does a business website take?</span>
             <span class="w4u-pfaq-orb" aria-hidden="true"><svg class="icon"><use href="#i-chevron-down"/></svg></span>
           </button>
         </h3>
         <div class="faq-a w4u-pfaq-a" id="website-faq-answer-1" aria-hidden="false">
           <div>
-            <p>Professional website development includes planning, UI/UX design, frontend and backend development, responsive layouts, testing, and website launch.</p>
+            <p>It depends on scope. A landing page moves faster than a full e-commerce build. We agree the milestones before starting, so you know what happens in each week rather than waiting for a surprise.</p>
           </div>
         </div>
       </article>
@@ -1045,13 +818,13 @@ get_header();
         <h3>
           <button class="faq-q w4u-pfaq-q" type="button" aria-expanded="false" aria-controls="website-faq-answer-2">
             <span class="w4u-pfaq-num">02</span>
-            <span class="w4u-pfaq-question">What makes a business website effective?</span>
+            <span class="w4u-pfaq-question">Will my website work on mobile phones?</span>
             <span class="w4u-pfaq-orb" aria-hidden="true"><svg class="icon"><use href="#i-chevron-down"/></svg></span>
           </button>
         </h3>
         <div class="faq-a w4u-pfaq-a" id="website-faq-answer-2" aria-hidden="true" inert>
           <div>
-            <p>The best business websites combine clear navigation, relevant content, responsive design, fast loading, and effective calls to action.</p>
+            <p>Yes. Every build is mobile-first: layouts are designed for small screens first and then expanded, so the site works properly on the phones your customers actually use.</p>
           </div>
         </div>
       </article>
@@ -1060,13 +833,13 @@ get_header();
         <h3>
           <button class="faq-q w4u-pfaq-q" type="button" aria-expanded="false" aria-controls="website-faq-answer-3">
             <span class="w4u-pfaq-num">03</span>
-            <span class="w4u-pfaq-question">Does Website4U develop SEO-friendly websites?</span>
+            <span class="w4u-pfaq-question">Can you redesign my existing website?</span>
             <span class="w4u-pfaq-orb" aria-hidden="true"><svg class="icon"><use href="#i-chevron-down"/></svg></span>
           </button>
         </h3>
         <div class="faq-a w4u-pfaq-a" id="website-faq-answer-3" aria-hidden="true" inert>
           <div>
-            <p>Yes. We follow technical SEO best practices, including structured headings, semantic HTML, responsive design, and performance optimization.</p>
+            <p>Yes. We can redesign an existing site, keeping the content and search equity that already works while improving structure, speed and the path to an enquiry.</p>
           </div>
         </div>
       </article>
@@ -1075,13 +848,13 @@ get_header();
         <h3>
           <button class="faq-q w4u-pfaq-q" type="button" aria-expanded="false" aria-controls="website-faq-answer-4">
             <span class="w4u-pfaq-num">04</span>
-            <span class="w4u-pfaq-question">Can Website4U build a custom website?</span>
+            <span class="w4u-pfaq-question">Is the website ready for SEO?</span>
             <span class="w4u-pfaq-orb" aria-hidden="true"><svg class="icon"><use href="#i-chevron-down"/></svg></span>
           </button>
         </h3>
         <div class="faq-a w4u-pfaq-a" id="website-faq-answer-4" aria-hidden="true" inert>
           <div>
-            <p>Yes. We develop custom websites based on your business requirements, preferred features, and design expectations.</p>
+            <p>Yes. Websites are built with SEO-ready architecture — clean headings, semantic structure and fast pages — so SEO4U has a sound foundation to work from.</p>
           </div>
         </div>
       </article>
@@ -1090,13 +863,13 @@ get_header();
         <h3>
           <button class="faq-q w4u-pfaq-q" type="button" aria-expanded="false" aria-controls="website-faq-answer-5">
             <span class="w4u-pfaq-num">05</span>
-            <span class="w4u-pfaq-question">Can my website connect with CRM software?</span>
+            <span class="w4u-pfaq-question">Do you arrange domain and hosting?</span>
             <span class="w4u-pfaq-orb" aria-hidden="true"><svg class="icon"><use href="#i-chevron-down"/></svg></span>
           </button>
         </h3>
         <div class="faq-a w4u-pfaq-a" id="website-faq-answer-5" aria-hidden="true" inert>
           <div>
-            <p>Yes. Compatible CRM platforms can be integrated with website forms to automate enquiry capture and lead management.</p>
+            <p>We guide you through domain and hosting so the accounts stay in your name. You own the domain, the hosting and the website code.</p>
           </div>
         </div>
       </article>
@@ -1105,13 +878,13 @@ get_header();
         <h3>
           <button class="faq-q w4u-pfaq-q" type="button" aria-expanded="false" aria-controls="website-faq-answer-6">
             <span class="w4u-pfaq-num">06</span>
-            <span class="w4u-pfaq-question">Can you redesign my existing website?</span>
+            <span class="w4u-pfaq-question">Who writes the website content?</span>
             <span class="w4u-pfaq-orb" aria-hidden="true"><svg class="icon"><use href="#i-chevron-down"/></svg></span>
           </button>
         </h3>
         <div class="faq-a w4u-pfaq-a" id="website-faq-answer-6" aria-hidden="true" inert>
           <div>
-            <p>Yes. Website redesign can improve your existing site's appearance, responsiveness, navigation, and functionality.</p>
+            <p>Content writing is an optional add-on. If you provide the material, we structure and edit it around your services and the enquiries you want.</p>
           </div>
         </div>
       </article>
@@ -1137,4 +910,4 @@ get_header();
   </div>
 </section>
 </main>
-<?php get_footer(); ?>
+<?php get_footer; ?>

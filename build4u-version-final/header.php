@@ -70,7 +70,7 @@ ob_start();
 <div id="root">
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="topbar">
-    <span class="pulse" aria-hidden="true"></span><span><strong>Free CRM &amp; website assessment</strong> for SMEs, MSMEs and startups.</span><a href="<?php echo esc_url( home_url( '/contact/' ) ); ?>">Get yours →</a>
+    <span class="pulse" aria-hidden="true"></span><span><strong>Free digital presence assessment</strong> for SMEs, MSMEs and startups.</span><a href="<?php echo esc_url( home_url( '/contact/' ) ); ?>">Get yours →</a>
   </div>
   <header class="site-header">
     <div class="container nav-inner">

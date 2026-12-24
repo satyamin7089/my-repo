@@ -97,7 +97,7 @@ get_header();
             <span class="w4u-bento-kicker">Phone</span>
           </div>
           <h3>+91 70076 07191</h3>
-          <p>Call us to discuss your website, CRM or marketing project.</p>
+          <p>Call us to discuss your website, WhatsApp, search, social or email project.</p>
           <div class="w4u-bento-tags"><a href="tel:+917007607191">Call now</a></div>
         </div>
       </article>
@@ -163,10 +163,10 @@ get_header();
             <label for="ctu-service">I am interested in <i>*</i></label>
             <select id="ctu-service" name="service" required>
               <option value="">Choose a service…</option>
-              <option>CRM4U — CRM Integration</option>
+              
               <option>Website4U — Website Development</option>
               <option>SEO4U — Search Optimization</option>
-              <option>WhatsApp4U — WhatsApp Business CRM</option>
+              <option>WhatsApp4U — WhatsApp Business API</option>
               <option>SMO4U — Social Media Optimization</option>
               <option>Marketing4U — Digital Marketing</option>
               <option>General enquiry</option>
@@ -191,7 +191,7 @@ get_header();
             <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Your business name and what you do.</span></li>
             <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Your existing website details, if you have one.</span></li>
             <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Your goals — more enquiries, better follow-up, higher rankings.</span></li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Any CRM or tools you already use.</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Any tools you already use.</span></li>
           </ul>
         </div>
         <div class="ctu-side-card">
@@ -217,14 +217,12 @@ get_header();
         <span class="eyebrow">03 · Not sure where to start?</span>
         <h2 class="section-title" id="choose-title">One service, or <span class="text-gradient">the full system.</span></h2>
       </div>
-      <p class="section-copy">Every service works on its own — and together they feed one CRM4U pipeline.</p>
+      <p class="section-copy">Start with one solution or combine them. Each is built to work with the others.</p>
     </header>
     <div class="w4u-bento-grid reveal" style="--delay:80ms" data-spot-group>
       <article class="w4u-bento-card w4u-bento-span-4 w4u-spot">
         <div class="w4u-bento-inner">
-          <div class="w4u-bento-top"><span class="w4u-bento-ico"><svg aria-hidden="true"><use href="#i-chart"/></svg></span><span class="w4u-bento-kicker">CRM Integration</span></div>
-          <h3>CRM4U</h3><p>Connect your website and sales workflows. Custom CRM integration, automated lead capture and sales automation.</p>
-          <div class="w4u-bento-tags"><a href="/services/crm4u/">Explore CRM4U</a></div>
+          
         </div>
       </article>
       <article class="w4u-bento-card w4u-bento-span-4 w4u-spot">
@@ -244,7 +242,7 @@ get_header();
       <article class="w4u-bento-card w4u-bento-span-4 w4u-spot">
         <div class="w4u-bento-inner">
           <div class="w4u-bento-top"><span class="w4u-bento-ico"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg></span><span class="w4u-bento-kicker">Conversations</span></div>
-          <h3>WhatsApp4U</h3><p>Official WhatsApp Business API — shared inboxes, approved templates and sales management.</p>
+          <h3>WhatsApp4U</h3><p>Connect customer enquiries, sales, notifications and support through the WhatsApp Business Platform.</p>
           <div class="w4u-bento-tags"><a href="/services/whatsapp4u/">Explore WhatsApp4U</a></div>
         </div>
       </article>
@@ -258,7 +256,7 @@ get_header();
       <article class="w4u-bento-card w4u-bento-span-4 w4u-spot">
         <div class="w4u-bento-inner">
           <div class="w4u-bento-top"><span class="w4u-bento-ico"><svg aria-hidden="true"><use href="#i-mail"/></svg></span><span class="w4u-bento-kicker">Marketing</span></div>
-          <h3>Marketing4U</h3><p>Digital marketing, performance campaigns, lead generation and automation.</p>
+          <h3>Marketing4U</h3><p>Use targeted and automated email communication to engage prospects and existing customers.</p>
           <div class="w4u-bento-tags"><a href="/services/marketing4u/">Explore Marketing4U</a></div>
         </div>
       </article>
@@ -310,7 +308,7 @@ get_header();
         </h3>
         <div class="faq-a w4u-pfaq-a" id="ctu-faq-answer-2" aria-hidden="true" inert>
           <div>
-            <p>Your business requirements, existing website details, and your goals. That is enough for us to review your needs and discuss suitable website, CRM or marketing solutions.</p>
+            <p>Your business requirements, existing website details, and your goals. That is enough for us to review your needs and discuss suitable website, WhatsApp, search, social or email solutions.</p>
           </div>
         </div>
       </article>

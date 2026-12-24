@@ -20,7 +20,7 @@ ob_start();
       <div class="footer-brand">
         <a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="logo footer-logo" aria-label="Build4U home"><?php echo build4u_brand_logo(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></a>
         <p class="footer-about">
-          We provide the CRM solution and connect it to your website, then build the website, search visibility, WhatsApp, social presence and follow-up that feed it.
+          Build4U.in is owned by ASRSBot Technology. We combine technology and marketing under one roof — websites, WhatsApp Business Platform, search visibility, social presence and email marketing for Indian SMEs.
         </p>
         <ul class="footer-contact">
           <li>
@@ -34,9 +34,9 @@ ob_start();
           </li>
         </ul>
       </div>
-      <nav aria-label="Services (footer)">
+      <nav aria-label="Solutions (footer)">
         <h3 class="footer-h">
-          Services
+          Solutions
         </h3>
         <?php build4u_render_footer_menu( 'footer-services' ); ?></nav>
       <nav aria-label="Company (footer)">
@@ -54,7 +54,7 @@ ob_start();
           Newsletter
         </h3>
         <p class="footer-about">
-          Practical notes on CRM, websites, search behaviour and automation.
+          Practical notes on websites, search behaviour, WhatsApp and email marketing.
         </p>
         <form class="news-form">
           <label for="news-email" class="sr-only">Email address</label><input id="news-email" name="news-email" type="email" required="" placeholder="Your email" autoComplete="email"/><button type="submit" class="btn btn-primary btn-sm">Join</button>
@@ -83,7 +83,7 @@ ob_start();
       Connect with Build4U
     </h3>
     <p class="ctx">
-      Inquiring regarding: <!-- -->. We connect via WhatsApp within minutes.
+      Tell us what you need. We connect via WhatsApp within minutes.
     </p>
     <form>
       <div class="field">
@@ -93,7 +93,7 @@ ob_start();
         <label for="cphone">WhatsApp phone number</label><input id="cphone" type="tel" required="" placeholder="+91 98765 43210" value=""/>
       </div>
       <div class="field">
-        <label for="cservice">Primary objective</label><select id="cservice"><option selected="">Not sure yet</option><option>CRM4U – CRM Solution &amp; Integration</option><option>Website4U – Website Development</option><option>SEO4U – Search Engine Optimisation</option><option>WhatsApp4U – WhatsApp Business API</option><option>SMO4U – Social Media Optimisation</option><option>Marketing4U – Email Marketing</option></select>
+        <label for="cservice">Which solution are you interested in?</label><select id="cservice"><option selected="">Not sure yet</option><option>Website4U – Website Development</option><option>SEO4U – Search Engine Optimisation</option><option>WhatsApp4U – WhatsApp Business API</option><option>SMO4U – Social Media Optimisation</option><option>Marketing4U – Email Marketing</option></select>
       </div>
       <button type="submit" class="btn btn-primary btn-block btn-whatsapp">Start live WhatsApp chat <?php echo build4u_whatsapp_icon( 16 ); ?></button>
     </form>
