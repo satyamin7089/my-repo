@@ -232,23 +232,51 @@ get_header();
         <div class="service-actions"><a class="btn btn-primary" href="#contact">Build My Website <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a><a class="btn btn-secondary" href="<?php echo esc_url( home_url( '/services/website4u/' ) ); ?>">Explore Website4U <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a><a class="btn btn-ghost" href="<?php echo esc_url( home_url( '/knowledge-hub/' ) ); ?>?solution=website4u"><svg aria-hidden="true"><use href="#i-layers"/></svg> Knowledge Hub</a><a class="btn btn-ghost" href="<?php echo esc_url( home_url( '/faq/' ) ); ?>?tab=website4u"><svg aria-hidden="true"><use href="#i-message"/></svg> FAQs</a></div>
       </div>
       <div class="service-visual reveal" style="--delay:100ms">
-        <div class="b4u-fd b4u-fd--web" role="img" aria-label="Website4U website development process: Discovery, UX, Design, Development, Testing, Launch and Optimisation">
-          <div class="b4u-fd-head">
-            <span class="b4u-fd-kicker"><svg aria-hidden="true"><use href="#i-web"/></svg> Website development process</span>
-            <strong>Seven stages, agreed before we start.</strong>
-          </div>
-          <ol class="b4u-fd-rail">
-            <li><b>01</b><span>Discovery</span></li>
-            <li><b>02</b><span>UX</span></li>
-            <li><b>03</b><span>Design</span></li>
-            <li><b>04</b><span>Development</span></li>
-            <li><b>05</b><span>Testing</span></li>
-            <li><b>06</b><span>Launch</span></li>
-            <li><b>07</b><span>Optimisation</span></li>
-          </ol>
-          <div class="b4u-fd-foot"><span>Milestones agreed up front</span><em>7 stages</em></div>
-        </div>
+        <div class="b4u-diag b4u-diag-web" role="img" aria-label="Website4U live browser architecture blueprint showing a mobile-first layout, a native enquiry form, and a fast page score">
+          <div class="b4u-dweb-browser">
+            <div class="b4u-dweb-chrome">
+              <span class="b4u-dweb-dots"><i></i><i></i><i></i></span>
+              <span class="b4u-dweb-url"><svg aria-hidden="true"><use href="#i-shield"/></svg>yourbusiness.in</span>
+              <span class="b4u-dweb-vitals"><i></i>99 Vitals</span>
             </div>
+            <div class="b4u-dweb-stage">
+              <div class="b4u-dweb-hero">
+                <span class="b4u-dweb-kicker">Mobile-First Web Core</span>
+                <strong>Clear value that turns visits into enquiries.</strong>
+                <p>Lean custom code · 4G-optimised media · Schema-ready pages</p>
+                <div class="b4u-dweb-badges">
+                  <span><b>0.8s</b> LCP Speed</span>
+                  <span><b>UPI / Card</b> Direct</span>
+                </div>
+              </div>
+              <div class="b4u-dweb-form">
+                <span class="b4u-dweb-form-head">Native Lead Form</span>
+                <div class="b4u-dweb-field"><small>Name</small><span>Rahul Sharma</span></div>
+                <div class="b4u-dweb-field"><small>WhatsApp</small><span>+91 98765 •••••</span></div>
+                <div class="b4u-dweb-submit"><svg aria-hidden="true"><use href="#i-check"/></svg>Enquiry Captured</div>
+              </div>
+            </div>
+          </div>
+          <div class="b4u-dweb-dock">
+            <div class="b4u-dweb-ring"><strong>99</strong><small>Score</small></div>
+            <div class="b4u-dweb-pipe">
+              <div class="b4u-dweb-pipe-head"><span>Webhook Pipeline</span><em>Synced in 0.8s</em></div>
+              <div class="b4u-dweb-pipe-nodes">
+                <span class="b4u-dweb-node"><i class="b4u-dico"><svg aria-hidden="true"><use href="#i-code"/></svg></i>Form</span>
+                <span class="b4u-dweb-wire"><i></i></span>
+                <span class="b4u-dweb-node b4u-dweb-node--crm"><i class="b4u-dico"><svg aria-hidden="true"><use href="#i-chart"/></svg></i>Enquiry Logged</span>
+                <span class="b4u-dweb-wire"><i></i></span>
+                <span class="b4u-dweb-node b4u-dweb-node--wa"><i class="b4u-dico b4u-dico--wa"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg></i>Sales Alert</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="b4u-dweb-process">
+            <span class="b4u-dweb-process-label">Website development process</span>
+            <ol class="b4u-dweb-process-rail"><li style="--i:1"><b>01</b><span>Discovery</span></li><li style="--i:2"><b>02</b><span>UX</span></li><li style="--i:3"><b>03</b><span>Design</span></li><li style="--i:4"><b>04</b><span>Development</span></li><li style="--i:5"><b>05</b><span>Testing</span></li><li style="--i:6"><b>06</b><span>Launch</span></li><li style="--i:7"><b>07</b><span>Optimisation</span></li></ol>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -276,22 +304,50 @@ get_header();
         <div class="service-actions"><a class="btn btn-primary" href="#contact">Request WhatsApp Consultation <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a><a class="btn btn-secondary" href="<?php echo esc_url( home_url( '/services/whatsapp4u/' ) ); ?>">Explore WhatsApp4U <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a><a class="btn btn-ghost" href="<?php echo esc_url( home_url( '/knowledge-hub/' ) ); ?>?solution=whatsapp4u"><svg aria-hidden="true"><use href="#i-layers"/></svg> Knowledge Hub</a><a class="btn btn-ghost" href="<?php echo esc_url( home_url( '/faq/' ) ); ?>?tab=whatsapp4u"><svg aria-hidden="true"><use href="#i-message"/></svg> FAQs</a></div>
       </div>
       <div class="service-visual reveal" style="--delay:100ms">
-        <div class="b4u-fd b4u-fd--wa" role="img" aria-label="WhatsApp4U example use cases: sales, support, order updates, appointment reminders, lead qualification and customer engagement">
-          <div class="b4u-fd-head">
-            <span class="b4u-fd-kicker"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg> Example use cases</span>
-            <strong>One business number, six everyday jobs.</strong>
-          </div>
-          <ul class="b4u-fd-grid">
-            <li><span class="b4u-fd-ico"><svg aria-hidden="true"><use href="#i-chat"/></svg></span><b>Sales</b><em>Product questions, quotes and order confirmations.</em></li>
-            <li><span class="b4u-fd-ico"><svg aria-hidden="true"><use href="#i-message"/></svg></span><b>Support</b><em>Returns, complaints and after-sales help.</em></li>
-            <li><span class="b4u-fd-ico"><svg aria-hidden="true"><use href="#i-bell"/></svg></span><b>Order updates</b><em>Confirmations and delivery alerts.</em></li>
-            <li><span class="b4u-fd-ico"><svg aria-hidden="true"><use href="#i-phone"/></svg></span><b>Appointment reminders</b><em>Bookings and reminders that reduce no-shows.</em></li>
-            <li><span class="b4u-fd-ico"><svg aria-hidden="true"><use href="#i-user-check"/></svg></span><b>Lead qualification</b><em>Enquiries qualified before they reach your team.</em></li>
-            <li><span class="b4u-fd-ico"><svg aria-hidden="true"><use href="#i-spark"/></svg></span><b>Customer engagement</b><em>Opt-in updates that bring customers back.</em></li>
-          </ul>
-          <div class="b4u-fd-foot"><span>Official WhatsApp Business Platform &middot; approved templates</span><em>Consent only</em></div>
-        </div>
+        <div class="b4u-diag b4u-diag-wa" role="img" aria-label="WhatsApp4U official WhatsApp Business API chat interface with interactive quick-reply buttons and live team inbox routing">
+          <div class="b4u-dwa-top">
+            <span class="b4u-dwa-emblem"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg></span>
+            <div class="b4u-dwa-profile">
+              <strong>Build4U Conversations <i>✓</i></strong>
+              <small>Official WhatsApp Business API · Online</small>
             </div>
+            <span class="b4u-dwa-sla">&lt; 2m reply</span>
+          </div>
+          <div class="b4u-dwa-canvas">
+            <div class="b4u-dwa-bubble b4u-dwa-bubble--in">
+              <p>Hi! We need a business website and organised WhatsApp enquiry handling for our sales team.</p>
+              <time>10:24 AM</time>
+            </div>
+            <div class="b4u-dwa-bubble b4u-dwa-bubble--out">
+              <p>Hello! Your enquiry is logged. Pick an option below and we’ll connect your assigned specialist:</p>
+              <time>10:24 AM ✓✓</time>
+            </div>
+            <div class="b4u-dwa-replies">
+              <span>Book Discovery Call</span>
+              <span>Get Custom Quote</span>
+              <span>Talk to Sales</span>
+            </div>
+          </div>
+          <div class="b4u-dwa-usecases">
+            <span class="b4u-dwa-usecases-label">Example use cases</span>
+            <div class="b4u-dwa-usecases-chips"><span>Sales</span><span>Support</span><span>Order updates</span><span>Appointment reminders</span><span>Lead qualification</span><span>Customer engagement</span></div>
+          </div>
+          <div class="b4u-dwa-routing">
+            <div class="b4u-dwa-route-step">
+              <span class="b4u-dwa-dot"></span>
+              <div><b>Context Captured</b><small>Consent &amp; source tagged</small></div>
+            </div>
+            <div class="b4u-dwa-route-step">
+              <span class="b4u-dwa-dot"></span>
+              <div><b>Owner: Riya (Sales)</b><small>Shared multi-user inbox</small></div>
+            </div>
+            <div class="b4u-dwa-route-step">
+              <span class="b4u-dwa-dot b4u-dwa-dot--crm"></span>
+              <div><b>Enquiry Logged</b><small>Full conversation kept</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -320,23 +376,65 @@ get_header();
         <div class="service-actions"><a class="btn btn-primary" href="#contact">Get My SEO Audit <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a><a class="btn btn-secondary" href="<?php echo esc_url( home_url( '/services/seo4u/' ) ); ?>">Explore SEO4U <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a><a class="btn btn-ghost" href="<?php echo esc_url( home_url( '/knowledge-hub/' ) ); ?>?solution=seo4u"><svg aria-hidden="true"><use href="#i-layers"/></svg> Knowledge Hub</a><a class="btn btn-ghost" href="<?php echo esc_url( home_url( '/faq/' ) ); ?>?tab=seo4u"><svg aria-hidden="true"><use href="#i-message"/></svg> FAQs</a></div>
       </div>
       <div class="service-visual reveal" style="--delay:100ms">
-        <div class="b4u-fd b4u-fd--seo" role="img" aria-label="SEO4U SEO process: audit, opportunity analysis, strategy, implementation, content, measurement and improvement">
-          <div class="b4u-fd-head">
-            <span class="b4u-fd-kicker"><svg aria-hidden="true"><use href="#i-seo"/></svg> SEO process</span>
-            <strong>Research first, then the work that compounds.</strong>
+        <div class="b4u-diag b4u-diag-seo" role="img" aria-label="SEO4U Google search ranking board with centered 1, 2, 3 rank badges, rich schema sitelinks, technical health scorecard, and ascending organic traffic curve">
+          <div class="b4u-dseo-search">
+            <svg aria-hidden="true"><use href="#i-search"/></svg>
+            <span>industrial &amp; business solutions india</span>
+            <em>Buyer Intent</em>
           </div>
-          <ol class="b4u-fd-rail">
-            <li><b>01</b><span>Audit</span></li>
-            <li><b>02</b><span>Opportunity Analysis</span></li>
-            <li><b>03</b><span>Strategy</span></li>
-            <li><b>04</b><span>Implementation</span></li>
-            <li><b>05</b><span>Content</span></li>
-            <li><b>06</b><span>Measurement</span></li>
-            <li><b>07</b><span>Improvement</span></li>
-          </ol>
-          <div class="b4u-fd-foot"><span>Research-based work &mdash; no guaranteed rankings</span><em>7 stages</em></div>
-        </div>
+          <div class="b4u-dseo-serp">
+            <div class="b4u-dseo-row b4u-dseo-row--featured">
+              <span class="b4u-dseo-rank">1</span>
+              <div class="b4u-dseo-copy">
+                <span class="b4u-dseo-cite">yourbusiness.in › services <i>JSON-LD ✓</i></span>
+                <strong>Your Business — Official Solutions &amp; Direct Enquiry</strong>
+                <div class="b4u-dseo-sitelinks"><span>Capabilities</span><span>Case Studies</span><span>Request Quote</span></div>
+              </div>
             </div>
+            <div class="b4u-dseo-row">
+              <span class="b4u-dseo-rank">2</span>
+              <div class="b4u-dseo-copy">
+                <strong>Regional Industry Directory Listing</strong>
+                <small>Generic category directory &amp; basic address</small>
+              </div>
+            </div>
+            <div class="b4u-dseo-row">
+              <span class="b4u-dseo-rank">3</span>
+              <div class="b4u-dseo-copy">
+                <strong>General Supplier Comparison Article</strong>
+                <small>Third-party informational blog guide</small>
+              </div>
+            </div>
+          </div>
+          <div class="b4u-dseo-analytics">
+            <div class="b4u-dseo-health">
+              <span class="b4u-dseo-sub">Technical Foundation</span>
+              <ul>
+                <li><svg aria-hidden="true"><use href="#i-check"/></svg>98/100 Crawl &amp; Vitals</li>
+                <li><svg aria-hidden="true"><use href="#i-check"/></svg>Clean H1–H3 &amp; Schema</li>
+                <li><svg aria-hidden="true"><use href="#i-check"/></svg>Local &amp; AI Search Ready</li>
+              </ul>
+            </div>
+            <div class="b4u-dseo-trend">
+              <div class="b4u-dseo-trend-head"><span>Organic Clicks</span><strong>Compounding</strong></div>
+              <svg viewBox="0 0 180 64" fill="none" aria-hidden="true">
+                <defs>
+                  <linearGradient id="dseoCurveFill" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#155EEA" stop-opacity=".28"/><stop offset="1" stop-color="#155EEA" stop-opacity="0"/></linearGradient>
+                  <linearGradient id="dseoCurveLine" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#155EEA"/><stop offset="1" stop-color="#00B4D8"/></linearGradient>
+                </defs>
+                <path d="M4 54C28 52 42 45 64 42C88 38 104 28 128 21C146 16 160 9 174 6V62H4Z" fill="url(#dseoCurveFill)"/>
+                <path d="M4 54C28 52 42 45 64 42C88 38 104 28 128 21C146 16 160 9 174 6" stroke="url(#dseoCurveLine)" stroke-width="2.8" stroke-linecap="round"/>
+                <circle cx="174" cy="6" r="4.2" fill="#00B4D8" stroke="#FFFFFF" stroke-width="1.8"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="b4u-dseo-process">
+            <span class="b4u-dseo-process-label">SEO process</span>
+            <ol class="b4u-dseo-process-rail"><li style="--i:1"><b>01</b><span>Audit</span></li><li style="--i:2"><b>02</b><span>Opportunity Analysis</span></li><li style="--i:3"><b>03</b><span>Strategy</span></li><li style="--i:4"><b>04</b><span>Implementation</span></li><li style="--i:5"><b>05</b><span>Content</span></li><li style="--i:6"><b>06</b><span>Measurement</span></li><li style="--i:7"><b>07</b><span>Improvement</span></li></ol>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -365,23 +463,59 @@ get_header();
         <div class="service-actions"><a class="btn btn-primary" href="#contact">Improve My Social Presence <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a><a class="btn btn-secondary" href="<?php echo esc_url( home_url( '/services/smo4u/' ) ); ?>">Explore SMO4U <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a><a class="btn btn-ghost" href="<?php echo esc_url( home_url( '/knowledge-hub/' ) ); ?>?solution=smo4u"><svg aria-hidden="true"><use href="#i-layers"/></svg> Knowledge Hub</a><a class="btn btn-ghost" href="<?php echo esc_url( home_url( '/faq/' ) ); ?>?tab=smo4u"><svg aria-hidden="true"><use href="#i-message"/></svg> FAQs</a></div>
       </div>
       <div class="service-visual reveal" style="--delay:100ms">
-        <div class="b4u-fd b4u-fd--smo" role="img" aria-label="SMO4U channels we recommend based on your audience: LinkedIn, Facebook, Instagram and YouTube">
-          <div class="b4u-fd-head">
-            <span class="b4u-fd-kicker"><svg aria-hidden="true"><use href="#i-social"/></svg> Channels we recommend</span>
-            <strong>Based on where your audience spends time.</strong>
+        <div class="b4u-diag b4u-diag-smo" role="img" aria-label="SMO4U social brand studio showing a visual carousel post card, Instagram LinkedIn and Facebook publishing channels, and a weekly content calendar">
+          <div class="b4u-dsmo-bento">
+            <div class="b4u-dsmo-post">
+              <div class="b4u-dsmo-post-head">
+                <span class="b4u-dsmo-avatar"><svg aria-hidden="true"><use href="#i-spark"/></svg></span>
+                <div><strong>Your Brand Studio</strong><small>Carousel · 1 / 4</small></div>
+              </div>
+              <div class="b4u-dsmo-canvas">
+                <span>Brand Pillar · Proof</span>
+                <strong>Consistent story across every channel.</strong>
+              </div>
+              <div class="b4u-dsmo-engage">
+                <span><svg aria-hidden="true"><use href="#i-heart"/></svg>1.4k</span>
+                <span><svg aria-hidden="true"><use href="#i-message"/></svg>184</span>
+                <span><svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg>316 Visits</span>
+              </div>
+            </div>
+            <div class="b4u-dsmo-channels">
+              <div class="b4u-dsmo-ch">
+                <i class="b4u-dico b4u-dico--ig"><svg aria-hidden="true"><use href="#i-instagram"/></svg></i>
+                <div><b>Instagram</b><small>Reels &amp; Carousels</small></div>
+                <em>Active</em>
+              </div>
+              <div class="b4u-dsmo-ch">
+                <i class="b4u-dico b4u-dico--in"><svg aria-hidden="true"><use href="#i-linkedin"/></svg></i>
+                <div><b>LinkedIn</b><small>B2B Authority</small></div>
+                <em>Scheduled</em>
+              </div>
+              <div class="b4u-dsmo-ch">
+                <i class="b4u-dico b4u-dico--fb"><svg aria-hidden="true"><use href="#i-facebook"/></svg></i>
+                <div><b>Facebook</b><small>Community Reach</small></div>
+                <em>Active</em>
+              </div>
+              <div class="b4u-dsmo-ch">
+                <i class="b4u-dico b4u-dico--yt"><svg aria-hidden="true"><use href="#i-play"/></svg></i>
+                <div><b>YouTube</b><small>Long-form &amp; Demos</small></div>
+                <em class="is-planned">Planned</em>
+              </div>
+            </div>
           </div>
-          <ul class="b4u-fd-channels">
-            <li><span class="b4u-fd-ico b4u-fd-ico--in"><svg aria-hidden="true"><use href="#i-linkedin"/></svg></span><b>LinkedIn</b><em>B2B decision-makers</em></li>
-            <li><span class="b4u-fd-ico b4u-fd-ico--fb"><svg aria-hidden="true"><use href="#i-facebook"/></svg></span><b>Facebook</b><em>Community and local reach</em></li>
-            <li><span class="b4u-fd-ico b4u-fd-ico--ig"><svg aria-hidden="true"><use href="#i-instagram"/></svg></span><b>Instagram</b><em>Visual and D2C audiences</em></li>
-            <li><span class="b4u-fd-ico b4u-fd-ico--yt"><svg aria-hidden="true"><use href="#i-play"/></svg></span><b>YouTube</b><em>Demonstration-led purchases</em></li>
-          </ul>
-          <div class="b4u-fd-note">
+          <div class="b4u-dsmo-note">
             <strong>Channel choice</strong>
             <p>We recommend platforms based on where your customers spend time. Not every business needs every channel.</p>
           </div>
-        </div>
+          <div class="b4u-dsmo-cadence">
+            <span class="b4u-dsmo-cal-label">Weekly Cadence</span>
+            <div class="b4u-dsmo-days">
+              <b class="is-on">Mon</b><b>Tue</b><b class="is-on">Wed</b><b>Thu</b><b class="is-on">Fri</b><b class="is-on">Sat</b>
             </div>
+            <span class="b4u-dsmo-outcome">Profile → Website</span>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -410,22 +544,47 @@ get_header();
         <div class="service-actions"><a class="btn btn-primary" href="#contact">Start Email Marketing <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a><a class="btn btn-secondary" href="<?php echo esc_url( home_url( '/services/marketing4u/' ) ); ?>">Explore Marketing4U <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a><a class="btn btn-ghost" href="<?php echo esc_url( home_url( '/knowledge-hub/' ) ); ?>?solution=marketing4u"><svg aria-hidden="true"><use href="#i-layers"/></svg> Knowledge Hub</a><a class="btn btn-ghost" href="<?php echo esc_url( home_url( '/faq/' ) ); ?>?tab=marketing4u"><svg aria-hidden="true"><use href="#i-message"/></svg> FAQs</a></div>
       </div>
       <div class="service-visual reveal" style="--delay:100ms">
-        <div class="b4u-fd b4u-fd--mkt" role="img" aria-label="Marketing4U customer journey: visitor, lead, nurture, opportunity, customer and repeat customer">
-          <div class="b4u-fd-head">
-            <span class="b4u-fd-kicker"><svg aria-hidden="true"><use href="#i-email"/></svg> Customer journey</span>
-            <strong>From first visit to repeat customer.</strong>
+        <div class="b4u-diag b4u-diag-mkt" role="img" aria-label="Marketing4U automated email drip timeline showing Day 0, Day 3, and Day 7 consent-based nurture emails with horizontal delivery, open, and engagement funnel bars">
+          <div class="b4u-dmkt-trigger">
+            <i class="b4u-dico b4u-dico--violet"><svg aria-hidden="true"><use href="#i-users"/></svg></i>
+            <div><strong>Trigger: Segmented Lead / Customer</strong><small>100% Consent-Verified · Unsubscribe Safe</small></div>
+            <span>Auto-Flow</span>
           </div>
-          <ol class="b4u-fd-journey">
-            <li><b>1</b><span class="b4u-fd-jtext"><strong>Visitor</strong><em>Arrives from search, social or a link.</em></span></li>
-            <li><b>2</b><span class="b4u-fd-jtext"><strong>Lead</strong><em>Enquires through a form or WhatsApp.</em></span></li>
-            <li><b>3</b><span class="b4u-fd-jtext"><strong>Nurture</strong><em>Welcome, proof and useful follow-up.</em></span></li>
-            <li><b>4</b><span class="b4u-fd-jtext"><strong>Opportunity</strong><em>A real conversation with a buyer.</em></span></li>
-            <li><b>5</b><span class="b4u-fd-jtext"><strong>Customer</strong><em>First order or engagement.</em></span></li>
-            <li class="is-goal"><b>6</b><span class="b4u-fd-jtext"><strong>Repeat Customer</strong><em>Comes back and buys again.</em></span></li>
-          </ol>
-          <div class="b4u-fd-foot"><span>Consent-based at every stage</span><em>6 stages</em></div>
-        </div>
+          <div class="b4u-dmkt-timeline">
+            <div class="b4u-dmkt-item">
+              <span class="b4u-dmkt-node"><svg aria-hidden="true"><use href="#i-email"/></svg></span>
+              <div class="b4u-dmkt-card">
+                <div class="b4u-dmkt-meta"><b>Day 0 · Instant</b><em>Sent 99.4%</em></div>
+                <strong>Welcome &amp; Capability Overview</strong>
+              </div>
             </div>
+            <div class="b4u-dmkt-item">
+              <span class="b4u-dmkt-node"><svg aria-hidden="true"><use href="#i-mail"/></svg></span>
+              <div class="b4u-dmkt-card">
+                <div class="b4u-dmkt-meta"><b>Day 3 · Case Proof</b><em>Opened 64%</em></div>
+                <strong>Industry Case Study Matched to Interest</strong>
+              </div>
+            </div>
+            <div class="b4u-dmkt-item b4u-dmkt-item--goal">
+              <span class="b4u-dmkt-node"><svg aria-hidden="true"><use href="#i-user-check"/></svg></span>
+              <div class="b4u-dmkt-card">
+                <div class="b4u-dmkt-meta"><b>Day 7 · Conversion</b><em>Follow-Up Logged ✓</em></div>
+                <strong>Consultation Invite &amp; Deal Activity Logged</strong>
+              </div>
+            </div>
+          </div>
+          <div class="b4u-dmkt-funnel">
+            <div class="b4u-dmkt-bar"><span>Delivered</span><i><b style="--w:99%"></b></i><strong>99.4%</strong></div>
+            <div class="b4u-dmkt-bar"><span>Opened</span><i><b style="--w:66%"></b></i><strong>64.2%</strong></div>
+            <div class="b4u-dmkt-bar b4u-dmkt-bar--ok"><span>Follow-Up Sent</span><i><b style="--w:38%"></b></i><strong>28.5%</strong></div>
+          </div>
+
+          <div class="b4u-dmkt-journey">
+            <span class="b4u-dmkt-journey-label">Customer journey</span>
+            <ol class="b4u-dmkt-journey-rail"><li style="--i:1"><b>1</b><span>Visitor</span></li><li style="--i:2"><b>2</b><span>Lead</span></li><li style="--i:3"><b>3</b><span>Nurture</span></li><li style="--i:4"><b>4</b><span>Opportunity</span></li><li style="--i:5"><b>5</b><span>Customer</span></li><li style="--i:6" class="is-goal"><b>6</b><span>Repeat Customer</span></li></ol>
+          </div>
+        </div>
+      </div>
     </div>
     </section>
 </div>
