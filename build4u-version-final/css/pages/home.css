@@ -3339,34 +3339,14 @@ body.admin-bar #main.b4u-final-content{--b4u-wp-admin-offset:32px}
 /* ==========================================================================
    Pillar cards: full-cover link plus FAQ / Knowledge Hub entry points.
    ========================================================================== */
-#main.b4u-final-content .tech-pillar-cover{position:absolute;inset:0;z-index:1;border-radius:inherit;transition:box-shadow .35s var(--ease)}
-#main.b4u-final-content .tech-pillar-cover:focus-visible{outline:2px solid #155eea;outline-offset:-4px;box-shadow:0 0 0 6px rgba(21,94,234,.14)}
-#main.b4u-final-content .tech-pillar>*:not(.tech-pillar-cover){position:relative;z-index:2}
-#main.b4u-final-content .tech-pillar-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-#main.b4u-final-content .tech-pillar-faq,#main.b4u-final-content .tech-pillar-kh{display:inline-flex;align-items:center;gap:7px;padding:9px 14px;border-radius:999px;font-size:.72rem;font-weight:700;letter-spacing:.005em;line-height:1;text-decoration:none;transition:transform .25s var(--ease),box-shadow .25s var(--ease),background .25s var(--ease)}
-#main.b4u-final-content .tech-pillar-faq{color:#155eea;background:linear-gradient(145deg,#ffffff,#eef5ff);box-shadow:0 0 0 1px #dbe7f8,0 10px 20px -16px rgba(23,67,135,.65)}
-#main.b4u-final-content .tech-pillar-faq:hover{transform:translateY(-2px);background:linear-gradient(145deg,#eaf3ff,#dbe9ff);box-shadow:0 0 0 1px #b9d3f7,0 16px 26px -18px rgba(23,67,135,.8)}
-#main.b4u-final-content .tech-pillar-kh{color:#00708f;background:linear-gradient(145deg,#ffffff,#e8f8fb);box-shadow:0 0 0 1px #d3eef5,0 10px 20px -16px rgba(0,150,199,.55)}
-#main.b4u-final-content .tech-pillar-kh:hover{transform:translateY(-2px);background:linear-gradient(145deg,#e4f8fd,#d3f1f9);box-shadow:0 0 0 1px #a9e2ef,0 16px 26px -18px rgba(0,150,199,.7)}
-#main.b4u-final-content .tech-pillar--green .tech-pillar-faq{color:#0f9d6b;box-shadow:0 0 0 1px #cfeee1,0 10px 20px -16px rgba(18,169,113,.6)}
-#main.b4u-final-content .tech-pillar--violet .tech-pillar-faq{color:#6d4aff;box-shadow:0 0 0 1px #ded6ff,0 10px 20px -16px rgba(109,74,255,.55)}
-
-/* ==========================================================================
-   Service details: five solutions as tabs.
-   ========================================================================== */
-#main.b4u-final-content .b4u-tabbar{display:flex;flex-wrap:wrap;gap:8px;margin-top:34px;padding:9px;border-radius:22px;background:rgba(255,255,255,.74);box-shadow:0 0 0 1px rgba(11,22,38,.06),0 26px 54px -42px rgba(23,67,135,.65);backdrop-filter:blur(16px)}
-#main.b4u-final-content .b4u-tab{display:flex;flex:1 1 148px;flex-direction:column;gap:2px;min-width:132px;padding:12px 16px;border:0;border-radius:15px;background:transparent;color:#6b7f99;text-align:left;cursor:pointer;transition:background .25s var(--ease),box-shadow .25s var(--ease),transform .25s var(--ease)}
-#main.b4u-final-content .b4u-tab b{font-family:'IBM Plex Sans',sans-serif;font-size:.92rem;font-weight:600;color:#0b1626;letter-spacing:-.01em}
-#main.b4u-final-content .b4u-tab span{font-size:.67rem;font-weight:600;letter-spacing:.02em;color:#8195ae}
-#main.b4u-final-content .b4u-tab:hover{background:#f4f9ff;transform:translateY(-1px)}
-#main.b4u-final-content .b4u-tab.is-active{background:linear-gradient(145deg,#ffffff,#eaf3ff);box-shadow:0 0 0 1px #cfe1f9,0 18px 32px -24px rgba(23,67,135,.85)}
-#main.b4u-final-content .b4u-tab.is-active b{color:#0b3fa8}
-#main.b4u-final-content .b4u-tab.is-active span{color:#3f7ad0}
-#main.b4u-final-content .b4u-tab:focus-visible{outline:2px solid #155eea;outline-offset:2px}
-#main.b4u-final-content .b4u-tabpanels{position:relative}
-#main.b4u-final-content .b4u-tabpanel[hidden]{display:none}
-#main.b4u-final-content .b4u-tabpanel.is-active{display:block;animation:b4uTabIn .5s var(--ease) both}
-@keyframes b4uTabIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+#main.b4u-final-content .tech-pillar-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:18px}
+#main.b4u-final-content .tech-pillar-actions .btn{width:100%;justify-content:center;gap:6px}
+#main.b4u-final-content .tech-pillar-actions .btn svg{width:15px;height:15px;flex:0 0 auto}
+#main.b4u-final-content .tech-pillar-actions .btn-primary{background:linear-gradient(135deg,#0096C7,#00708F)!important;color:#fff!important;box-shadow:0 12px 26px -14px rgba(0,112,143,.6),inset 0 1px 0 rgba(255,255,255,.25)!important}
+#main.b4u-final-content .tech-pillar-actions .btn-secondary{background:#fff!important;color:#0b1626!important;border:1px solid #d5e0ec!important;box-shadow:0 10px 22px -16px rgba(11,22,38,.3)!important}
+#main.b4u-final-content .tech-pillar-actions .btn-secondary:hover{background:#f6faff!important;color:#00708F!important;border-color:#b9d3f7!important}
+#main.b4u-final-content .tech-pillar-actions .btn-ghost{background:transparent!important;color:#5d7493!important;box-shadow:none!important;border:1px solid #e3ebf6!important}
+#main.b4u-final-content .tech-pillar-actions .btn-ghost:hover{background:#eef5ff!important;color:#155eea!important;border-color:#cfe1f9!important}
 
 /* ==========================================================================
    Home: Knowledge Hub section.
@@ -3392,11 +3372,7 @@ body.admin-bar #main.b4u-final-content{--b4u-wp-admin-offset:32px}
 }
 @media (max-width:820px){
   #main.b4u-final-content .b4u-kh-grid{grid-template-columns:repeat(2,1fr)}
-  #main.b4u-final-content .b4u-tabbar{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-  #main.b4u-final-content .b4u-tabbar::-webkit-scrollbar{display:none}
-  #main.b4u-final-content .b4u-tab{flex:0 0 auto;min-width:148px}
-  #main.b4u-final-content .tech-pillar-links{margin-top:12px}
-  #main.b4u-final-content .tech-pillar-faq,#main.b4u-final-content .tech-pillar-kh{padding:8px 12px;font-size:.68rem}
+  #main.b4u-final-content .tech-pillar-actions{gap:7px;margin-top:16px}
 }
 @media (max-width:560px){
   #main.b4u-final-content .b4u-kh-grid{grid-template-columns:1fr}

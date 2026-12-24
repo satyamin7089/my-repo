@@ -45,7 +45,7 @@ $kh_slug      = function_exists( 'build4u_kh_solution' ) ? build4u_kh_solution( 
 $kh_icon      = isset( $kh_icons[ $kh_slug ] ) ? $kh_icons[ $kh_slug ] : 'i-book';
 $kh_name      = ( $kh_slug && isset( $kh_solutions[ $kh_slug ] ) ) ? $kh_solutions[ $kh_slug ] : 'Knowledge Hub';
 $kh_mins      = function_exists( 'build4u_kh_read_time' ) ? build4u_kh_read_time( get_the_ID() ) : 0;
-$kh_archive   = post_type_archive_link( 'knowledge_hub' );
+$kh_archive   = function_exists( 'build4u_kh_archive_url' ) ? build4u_kh_archive_url() : home_url( '/knowledge-hub/' );
 ?>
 
 <!-- ==========================================================================

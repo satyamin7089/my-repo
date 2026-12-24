@@ -35,7 +35,7 @@ $kh_icons = array(
 $kh_solutions = function_exists( 'build4u_kh_solutions' ) ? build4u_kh_solutions() : array();
 $kh_requested = isset( $_GET['solution'] ) ? sanitize_key( wp_unslash( $_GET['solution'] ) ) : ''; // phpcs:ignore WordPress.Security.NonceVerification.Recommended
 $kh_active    = isset( $kh_solutions[ $kh_requested ] ) ? $kh_requested : '';
-$kh_archive   = post_type_archive_link( 'knowledge_hub' );
+$kh_archive   = function_exists( 'build4u_kh_archive_url' ) ? build4u_kh_archive_url() : home_url( '/knowledge-hub/' );
 ?>
 
 <!-- ==========================================================================

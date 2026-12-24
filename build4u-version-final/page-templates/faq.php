@@ -138,14 +138,20 @@ $active    = isset( $groups[ $requested ] ) ? $requested : 'general';
   fromUrl();
   window.addEventListener('hashchange', fromUrl);
 
-  // Accordion
+  // Accordion. js/theme.js also binds a click handler to every .faq-q, so this
+  // page keeps its own state class (.is-open) and stops the shared handler from
+  // toggling the item twice (which would leave every answer closed).
   document.querySelectorAll('.faq-item .faq-q').forEach(function (btn) {
-    btn.addEventListener('click', function () {
+    btn.addEventListener('click', function (event) {
+      event.stopImmediatePropagation();
       var item = btn.closest('.faq-item');
-      var open = item.classList.toggle('open');
+      var open = item.classList.toggle('is-open');
       btn.setAttribute('aria-expanded', open ? 'true' : 'false');
       var panel = document.getElementById(btn.getAttribute('aria-controls'));
-      if (panel) { panel.setAttribute('aria-hidden', open ? 'false' : 'true'); if (open) { panel.removeAttribute('inert'); } else { panel.setAttribute('inert', ''); } }
+      if (panel) {
+        panel.setAttribute('aria-hidden', open ? 'false' : 'true');
+        if (open) { panel.removeAttribute('inert'); } else { panel.setAttribute('inert', ''); }
+      }
     });
   });
 })();
