@@ -1,5 +1,11 @@
 # Implementation Plan — Remaining 4 Build4U Service Pages (`WhatsApp4U`, `SEO4U`, `SMO4U`, `Marketing4U`)
 
+> **Superseded for content.** This document records the original visual/engineering build of the
+> five solution pages. All **content** decisions now live in
+> [`content-implementation-plan.md`](content-implementation-plan.md), which aligns every page to
+> build4u.in, removes CRM4U, and reframes "services" as "solutions".
+> The optional sixth `CRM4U` page mentioned below was **not** built and has been removed.
+
 > [!IMPORTANT]
 > **Completed Immediately in This Turn Before Planning:**
 > 1. Removed `01 · Under the Hood — Three capabilities. Hover next to inspect each build.` (`#architecture-morph`) from `page-templates/services-website4u.php` and renumbered all Website4U eyebrows cleanly (`01` through `08`).

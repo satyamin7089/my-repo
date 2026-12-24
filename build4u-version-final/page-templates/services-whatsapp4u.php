@@ -5,7 +5,7 @@
  */
 defined( 'ABSPATH' ) || exit;
 build4u_use_page( 'services-whatsapp4u' );
-get_header();
+get_header;
 ?>
 <main id="main" class="b4u-final-content">
 <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><defs><symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
@@ -42,25 +42,21 @@ get_header();
   <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M7.5 10v7M7.5 7v.01M11.5 17v-7M11.5 13a3 3 0 0 1 6 0v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
   <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M14 21v-8h3l.5-4H14V7c0-1.2.4-2 2-2h2V1.5c-.4-.1-1.7-.2-3-.2-3 0-5 1.8-5 5.2V9H7v4h3v8h4Z" fill="currentColor"/></symbol></defs></svg>
 <!-- ==========================================================================
-     HERO BANNER: WhatsApp4U Hero & Live WACRM Console (.tech-hero)
+     HERO BANNER: WhatsApp4U Hero & Live WhatsApp4U Console (.tech-hero)
      ========================================================================== -->
 <section class="tech-hero" aria-labelledby="tech-title">
     <div class="container tech-hero-grid">
       <div class="tech-hero-copy">
-        <span class="eyebrow eyebrow--light reveal">ADVANCED WHATSAPP BUSINESS CRM SOLUTIONS</span>
-        <h1 class="tech-title reveal" id="tech-title" style="--delay:60ms"><span>Powerful WhatsApp CRM</span><span>for Smarter Customer</span><span class="gradient">Communication.</span></h1>
-        <p class="reveal" style="--delay:120ms">Manage customer conversations, automate supported messaging workflows, and organize sales activities with professional WhatsApp Business CRM solutions. WhatsApp4U helps businesses streamline communication and strengthen customer engagement.</p>
-        <div class="tech-hero-actions reveal" style="--delay:180ms"><a class="btn btn-primary" href="#contact">Explore WhatsApp4U <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a><a class="btn btn-outline-light" href="https://whatsapp.asrsbot.in/login?mode=demo" target="_blank" rel="noopener noreferrer">Request Live Demo <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a></div>
-        <ul class="tech-hero-points reveal" style="--delay:240ms">
-        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Shared Team Inbox</li>
-        <li><svg aria-hidden="true"><use href="#i-check"/></svg>WhatsApp Automation</li>
-        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Sales Pipeline Management</li>
-        </ul>
+        <span class="eyebrow eyebrow--light reveal">WHATSAPP BUSINESS API</span>
+        <h1 class="tech-title reveal" id="tech-title" style="--delay:60ms"><span>Turn Conversations</span><span>Into Business</span><span class="gradient">on WhatsApp.</span></h1>
+        <p class="reveal" style="--delay:120ms">Connect customer enquiries, sales, notifications and support through the WhatsApp Business Platform.</p>
+        <div class="tech-hero-actions reveal" style="--delay:180ms"><a class="btn btn-primary" href="#contact">Explore WhatsApp4U <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a><a class="btn btn-outline-light" href="#connected">Request WhatsApp Consultation <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a></div>
+        <ul class="tech-hero-points reveal" style="--delay:240ms"><li><svg aria-hidden="true"><use href="#i-check"/></svg>Official WhatsApp Business Platform</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Enquiry entry points</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Consent-aware messaging</li></ul>
       </div>
 
       <div class="tech-stage reveal" id="dashboard" style="--delay:140ms" aria-label="Illustrative WhatsApp Business API console">
         <div class="tech-console">
-          <div class="console-bar"><span></span><span></span><span></span><strong>WACRM · WhatsApp Business API</strong><span class="console-live"><i></i>Official Meta API</span></div>
+          <div class="console-bar"><span></span><span></span><span></span><strong>WhatsApp4U · WhatsApp Business API</strong><span class="console-live"><i></i>Official Meta API</span></div>
           <div class="console-body">
             <div class="console-head"><strong>WhatsApp command centre</strong><span>Illustrative data</span></div>
             <div class="console-metrics">
@@ -93,14 +89,14 @@ get_header();
         </div>
         <div class="tech-float tech-float--seo"><div class="tech-float-label"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Shared Team Inbox</div><div class="tech-float-value">✓ Included <small>built-in</small></div><div class="tech-float-spark"><span style="height:28%"></span><span style="height:44%"></span><span style="height:36%"></span><span style="height:62%"></span><span style="height:54%"></span><span style="height:82%"></span><span style="height:100%"></span></div></div>
         <div class="tech-float tech-float--whatsapp"><div class="tech-float-label"><svg aria-hidden="true"><use href="#i-bolt"/></svg>WhatsApp Automation</div><div class="tech-float-value">✓ Included <small>built-in</small></div></div>
-        <div class="tech-sample"><span></span>Illustrative WACRM dashboard · not actual business performance</div>
+        <div class="tech-sample"><span></span>Illustrative WhatsApp4U dashboard · not actual business performance</div>
         <button class="motion-toggle" type="button" data-motion-toggle aria-pressed="false"><svg aria-hidden="true"><use href="#i-pause"/></svg><span>Pause animation</span></button>
       </div>
     </div>
   </section>
 
 <!-- ==========================================================================
-     SECTION 01: PROFESSIONAL WHATSAPP CRM FOR BUSINESSES — Split Showcase (#split-craft)
+     SECTION 01: WHATSAPP BUSINESS PLATFORM FOR BUSINESSES — Split Showcase (#split-craft)
      ========================================================================== -->
 <section class="w4u-section w4u-split" id="split-craft" aria-labelledby="split-craft-title">
   <div class="container w4u-split-grid">
@@ -115,14 +111,14 @@ get_header();
     </figure>
 
     <div class="w4u-split-copy reveal" style="--delay:80ms">
-      <span class="eyebrow">01 · PROFESSIONAL WHATSAPP CRM FOR BUSINESSES</span>
-      <h2 class="section-title" id="split-craft-title">Manage every customer conversation <span class="text-gradient">in one connected workspace.</span></h2>
-      <p class="section-copy">The best WhatsApp CRM workflows combine centralized conversations, organized customer information, and team collaboration. WhatsApp4U helps businesses manage enquiries and sales activities through a professional CRM environment.</p>
+      <span class="eyebrow">01 · TURN CONVERSATIONS INTO BUSINESS</span>
+      <h2 class="section-title" id="split-craft-title">Customer conversations that are organised, <span class="text-gradient">not scattered.</span></h2>
+      <p class="section-copy">Most businesses lose enquiries inside a personal phone. We set up the official WhatsApp Business Platform so enquiries, sales, notifications and support all run through one organised channel.</p>
       <div class="w4u-split-points">
-        <div class="w4u-split-point w4u-tilt"><strong>Centralized Customer Conversations</strong><p>Manage customer chats through a shared WhatsApp inbox that supports organized team communication.</p></div>
-        <div class="w4u-split-point w4u-tilt"><strong>Sales Lead Management</strong><p>Track customer enquiries, sales opportunities, and follow-up activities through connected CRM workflows.</p></div>
+        <div class="w4u-split-point w4u-tilt"><strong>Enquiry entry points</strong><p>Click-to-WhatsApp, website chat triggers and QR entry points that bring the conversation into one place instead of an unmonitored phone.</p></div>
+        <div class="w4u-split-point w4u-tilt"><strong>Sales &amp; support conversations</strong><p>A channel your customers already use, with clear ownership of every conversation and faster follow-up.</p></div>
       </div>
-      <a class="btn btn-secondary" href="#contact" style="margin-top:24px">Explore WhatsApp CRM <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+      <a class="btn btn-secondary" href="#contact" style="margin-top:24px">Explore WhatsApp4U <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
     </div>
   </div>
 </section>
@@ -130,19 +126,19 @@ get_header();
 <!-- ==========================================================================
      SECTION 02: End-to-End Flowchart (#connected)
      ========================================================================== -->
-<section class="w4u-section w4u-flow-section" id="connected" aria-labelledby="connected-title" data-fc-default="&lt;strong&gt;CRM pipeline:&lt;/strong&gt; Our process combines WhatsApp Business Platform setup, CRM configuration, automation, and team onboarding.">
+<section class="w4u-section w4u-flow-section" id="connected" aria-labelledby="connected-title" data-fc-default="&lt;strong&gt;WhatsApp setup:&lt;/strong&gt; Our process combines WhatsApp Business Platform setup, consent-aware templates, team routing and onboarding.">
   <div class="w4u-flow-ambient w4u-flow-ambient--tl" aria-hidden="true"></div>
   <div class="w4u-flow-ambient w4u-flow-ambient--br" aria-hidden="true"></div>
   <div class="container">
     <header class="w4u-flow-head reveal">
-      <span class="eyebrow eyebrow--center">02 · OUR PROFESSIONAL WHATSAPP CRM IMPLEMENTATION PROCESS</span>
+      <span class="eyebrow eyebrow--center">02 · OUR WHATSAPP BUSINESS PLATFORM SETUP PROCESS</span>
       <h2 class="section-title" id="connected-title">From WhatsApp setup to <span class="text-gradient">advanced customer communication workflows.</span></h2>
-      <p class="section-copy">Our process combines WhatsApp Business Platform setup, CRM configuration, automation, and team onboarding.</p>
+      <p class="section-copy">Our process combines WhatsApp Business Platform setup, consent-aware templates, team routing and onboarding.</p>
     </header>
 
     <div class="w4u-fc-canvas reveal" style="--delay:80ms">
       <div class="w4u-fc-desktop">
-        <svg viewBox="0 0 1360 420" role="img" aria-label="Step-by-step WhatsApp4U process: 01 Business Discovery leads to 02 WhatsApp Setup, then 03 CRM Configuration, then 04 Workflow Automation, then 05A Team Onboarding and 05B Performance Monitoring">
+        <svg viewBox="0 0 1360 420" role="img" aria-label="Step-by-step WhatsApp4U process: 01 Business Discovery leads to 02 WhatsApp Setup, then 03 Consent & Templates, then 04 Workflow Automation, then 05A Team Onboarding and 05B Performance Monitoring">
           <defs>
             <linearGradient id="waFcGrad" x1="0%" y1="0%" x2="100%" y2="0%">
               <stop offset="0%" stop-color="#25D366"/>
@@ -245,7 +241,7 @@ get_header();
           </g>
 
           <!-- STAGE 03: CONFIGURE -->
-          <g class="w4u-fc-node" data-fc-step="2" data-fc-step-caption="&lt;strong&gt;03 · CRM Configuration:&lt;/strong&gt; Organize customer contacts, sales pipelines, and team permissions." tabindex="0">
+          <g class="w4u-fc-node" data-fc-step="2" data-fc-step-caption="&lt;strong&gt;03 · Consent &amp;amp; Templates:&lt;/strong&gt; Record opt-in and set up approved message templates." tabindex="0">
             <rect class="w4u-fc-halo" x="550" y="94" width="210" height="232" rx="24" opacity="0"/>
             <rect class="w4u-fc-card" x="552" y="96" width="206" height="228" rx="22"/>
             <text class="w4u-fc-stepnum" x="570" y="122">Step 03</text>
@@ -309,7 +305,7 @@ get_header();
       </div>
 
       <!-- Tablet & Mobile Vertical Flowchart -->
-      <div class="w4u-fc-mobile" aria-label="Step-by-step WhatsApp4U CRM implementation process">
+      <div class="w4u-fc-mobile" aria-label="Step-by-step WhatsApp4U Business Platform setup process">
         <div class="w4u-mfc-node" data-fc-step="0" data-fc-step-caption="&lt;strong&gt;01 · Business Discovery:&lt;/strong&gt; Understand customer communication, team structure, and sales requirements.">
           <div class="w4u-mfc-body">
             <span class="w4u-mfc-ico w4u-mfc-ico--blue"><svg aria-hidden="true"><use href="#i-search"/></svg></span>
@@ -332,7 +328,7 @@ get_header();
           <span class="w4u-mfc-label">Configure</span>
           <span class="w4u-mfc-tip"></span>
         </div>
-        <div class="w4u-mfc-node" data-fc-step="2" data-fc-step-caption="&lt;strong&gt;03 · CRM Configuration:&lt;/strong&gt; Organize customer contacts, sales pipelines, and team permissions.">
+        <div class="w4u-mfc-node" data-fc-step="2" data-fc-step-caption="&lt;strong&gt;03 · Consent &amp;amp; Templates:&lt;/strong&gt; Record opt-in and set up approved message templates.">
           <div class="w4u-mfc-body">
             <span class="w4u-mfc-ico w4u-mfc-ico--blue"><svg aria-hidden="true"><use href="#i-layers"/></svg></span>
             <div><strong>Configure</strong><small>Organize customer contacts, sales pipelines, and team permissions.</small></div>
@@ -395,7 +391,7 @@ get_header();
 
       <div class="w4u-fc-statusbar" aria-live="polite">
         <span class="w4u-fc-live-dot" aria-hidden="true"></span>
-        <p data-fc-caption><strong>CRM pipeline:</strong> Our process combines WhatsApp Business Platform setup, CRM configuration, automation, and team onboarding.</p>
+        <p data-fc-caption><strong>WhatsApp setup:</strong> Our process combines WhatsApp Business Platform setup, consent-aware templates, team routing and onboarding.</p>
       </div>
     </div>
   </div>
@@ -407,12 +403,12 @@ get_header();
 <section class="w4u-section w4u-split w4u-split--reverse" id="split-scale" aria-labelledby="split-scale-title">
   <div class="container w4u-split-grid">
     <div class="w4u-split-copy reveal">
-      <span class="eyebrow">03 · ADVANCED WHATSAPP BUSINESS AUTOMATION</span>
-      <h2 class="section-title" id="split-scale-title">Better conversations, smarter workflows, <span class="text-gradient">and stronger customer connections.</span></h2>
-      <p class="section-copy">WhatsApp4U helps businesses manage customer communication through centralized CRM tools and supported messaging automation.</p>
+      <span class="eyebrow">03 · WHAT WE CAN SET UP</span>
+      <h2 class="section-title" id="split-scale-title">From first message <span class="text-gradient">to closed enquiry.</span></h2>
+      <p class="section-copy">We configure the platform around your team, your consent rules and the notifications your customers actually expect.</p>
       <div class="w4u-split-points">
-        <div class="w4u-split-point w4u-tilt"><strong>Automated Customer Communication</strong><p>Streamline routine messaging activities using approved templates, supported automated replies, and configured workflows.</p></div>
-        <div class="w4u-split-point w4u-tilt"><strong>Connected Sales Management</strong><p>Organize customer enquiries, contact information, and sales opportunities through CRM pipeline features.</p></div>
+        <div class="w4u-split-point w4u-tilt"><strong>Notifications that arrive</strong><p>Order updates, appointment reminders and service messages sent through official, approved templates.</p></div>
+        <div class="w4u-split-point w4u-tilt"><strong>Multi-user workflows</strong><p>Shared access for your team, so conversations are owned and answered instead of sitting unread.</p></div>
       </div>
       <a class="btn btn-secondary" href="#contact" style="margin-top:24px">Plan My WhatsApp Solution <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
     </div>
@@ -436,10 +432,10 @@ get_header();
   <div class="container">
     <header class="w4u-head reveal">
       <div>
-        <span class="eyebrow">04 · ADVANCED WHATSAPP CRM FEATURES</span>
-        <h2 class="section-title" id="bento-title">Five powerful features. <span class="text-gradient">One connected customer management platform.</span></h2>
+        <span class="eyebrow">04 · WHAT WE CAN SET UP</span>
+        <h2 class="section-title" id="bento-title">Five building blocks. <span class="text-gradient">One conversation channel.</span></h2>
       </div>
-      <p class="section-copy">Manage customer communication with professional WhatsApp CRM capabilities.</p>
+      <p class="section-copy">Each WhatsApp4U setup is assembled from the same agreed set of capabilities.</p>
     </header>
 
     <div class="w4u-bento-grid reveal" style="--delay:80ms" data-spot-group>
@@ -449,9 +445,9 @@ get_header();
             <span class="w4u-bento-ico"><svg aria-hidden="true"><use href="#i-users"/></svg></span>
             <span class="w4u-bento-kicker">01 · Connected Feature</span><span class="w4u-bento-pill">Connected</span>
           </div>
-          <h3>Shared Team Inbox</h3>
-          <p>Manage customer conversations across authorized team members.</p>
-          <div class="w4u-bento-vitals" aria-hidden="true"><div class="w4u-bvital"><div class="w4u-bvital-head"><span>Shared Team Inbox</span><strong>✓</strong></div><i class="w4u-bvital-bar"><b style="--bw:94%"></b></i><small>Manage team conversations.</small></div><div class="w4u-bvital"><div class="w4u-bvital-head"><span>Customer Contact Management</span><strong>✓</strong></div><i class="w4u-bvital-bar w4u-bvital-bar--cyan"><b style="--bw:96%"></b></i><small>Organize customer profiles.</small></div><div class="w4u-bvital"><div class="w4u-bvital-head"><span>WhatsApp Broadcast Campaigns</span><strong>✓</strong></div><i class="w4u-bvital-bar"><b style="--bw:100%"></b></i><small>Send approved message templates.</small></div></div><div class="w4u-bento-tags"><span>Sales Pipeline Management</span><span>CRM Analytics</span></div>
+          <h3>WhatsApp Business Platform setup</h3>
+          <p>Official platform configuration on your own verified business account.</p>
+          <div class="w4u-bento-vitals" aria-hidden="true"><div class="w4u-bvital"><div class="w4u-bvital-head"><span>Shared Team Inbox</span><strong>✓</strong></div><i class="w4u-bvital-bar"><b style="--bw:94%"></b></i><small>Manage team conversations.</small></div><div class="w4u-bvital"><div class="w4u-bvital-head"><span>Customer Contact Management</span><strong>✓</strong></div><i class="w4u-bvital-bar w4u-bvital-bar--cyan"><b style="--bw:96%"></b></i><small>Organize customer profiles.</small></div><div class="w4u-bvital"><div class="w4u-bvital-head"><span>WhatsApp Broadcast Campaigns</span><strong>✓</strong></div><i class="w4u-bvital-bar"><b style="--bw:100%"></b></i><small>Send approved message templates.</small></div></div><div class="w4u-bento-tags"><span>Team Routing</span><span>Conversation Analytics</span></div>
         </div>
       </article>
 
@@ -461,8 +457,8 @@ get_header();
             <span class="w4u-bento-ico"><svg aria-hidden="true"><use href="#i-users"/></svg></span>
             <span class="w4u-bento-kicker">02 · Connected Feature</span>
           </div>
-          <h3>Customer Contact Management</h3>
-          <p>Organize profiles, conversation information, and customer details.</p>
+          <h3>Enquiry entry points</h3>
+          <p>Website buttons, ad entry points and QR codes that open a conversation with context.</p>
           <div class="w4u-bento-ledger" aria-hidden="true"><div><span>Customer Contact Management</span><strong>✓ Included</strong></div><div><span>Organize profiles, conversation information, and customer details.</span><strong>✓</strong></div></div>
         </div>
       </article>
@@ -473,8 +469,8 @@ get_header();
             <span class="w4u-bento-ico"><svg aria-hidden="true"><use href="#i-message"/></svg></span>
             <span class="w4u-bento-kicker">03 · Connected Feature</span>
           </div>
-          <h3>WhatsApp Broadcast Campaigns</h3>
-          <p>Send personalized campaigns using approved templates and eligible recipients.</p>
+          <h3>Customer notifications</h3>
+          <p>Approved templates for order updates, reminders and service messages.</p>
           <div class="w4u-bento-ledger" aria-hidden="true"><div><span>WhatsApp Broadcast Campaigns</span><strong>✓ Included</strong></div><div><span>Send personalized campaigns using approved templates and eligible recipients.</span><strong>✓</strong></div></div>
         </div>
       </article>
@@ -485,8 +481,8 @@ get_header();
             <span class="w4u-bento-ico"><svg aria-hidden="true"><use href="#i-chart"/></svg></span>
             <span class="w4u-bento-kicker">04 · Connected Feature</span>
           </div>
-          <h3>Sales Pipeline Management</h3>
-          <p>Track enquiries, deals, and sales opportunities through defined stages.</p>
+          <h3>Sales &amp; support conversations</h3>
+          <p>One channel for enquiries, sales questions and support.</p>
           <div class="w4u-bento-ledger" aria-hidden="true"><div><span>Sales Pipeline Management</span><strong>✓ Included</strong></div><div><span>Track enquiries, deals, and sales opportunities through defined stages.</span><strong>✓</strong></div></div>
         </div>
       </article>
@@ -497,9 +493,9 @@ get_header();
             <span class="w4u-bento-ico"><svg aria-hidden="true"><use href="#i-chart"/></svg></span>
             <span class="w4u-bento-kicker">05 · Connected Feature</span>
           </div>
-          <h3>CRM Analytics</h3>
-          <p>Monitor conversation activity, campaigns, and team performance indicators.</p>
-          <div class="w4u-bento-payload" aria-hidden="true"><code>shared_team_inbox: true</code><code>contact_management: true</code><code>broadcast_campaigns: true</code><code>crm_analytics: true</code></div>
+          <h3>Multi-user workflows</h3>
+          <p>Team access with clear ownership of each conversation.</p>
+          <div class="w4u-bento-payload" aria-hidden="true"><code>shared_team_inbox: true</code><code>contact_management: true</code><code>broadcast_campaigns: true</code><code>team_routing: true</code></div>
         </div>
       </article>
     </div>
@@ -508,237 +504,26 @@ get_header();
 
 <!-- ==========================================================================
      SECTION 05: Case Studies & Deployments — 10-Card Infinite 3D Cover Flow (#case-studies)
-     ========================================================================== -->
-<section class="w4u-section w4u-cases" id="case-studies" aria-labelledby="cases-title">
+     ========================================================================== --><section class="w4u-section w4u-cases" id="case-studies" aria-labelledby="cases-title">
   <div class="container">
     <header class="w4u-head reveal">
       <div>
-        <span class="eyebrow">05 · Case Studies &amp; Deployments</span>
-        <h2 class="section-title" id="cases-title">Professional WhatsApp CRM Solutions <span class="text-gradient">Powerful WhatsApp workflows for different industries.</span></h2>
+        <span class="eyebrow">05 · Case Studies</span>
+        <h2 class="section-title" id="cases-title">Verified results <span class="text-gradient">only.</span></h2>
       </div>
-      <p class="section-copy">Support customer communication with industry-relevant CRM solutions.</p>
+      <p class="section-copy">We publish case studies with client approval and verified numbers. Until then, we would rather show you real work in your assessment than an illustrative one here.</p>
     </header>
 
-    <div class="w4u-cases-grid reveal" style="--delay:80ms" data-coverflow="cases">
-      <article class="w4u-case-card w4u-tilt">
-        <div class="w4u-case-media">
-          <span class="w4u-case-num">01 / 10</span>
-          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/whatsapp4u-case-1.svg' ) ); ?>" width="800" height="500" alt="E-commerce &amp; Retail case visual" loading="eager" decoding="async">
-        </div>
-        <div class="w4u-case-body">
-          <span class="w4u-kicker">PROFESSIONAL WHATSAPP CRM SOLUTIONS</span>
-          <h3>E-commerce &amp; Retail</h3>
-          <p>Manage shopping enquiries, product information, order updates, and customer communication through WhatsApp CRM.</p>
-          <div class="w4u-case-tags">
-            <span>Shared Team Inbox</span>
-            <span>WhatsApp Automation</span>
-            <span>Sales Pipeline Management</span>
-          </div>
-          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
-          <div class="w4u-case-drawer" hidden>
-            <p><strong>Challenge:</strong> The best WhatsApp CRM workflows combine centralized conversations, organized customer information, and team collaboration. WhatsApp4U helps businesses manage enquiries and sales activities through a professional CRM environment.<br><strong>Solution:</strong> Manage shopping enquiries, product information, order updates, and customer communication through WhatsApp CRM.</p>
-          </div>
-        </div>
-      </article>
-      <article class="w4u-case-card w4u-tilt">
-        <div class="w4u-case-media">
-          <span class="w4u-case-num">02 / 10</span>
-          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/whatsapp4u-case-2.svg' ) ); ?>" width="800" height="500" alt="Real Estate case visual" loading="eager" decoding="async">
-        </div>
-        <div class="w4u-case-body">
-          <span class="w4u-kicker">PROFESSIONAL WHATSAPP CRM SOLUTIONS</span>
-          <h3>Real Estate</h3>
-          <p>Organize property enquiries, share listing information, coordinate visits, and manage buyer follow-ups.</p>
-          <div class="w4u-case-tags">
-            <span>Shared Team Inbox</span>
-            <span>WhatsApp Automation</span>
-            <span>Sales Pipeline Management</span>
-          </div>
-          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
-          <div class="w4u-case-drawer" hidden>
-            <p><strong>Challenge:</strong> The best WhatsApp CRM workflows combine centralized conversations, organized customer information, and team collaboration. WhatsApp4U helps businesses manage enquiries and sales activities through a professional CRM environment.<br><strong>Solution:</strong> Organize property enquiries, share listing information, coordinate visits, and manage buyer follow-ups.</p>
-          </div>
-        </div>
-      </article>
-      <article class="w4u-case-card w4u-tilt">
-        <div class="w4u-case-media">
-          <span class="w4u-case-num">03 / 10</span>
-          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/whatsapp4u-case-3.svg' ) ); ?>" width="800" height="500" alt="Healthcare &amp; Clinics case visual" loading="eager" decoding="async">
-        </div>
-        <div class="w4u-case-body">
-          <span class="w4u-kicker">PROFESSIONAL WHATSAPP CRM SOLUTIONS</span>
-          <h3>Healthcare &amp; Clinics</h3>
-          <p>Support appointment reminders, clinic enquiries, and appropriate patient communication workflows.</p>
-          <div class="w4u-case-tags">
-            <span>Shared Team Inbox</span>
-            <span>WhatsApp Automation</span>
-            <span>Sales Pipeline Management</span>
-          </div>
-          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
-          <div class="w4u-case-drawer" hidden>
-            <p><strong>Challenge:</strong> The best WhatsApp CRM workflows combine centralized conversations, organized customer information, and team collaboration. WhatsApp4U helps businesses manage enquiries and sales activities through a professional CRM environment.<br><strong>Solution:</strong> Support appointment reminders, clinic enquiries, and appropriate patient communication workflows.</p>
-          </div>
-        </div>
-      </article>
-      <article class="w4u-case-card w4u-tilt">
-        <div class="w4u-case-media">
-          <span class="w4u-case-num">04 / 10</span>
-          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/whatsapp4u-case-4.svg' ) ); ?>" width="800" height="500" alt="Shared WhatsApp Team Inbox case visual" loading="eager" decoding="async">
-        </div>
-        <div class="w4u-case-body">
-          <span class="w4u-kicker">WHATSAPP BUSINESS API &amp; SMART AUTOMATION</span>
-          <h3>Shared WhatsApp Team Inbox</h3>
-          <p>Manage customer conversations through a centralized workspace with authorized agent access.</p>
-          <div class="w4u-case-tags">
-            <span>Shared Team Inbox</span>
-            <span>WhatsApp Automation</span>
-            <span>Sales Pipeline Management</span>
-          </div>
-          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
-          <div class="w4u-case-drawer" hidden>
-            <p><strong>Challenge:</strong> The best WhatsApp CRM workflows combine centralized conversations, organized customer information, and team collaboration. WhatsApp4U helps businesses manage enquiries and sales activities through a professional CRM environment.<br><strong>Solution:</strong> Manage customer conversations through a centralized workspace with authorized agent access.</p>
-          </div>
-        </div>
-      </article>
-      <article class="w4u-case-card w4u-tilt">
-        <div class="w4u-case-media">
-          <span class="w4u-case-num">05 / 10</span>
-          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/whatsapp4u-case-5.svg' ) ); ?>" width="800" height="500" alt="AI-Assisted Customer Replies case visual" loading="eager" decoding="async">
-        </div>
-        <div class="w4u-case-body">
-          <span class="w4u-kicker">WHATSAPP BUSINESS API &amp; SMART AUTOMATION</span>
-          <h3>AI-Assisted Customer Replies</h3>
-          <p>Support communication using available AI-powered response assistance.</p>
-          <div class="w4u-case-tags">
-            <span>Shared Team Inbox</span>
-            <span>WhatsApp Automation</span>
-            <span>Sales Pipeline Management</span>
-          </div>
-          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
-          <div class="w4u-case-drawer" hidden>
-            <p><strong>Challenge:</strong> The best WhatsApp CRM workflows combine centralized conversations, organized customer information, and team collaboration. WhatsApp4U helps businesses manage enquiries and sales activities through a professional CRM environment.<br><strong>Solution:</strong> Support communication using available AI-powered response assistance.</p>
-          </div>
-        </div>
-      </article>
-      <article class="w4u-case-card w4u-tilt">
-        <div class="w4u-case-media">
-          <span class="w4u-case-num">06 / 10</span>
-          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/whatsapp4u-case-6.svg' ) ); ?>" width="800" height="500" alt="Automated WhatsApp Messaging case visual" loading="eager" decoding="async">
-        </div>
-        <div class="w4u-case-body">
-          <span class="w4u-kicker">WHATSAPP BUSINESS API &amp; SMART AUTOMATION</span>
-          <h3>Automated WhatsApp Messaging</h3>
-          <p>Configure supported workflows and approved message templates for business communication.</p>
-          <div class="w4u-case-tags">
-            <span>Shared Team Inbox</span>
-            <span>WhatsApp Automation</span>
-            <span>Sales Pipeline Management</span>
-          </div>
-          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
-          <div class="w4u-case-drawer" hidden>
-            <p><strong>Challenge:</strong> The best WhatsApp CRM workflows combine centralized conversations, organized customer information, and team collaboration. WhatsApp4U helps businesses manage enquiries and sales activities through a professional CRM environment.<br><strong>Solution:</strong> Configure supported workflows and approved message templates for business communication.</p>
-          </div>
-        </div>
-      </article>
-      <article class="w4u-case-card w4u-tilt">
-        <div class="w4u-case-media">
-          <span class="w4u-case-num">07 / 10</span>
-          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/whatsapp4u-case-7.svg' ) ); ?>" width="800" height="500" alt="Professional WhatsApp CRM designed for connected customer management case visual" loading="eager" decoding="async">
-        </div>
-        <div class="w4u-case-body">
-          <span class="w4u-kicker">WHY CHOOSE WHATSAPP4U</span>
-          <h3>Professional WhatsApp CRM designed for connected customer management.</h3>
-          <p>WhatsApp4U combines customer conversations, automation, and sales management through a centralized business communication platform.</p>
-          <div class="w4u-case-tags">
-            <span>Shared Team Inbox</span>
-            <span>WhatsApp Automation</span>
-            <span>Sales Pipeline Management</span>
-          </div>
-          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
-          <div class="w4u-case-drawer" hidden>
-            <p><strong>Challenge:</strong> The best WhatsApp CRM workflows combine centralized conversations, organized customer information, and team collaboration. WhatsApp4U helps businesses manage enquiries and sales activities through a professional CRM environment.<br><strong>Solution:</strong> WhatsApp4U combines customer conversations, automation, and sales management through a centralized business communication platform.</p>
-          </div>
-        </div>
-      </article>
-      <article class="w4u-case-card w4u-tilt">
-        <div class="w4u-case-media">
-          <span class="w4u-case-num">08 / 10</span>
-          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/whatsapp4u-case-8.svg' ) ); ?>" width="800" height="500" alt="Advanced Contact Management case visual" loading="eager" decoding="async">
-        </div>
-        <div class="w4u-case-body">
-          <span class="w4u-kicker">WHY CHOOSE WHATSAPP4U</span>
-          <h3>Advanced Contact Management</h3>
-          <p>Organize customer information and relevant conversation details.</p>
-          <div class="w4u-case-tags">
-            <span>Shared Team Inbox</span>
-            <span>WhatsApp Automation</span>
-            <span>Sales Pipeline Management</span>
-          </div>
-          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
-          <div class="w4u-case-drawer" hidden>
-            <p><strong>Challenge:</strong> The best WhatsApp CRM workflows combine centralized conversations, organized customer information, and team collaboration. WhatsApp4U helps businesses manage enquiries and sales activities through a professional CRM environment.<br><strong>Solution:</strong> Organize customer information and relevant conversation details.</p>
-          </div>
-        </div>
-      </article>
-      <article class="w4u-case-card w4u-tilt">
-        <div class="w4u-case-media">
-          <span class="w4u-case-num">09 / 10</span>
-          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/whatsapp4u-case-9.svg' ) ); ?>" width="800" height="500" alt="Sales Pipeline Tracking case visual" loading="eager" decoding="async">
-        </div>
-        <div class="w4u-case-body">
-          <span class="w4u-kicker">WHY CHOOSE WHATSAPP4U</span>
-          <h3>Sales Pipeline Tracking</h3>
-          <p>Monitor leads, deal stages, and customer follow-ups.</p>
-          <div class="w4u-case-tags">
-            <span>Shared Team Inbox</span>
-            <span>WhatsApp Automation</span>
-            <span>Sales Pipeline Management</span>
-          </div>
-          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
-          <div class="w4u-case-drawer" hidden>
-            <p><strong>Challenge:</strong> The best WhatsApp CRM workflows combine centralized conversations, organized customer information, and team collaboration. WhatsApp4U helps businesses manage enquiries and sales activities through a professional CRM environment.<br><strong>Solution:</strong> Monitor leads, deal stages, and customer follow-ups.</p>
-          </div>
-        </div>
-      </article>
-      <article class="w4u-case-card w4u-tilt">
-        <div class="w4u-case-media">
-          <span class="w4u-case-num">10 / 10</span>
-          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/whatsapp4u-case-10.svg' ) ); ?>" width="800" height="500" alt="CRM Performance Insights case visual" loading="eager" decoding="async">
-        </div>
-        <div class="w4u-case-body">
-          <span class="w4u-kicker">WHY CHOOSE WHATSAPP4U</span>
-          <h3>CRM Performance Insights</h3>
-          <p>Review messaging activity, team workloads, and available campaign indicators.</p>
-          <div class="w4u-case-tags">
-            <span>Shared Team Inbox</span>
-            <span>WhatsApp Automation</span>
-            <span>Sales Pipeline Management</span>
-          </div>
-          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
-          <div class="w4u-case-drawer" hidden>
-            <p><strong>Challenge:</strong> The best WhatsApp CRM workflows combine centralized conversations, organized customer information, and team collaboration. WhatsApp4U helps businesses manage enquiries and sales activities through a professional CRM environment.<br><strong>Solution:</strong> Review messaging activity, team workloads, and available campaign indicators.</p>
-          </div>
-        </div>
-      </article>
-    </div>
-
-    <div class="w4u-cf-bar" data-cf-bar="cases" aria-label="Case studies slider controls">
-      <div class="w4u-cf-controls">
-        <button class="w4u-cf-nav" type="button" data-cf-prev aria-label="Previous case study"><svg aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
-        <span class="w4u-cf-count" data-cf-count>01 / 10</span>
-        <div class="w4u-cf-dots" data-cf-dots></div>
-        <button class="w4u-cf-nav w4u-cf-nav--next" type="button" data-cf-next aria-label="Next case study"><svg aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+    <div class="w4u-cases-placeholder reveal" style="--delay:80ms">
+      <span class="w4u-cases-placeholder-badge"><svg aria-hidden="true"><use href="#i-shield"/></svg>No published case studies yet</span>
+      <p>Every result shown here has to be approved by the client and backed by verified numbers before it appears. Ask for the free digital presence assessment and we will walk you through comparable WhatsApp4U work for your industry.</p>
+      <div class="w4u-cases-placeholder-actions">
+        <a class="btn btn-primary" href="#contact">Request the assessment <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+        <a class="btn btn-secondary" href="https://wa.me/917007607191?text=Hello%20Build4U%20team%2C%20I%27d%20like%20to%20see%20verified%20WhatsApp4U%20results." target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Chat on WhatsApp</a>
       </div>
-      <span class="w4u-cf-swipe" aria-hidden="true"><i></i>Drag, swipe or click any side card to browse all 10 deployments</span>
-    </div>
-
-    <div class="w4u-cases-footer reveal" style="--delay:120ms">
-      <a class="btn btn-primary" href="#contact">Explore WhatsApp Solutions <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
     </div>
   </div>
-</section>
-
-<!-- ==========================================================================
+</section><!-- ==========================================================================
      SECTION 06: Craft & Standards (#device-lab)
      ========================================================================== -->
 <section class="w4u-section w4u-standards" id="device-lab" aria-labelledby="standards-title">
@@ -746,52 +531,40 @@ get_header();
     <header class="w4u-head w4u-head--dark reveal">
       <div>
         <span class="eyebrow eyebrow--light">06 · Craft &amp; Standards</span>
-        <h2 class="section-title section-title--light" id="standards-title">Built for better communication, teamwork, <span class="w4u-cyan-grad">and customer engagement.</span></h2>
+        <h2 class="section-title section-title--light" id="standards-title">Official platform. <span class="w4u-cyan-grad">Consent first.</span></h2>
       </div>
-      <p class="section-copy">Improve business messaging through supported WhatsApp Business Platform capabilities.</p>
+      <p class="section-copy">We use official platforms and maintainable tools — never grey-market browser automation.</p>
     </header>
 
     <div class="w4u-standards-grid reveal" style="--delay:80ms">
       <article class="w4u-std-card w4u-tilt" data-std-card>
         <div class="w4u-std-top">
-          <span class="w4u-std-num">01 · SHARED TEAM INBOX</span>
+          <span class="w4u-std-num">01 · OFFICIAL PLATFORM</span>
           <button class="w4u-std-toggle" type="button" aria-expanded="false" data-std-btn>View standard</button>
         </div>
-        <h3>Shared WhatsApp Team Inbox</h3>
-        <p class="w4u-std-summary">Manage customer conversations through a centralized workspace with authorized agent access.</p>
-        <ul class="w4u-std-list" hidden>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Manage customer conversations across authorized team members.</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Organize profiles, conversation information, and customer details.</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Send personalized campaigns using approved templates and eligible recipients.</li>
-        </ul>
+        <h3>Official WhatsApp Business Platform</h3>
+        <p class="w4u-std-summary">Set up on the official platform, not a browser bot that risks your number.</p>
+        <ul class="w4u-std-list" hidden><li><svg aria-hidden="true"><use href="#i-check"/></svg>Official WhatsApp Business Platform configuration</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Approved message templates only</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Your business account stays in your name</li></ul>
       </article>
 
       <article class="w4u-std-card w4u-tilt" data-std-card>
         <div class="w4u-std-top">
-          <span class="w4u-std-num">02 · AI-ASSISTED REPLIES</span>
+          <span class="w4u-std-num">02 · CONSENT</span>
           <button class="w4u-std-toggle" type="button" aria-expanded="false" data-std-btn>View standard</button>
         </div>
-        <h3>AI-Assisted Customer Replies</h3>
-        <p class="w4u-std-summary">Support communication using available AI-powered response assistance.</p>
-        <ul class="w4u-std-list" hidden>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Manage customer conversations across authorized team members.</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Organize profiles, conversation information, and customer details.</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Send personalized campaigns using approved templates and eligible recipients.</li>
-        </ul>
+        <h3>Consent &amp; Opt-In</h3>
+        <p class="w4u-std-summary">Data collected only with consent, and opt-out respected.</p>
+        <ul class="w4u-std-list" hidden><li><svg aria-hidden="true"><use href="#i-check"/></svg>Opt-in recorded before messaging</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Marketing messages only to opted-in contacts</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Opt-out honoured without exception</li></ul>
       </article>
 
       <article class="w4u-std-card w4u-tilt" data-std-card>
         <div class="w4u-std-top">
-          <span class="w4u-std-num">03 · WHATSAPP MESSAGING</span>
+          <span class="w4u-std-num">03 · HUMAN HAND-OFF</span>
           <button class="w4u-std-toggle" type="button" aria-expanded="false" data-std-btn>View standard</button>
         </div>
-        <h3>Automated WhatsApp Messaging</h3>
-        <p class="w4u-std-summary">Configure supported workflows and approved message templates for business communication.</p>
-        <ul class="w4u-std-list" hidden>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Manage customer conversations across authorized team members.</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Organize profiles, conversation information, and customer details.</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Send personalized campaigns using approved templates and eligible recipients.</li>
-        </ul>
+        <h3>Human Hand-Off</h3>
+        <p class="w4u-std-summary">Automation handles the first reply; a person handles the real conversation.</p>
+        <ul class="w4u-std-list" hidden><li><svg aria-hidden="true"><use href="#i-check"/></svg>Instant acknowledgement of every enquiry</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Conversation routed to the right person</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Full history available to whoever replies</li></ul>
       </article>
 
     </div>
@@ -805,10 +578,10 @@ get_header();
   <div class="container">
     <header class="w4u-head reveal">
       <div>
-        <span class="eyebrow">07 · Why Choose WhatsApp4U</span>
-        <h2 class="section-title" id="hbento-title">Build smarter customer relationships <span class="text-gradient">with connected CRM tools.</span></h2>
+        <span class="eyebrow">07 · WHY CHOOSE WHATSAPP4U</span>
+        <h2 class="section-title" id="hbento-title">Faster responses, <span class="text-gradient">clearer ownership.</span></h2>
       </div>
-      <p class="section-copy">Professional WhatsApp CRM combines communication, automation, and sales management.</p>
+      <p class="section-copy">A more convenient channel for customers, and a more organised one for your team.</p>
     </header>
 
     <div class="w4u-bento-grid w4u-hbento-grid reveal" style="--delay:80ms" data-spot-group>
@@ -819,8 +592,8 @@ get_header();
             <span class="w4u-bento-ico"><svg aria-hidden="true"><use href="#i-shield"/></svg></span>
             <span class="w4u-bento-kicker">01 · Full Ownership</span>
           </div>
-          <h3>WhatsApp CRM That Supports Business Growth</h3>
-          <p>Organize customer conversations, manage leads, and improve team collaboration through one connected workspace.</p>
+          <h3>Your number, your account, your team.</h3>
+          <p>The verified business account and phone number stay in your name, with team access you control and no lock-in to us.</p>
           <div class="w4u-hbento-metrics" aria-hidden="true">
             <div><strong>100%</strong><span>Client-owned WABA</span></div><div><strong>Official</strong><span>Meta Cloud API</span></div><div><strong>Zero</strong><span>Lock-in</span></div>
           </div>
@@ -838,10 +611,10 @@ get_header();
         <div class="w4u-bento-inner w4u-hbento-graphic-inner">
           <div class="w4u-hbento-ghead">
             <span class="w4u-hbento-gbadge"><i></i>Live Architecture Blueprint</span>
-            <span class="w4u-hbento-gmeta">Official Meta Cloud API → WACRM → CRM4U</span>
+            <span class="w4u-hbento-gmeta">Official Meta API → WhatsApp4U → Your Team</span>
           </div>
           <div class="w4u-hbento-art">
-            <svg viewBox="-12 -6 692 348" role="img" aria-label="WhatsApp4U architecture showing a mobile WhatsApp chat with verified tick and quick-reply pills connected through the WhatsApp4U Routing Core to the Meta Template Engine, Multi-Agent Sales Desk and CRM4U Deal Sync">
+            <svg viewBox="-12 -6 692 348" role="img" aria-label="WhatsApp4U architecture showing a mobile WhatsApp chat with verified tick and quick-reply pills connected through the WhatsApp4U Routing Core to the Meta Template Engine, Multi-Agent Sales Desk and Team Routing">
               <defs>
                 <linearGradient id="waHbCore" x1="278" y1="110" x2="394" y2="226" gradientUnits="userSpaceOnUse">
                   <stop offset="0%" stop-color="#10B981"/><stop offset="100%" stop-color="#0B6E5F"/>
@@ -911,7 +684,7 @@ get_header();
                 <rect x="317" y="125" width="38" height="38" rx="12" fill="rgba(255,255,255,.2)"/>
                 <use href="#i-whatsapp" x="326" y="134" width="20" height="20" color="#FFFFFF"/>
                 <text x="336" y="185" text-anchor="middle" fill="#FFFFFF" font-family="IBM Plex Sans,sans-serif" font-size="13" font-weight="700">Routing Core</text>
-                <text x="336" y="203" text-anchor="middle" fill="#D4F1FF" font-family="Inter,sans-serif" font-size="10" font-weight="600">WACRM · Official API</text>
+                <text x="336" y="203" text-anchor="middle" fill="#D4F1FF" font-family="Inter,sans-serif" font-size="10" font-weight="600">WhatsApp4U · Official API</text>
                 <circle cx="278" cy="168" r="4.8" fill="#08243E"/><circle cx="278" cy="168" r="3" fill="#25D366"/>
                 <circle cx="394" cy="150" r="3.2" fill="#25D366"/><circle cx="394" cy="168" r="3.4" fill="#4ADE80"/><circle cx="394" cy="186" r="3.2" fill="#4ADE80"/>
               </g>
@@ -938,12 +711,12 @@ get_header();
                 <circle cx="448" cy="168" r="3" fill="#25D366"/>
               </g>
 
-              <!-- Node: CRM4U Sync -->
+              <!-- Node: Team Routing -->
               <g>
                 <rect x="448" y="224" width="192" height="74" rx="18" fill="#102545"/>
                 <rect x="463" y="242" width="38" height="38" rx="12" fill="#0F3D2E"/>
                 <use href="#i-chart" x="473" y="252" width="18" height="18" color="#4ADE80"/>
-                <text x="513" y="257" fill="#FFFFFF" font-family="IBM Plex Sans,sans-serif" font-size="12" font-weight="700">CRM4U Sync</text>
+                <text x="513" y="257" fill="#FFFFFF" font-family="IBM Plex Sans,sans-serif" font-size="12" font-weight="700">Team Routing</text>
                 <text x="513" y="275" fill="#86EFAC" font-family="Inter,sans-serif" font-size="10.5">wa_id · UTM · Owner</text>
                 <circle cx="448" cy="261" r="4.8" fill="#0A1E3A"/>
                 <circle cx="448" cy="261" r="3" fill="#25D366"/>
@@ -983,7 +756,7 @@ get_header();
             <span class="w4u-bento-ico"><svg aria-hidden="true"><use href="#i-layers"/></svg></span>
             <span class="w4u-bento-kicker">04 · Handover</span>
           </div>
-          <h3>CRM Performance Insights</h3>
+          <h3>Conversation Insights</h3>
           <p>Review conversation activity.</p>
           <div class="w4u-hbento-pill" aria-hidden="true"><span>Template Library</span><i>→</i><b>Recorded Playbook</b></div>
         </div>
@@ -1000,13 +773,13 @@ get_header();
   <div class="container w4u-pfaq-grid">
     <aside class="w4u-pfaq-aside reveal">
       <span class="eyebrow">08 · Frequently Asked Questions</span>
-      <h2 class="section-title" id="faq-title">Answers to your most important <span class="text-gradient">WhatsApp CRM questions.</span></h2>
-      <p class="section-copy">Manage customer communication with powerful WhatsApp CRM and automation solutions.</p>
+      <h2 class="section-title" id="faq-title">Answers <span class="text-gradient">before you set up.</span></h2>
+      <p class="section-copy">The questions Indian SMEs ask us most about WhatsApp for business.</p>
 
       <div class="w4u-pfaq-concierge">
         <div class="w4u-pfaq-status"><i></i>WhatsApp4U desk online</div>
-        <strong>Your WhatsApp shouldn't just receive messages. Turn conversations into business opportunities.</strong>
-        <p>Manage customer communication, automate supported workflows, and organize sales activities with advanced WhatsApp CRM solutions.</p>
+        <strong>Is WhatsApp the right first step for your business?</strong>
+        <p>Ask for the free digital presence assessment. We look at where your enquiries currently come from and tell you whether WhatsApp, the website or search should come first.</p>
         <div class="w4u-pfaq-actions">
           <a class="btn btn-primary" href="#contact">Explore WhatsApp4U <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
           <a class="btn btn-secondary" href="https://wa.me/917007607191?text=Hello%20Build4U%20team%2C%20I%27d%20like%20to%20discuss%20a%20WhatsApp4U%20project." target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Chat on WhatsApp</a>
@@ -1019,13 +792,13 @@ get_header();
         <h3>
           <button class="faq-q w4u-pfaq-q" type="button" aria-expanded="true" aria-controls="whatsapp-faq-answer-1">
             <span class="w4u-pfaq-num">01</span>
-            <span class="w4u-pfaq-question">What is WhatsApp Business CRM?</span>
+            <span class="w4u-pfaq-question">What is the WhatsApp Business Platform?</span>
             <span class="w4u-pfaq-orb" aria-hidden="true"><svg class="icon"><use href="#i-chevron-down"/></svg></span>
           </button>
         </h3>
         <div class="faq-a w4u-pfaq-a" id="whatsapp-faq-answer-1" aria-hidden="false">
           <div>
-            <p>WhatsApp Business CRM combines WhatsApp messaging with customer management, team collaboration, sales tracking, and communication workflows.</p>
+            <p>It is the official business API from Meta. It lets a business send and receive messages at scale with approved templates, team access and integration options — unlike the free consumer app.</p>
           </div>
         </div>
       </article>
@@ -1034,13 +807,13 @@ get_header();
         <h3>
           <button class="faq-q w4u-pfaq-q" type="button" aria-expanded="false" aria-controls="whatsapp-faq-answer-2">
             <span class="w4u-pfaq-num">02</span>
-            <span class="w4u-pfaq-question">What are the best WhatsApp CRM features?</span>
+            <span class="w4u-pfaq-question">Will my customers need to install anything?</span>
             <span class="w4u-pfaq-orb" aria-hidden="true"><svg class="icon"><use href="#i-chevron-down"/></svg></span>
           </button>
         </h3>
         <div class="faq-a w4u-pfaq-a" id="whatsapp-faq-answer-2" aria-hidden="true" inert>
           <div>
-            <p>Important features include a shared inbox, contact management, messaging automation, sales pipelines, and performance reporting.</p>
+            <p>No. Customers message you on the WhatsApp they already use. Only your team works inside the business platform.</p>
           </div>
         </div>
       </article>
@@ -1049,13 +822,13 @@ get_header();
         <h3>
           <button class="faq-q w4u-pfaq-q" type="button" aria-expanded="false" aria-controls="whatsapp-faq-answer-3">
             <span class="w4u-pfaq-num">03</span>
-            <span class="w4u-pfaq-question">Can WhatsApp4U automate customer messages?</span>
+            <span class="w4u-pfaq-question">Can my existing phone number be used?</span>
             <span class="w4u-pfaq-orb" aria-hidden="true"><svg class="icon"><use href="#i-chevron-down"/></svg></span>
           </button>
         </h3>
         <div class="faq-a w4u-pfaq-a" id="whatsapp-faq-answer-3" aria-hidden="true" inert>
           <div>
-            <p>Supported workflows can include approved message templates, automated communication, and AI-assisted responses.</p>
+            <p>In many cases yes, subject to Meta's eligibility rules for that number. We check this during setup and explain the options before anything is migrated.</p>
           </div>
         </div>
       </article>
@@ -1064,13 +837,13 @@ get_header();
         <h3>
           <button class="faq-q w4u-pfaq-q" type="button" aria-expanded="false" aria-controls="whatsapp-faq-answer-4">
             <span class="w4u-pfaq-num">04</span>
-            <span class="w4u-pfaq-question">Can multiple agents manage WhatsApp conversations?</span>
+            <span class="w4u-pfaq-question">How do you avoid number bans?</span>
             <span class="w4u-pfaq-orb" aria-hidden="true"><svg class="icon"><use href="#i-chevron-down"/></svg></span>
           </button>
         </h3>
         <div class="faq-a w4u-pfaq-a" id="whatsapp-faq-answer-4" aria-hidden="true" inert>
           <div>
-            <p>Yes. The referenced WACRM platform supports multiple team members, conversation assignments, and role-based access.</p>
+            <p>We use official platform access, approved templates and consent-based messaging only. We do not use browser automation or scraped contact lists.</p>
           </div>
         </div>
       </article>
@@ -1079,13 +852,13 @@ get_header();
         <h3>
           <button class="faq-q w4u-pfaq-q" type="button" aria-expanded="false" aria-controls="whatsapp-faq-answer-5">
             <span class="w4u-pfaq-num">05</span>
-            <span class="w4u-pfaq-question">Does WhatsApp4U support WhatsApp broadcast campaigns?</span>
+            <span class="w4u-pfaq-question">Can several people in my team reply?</span>
             <span class="w4u-pfaq-orb" aria-hidden="true"><svg class="icon"><use href="#i-chevron-down"/></svg></span>
           </button>
         </h3>
         <div class="faq-a w4u-pfaq-a" id="whatsapp-faq-answer-5" aria-hidden="true" inert>
           <div>
-            <p>The platform supports personalized campaigns using approved templates and applicable recipient permissions.</p>
+            <p>Yes. Multi-user workflows give your team shared access with clear ownership, so conversations are answered rather than left unread.</p>
           </div>
         </div>
       </article>
@@ -1094,13 +867,13 @@ get_header();
         <h3>
           <button class="faq-q w4u-pfaq-q" type="button" aria-expanded="false" aria-controls="whatsapp-faq-answer-6">
             <span class="w4u-pfaq-num">06</span>
-            <span class="w4u-pfaq-question">Can WhatsApp CRM help manage sales leads?</span>
+            <span class="w4u-pfaq-question">Does WhatsApp connect to my other channels?</span>
             <span class="w4u-pfaq-orb" aria-hidden="true"><svg class="icon"><use href="#i-chevron-down"/></svg></span>
           </button>
         </h3>
         <div class="faq-a w4u-pfaq-a" id="whatsapp-faq-answer-6" aria-hidden="true" inert>
           <div>
-            <p>Yes. Connected CRM features can organize customer enquiries, deal stages, follow-ups, and sales activities.</p>
+            <p>It can. Website forms, email and social enquiries can be routed alongside WhatsApp so follow-up happens in one place.</p>
           </div>
         </div>
       </article>
@@ -1116,14 +889,14 @@ get_header();
       <div class="w4u-launchpad-copy">
         <span class="eyebrow eyebrow--light">Ready when you are</span>
         <h2>Your WhatsApp shouldn't just receive messages. Turn conversations into business opportunities.</h2>
-        <p>Manage customer communication, automate supported workflows, and organize sales activities with advanced WhatsApp CRM solutions.</p>
+        <p>Manage customer communication and automate supported workflows with the official WhatsApp Business Platform.</p>
       </div>
       <div class="w4u-launchpad-actions">
-        <a class="btn btn-primary" href="#contact">Request My CRM Demo <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+        <a class="btn btn-primary" href="#contact">Request WhatsApp Consultation <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
         <a class="btn btn-outline-light" href="https://wa.me/917007607191?text=Hello%20Build4U%20team%2C%20I%27d%20like%20to%20discuss%20a%20WhatsApp4U%20project." target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Chat on WhatsApp</a>
       </div>
     </div>
   </div>
 </section>
 </main>
-<?php get_footer(); ?>
+<?php get_footer; ?>

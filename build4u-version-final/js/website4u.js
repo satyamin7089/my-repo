@@ -194,7 +194,7 @@
     // hardcoded fallbacks so its behaviour is unchanged.
     const defaultCaption =
       section.dataset.fcDefault ||
-      '<strong>Automated pipeline:</strong> Hover or tap any stage above — every website enquiry syncs to CRM4U, creates a Deal and assigns your salesperson automatically.';
+      '<strong>Enquiry pipeline:</strong> Hover or tap any stage above — every website enquiry is captured with its source, then routed to the right person for follow-up.';
 
     const captions = [];
     $$('[data-fc-step-caption]', section).forEach((node) => {
@@ -204,9 +204,9 @@
     const fallbackCaptions = [
       '<strong>01 · SEO &amp; AI Discovery:</strong> Clean semantic HTML and structured schema help Google rank your pages and AI tools recommend your business.',
       '<strong>02 · Website Form Submit:</strong> Visitor submits your fast native enquiry form — spam-checked and tagged with exact service &amp; source page.',
-      '<strong>03 · CRM4U Auto-Sync:</strong> Verified enquiry syncs immediately to CRM4U and creates a Contact &amp; Deal record automatically.',
+      '<strong>03 · Enquiry Capture:</strong> The verified enquiry is logged immediately with its source and routed to your team.',
       '<strong>04 · Salesperson Auto-Assign:</strong> Routing rules match service or city and assign the Deal to the right salesperson automatically.',
-      '<strong>05 · Parallel Follow-Up Alerts:</strong> Instant WhatsApp/email confirmation goes to the buyer while a live alert &amp; CRM task notifies your salesperson.'
+      '<strong>05 · Parallel Follow-Up Alerts:</strong> Instant WhatsApp or email confirmation goes to the buyer while a live alert notifies your salesperson.'
     ];
     for (let i = 0; i < fallbackCaptions.length; i++) {
       if (!captions[i]) captions[i] = fallbackCaptions[i];
@@ -1053,7 +1053,7 @@
     const waLink = $('[data-scope-wa]', planner);
 
     let foundation = 'Business Website';
-    const addons = new Set(['Native CRM Lead Sync', 'WhatsApp Hand-off']);
+    const addons = new Set(['Native Enquiry Sync', 'WhatsApp Hand-off']);
 
     const updateBrief = () => {
       if (baseOut) baseOut.textContent = foundation;
