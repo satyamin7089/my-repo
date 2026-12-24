@@ -3335,3 +3335,70 @@ body.admin-bar #main.b4u-final-content{--b4u-wp-admin-offset:32px}
   #main.b4u-final-content .b4u-checklist { padding: 24px 18px; }
   #main.b4u-final-content .b4u-faq-a { padding-left: 22px; }
 }
+
+/* ==========================================================================
+   Pillar cards: full-cover link plus FAQ / Knowledge Hub entry points.
+   ========================================================================== */
+#main.b4u-final-content .tech-pillar-cover{position:absolute;inset:0;z-index:1;border-radius:inherit;transition:box-shadow .35s var(--ease)}
+#main.b4u-final-content .tech-pillar-cover:focus-visible{outline:2px solid #155eea;outline-offset:-4px;box-shadow:0 0 0 6px rgba(21,94,234,.14)}
+#main.b4u-final-content .tech-pillar>*:not(.tech-pillar-cover){position:relative;z-index:2}
+#main.b4u-final-content .tech-pillar-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+#main.b4u-final-content .tech-pillar-faq,#main.b4u-final-content .tech-pillar-kh{display:inline-flex;align-items:center;gap:7px;padding:9px 14px;border-radius:999px;font-size:.72rem;font-weight:700;letter-spacing:.005em;line-height:1;text-decoration:none;transition:transform .25s var(--ease),box-shadow .25s var(--ease),background .25s var(--ease)}
+#main.b4u-final-content .tech-pillar-faq{color:#155eea;background:linear-gradient(145deg,#ffffff,#eef5ff);box-shadow:0 0 0 1px #dbe7f8,0 10px 20px -16px rgba(23,67,135,.65)}
+#main.b4u-final-content .tech-pillar-faq:hover{transform:translateY(-2px);background:linear-gradient(145deg,#eaf3ff,#dbe9ff);box-shadow:0 0 0 1px #b9d3f7,0 16px 26px -18px rgba(23,67,135,.8)}
+#main.b4u-final-content .tech-pillar-kh{color:#00708f;background:linear-gradient(145deg,#ffffff,#e8f8fb);box-shadow:0 0 0 1px #d3eef5,0 10px 20px -16px rgba(0,150,199,.55)}
+#main.b4u-final-content .tech-pillar-kh:hover{transform:translateY(-2px);background:linear-gradient(145deg,#e4f8fd,#d3f1f9);box-shadow:0 0 0 1px #a9e2ef,0 16px 26px -18px rgba(0,150,199,.7)}
+#main.b4u-final-content .tech-pillar--green .tech-pillar-faq{color:#0f9d6b;box-shadow:0 0 0 1px #cfeee1,0 10px 20px -16px rgba(18,169,113,.6)}
+#main.b4u-final-content .tech-pillar--violet .tech-pillar-faq{color:#6d4aff;box-shadow:0 0 0 1px #ded6ff,0 10px 20px -16px rgba(109,74,255,.55)}
+
+/* ==========================================================================
+   Service details: five solutions as tabs.
+   ========================================================================== */
+#main.b4u-final-content .b4u-tabbar{display:flex;flex-wrap:wrap;gap:8px;margin-top:34px;padding:9px;border-radius:22px;background:rgba(255,255,255,.74);box-shadow:0 0 0 1px rgba(11,22,38,.06),0 26px 54px -42px rgba(23,67,135,.65);backdrop-filter:blur(16px)}
+#main.b4u-final-content .b4u-tab{display:flex;flex:1 1 148px;flex-direction:column;gap:2px;min-width:132px;padding:12px 16px;border:0;border-radius:15px;background:transparent;color:#6b7f99;text-align:left;cursor:pointer;transition:background .25s var(--ease),box-shadow .25s var(--ease),transform .25s var(--ease)}
+#main.b4u-final-content .b4u-tab b{font-family:'IBM Plex Sans',sans-serif;font-size:.92rem;font-weight:600;color:#0b1626;letter-spacing:-.01em}
+#main.b4u-final-content .b4u-tab span{font-size:.67rem;font-weight:600;letter-spacing:.02em;color:#8195ae}
+#main.b4u-final-content .b4u-tab:hover{background:#f4f9ff;transform:translateY(-1px)}
+#main.b4u-final-content .b4u-tab.is-active{background:linear-gradient(145deg,#ffffff,#eaf3ff);box-shadow:0 0 0 1px #cfe1f9,0 18px 32px -24px rgba(23,67,135,.85)}
+#main.b4u-final-content .b4u-tab.is-active b{color:#0b3fa8}
+#main.b4u-final-content .b4u-tab.is-active span{color:#3f7ad0}
+#main.b4u-final-content .b4u-tab:focus-visible{outline:2px solid #155eea;outline-offset:2px}
+#main.b4u-final-content .b4u-tabpanels{position:relative}
+#main.b4u-final-content .b4u-tabpanel[hidden]{display:none}
+#main.b4u-final-content .b4u-tabpanel.is-active{display:block;animation:b4uTabIn .5s var(--ease) both}
+@keyframes b4uTabIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+
+/* ==========================================================================
+   Home: Knowledge Hub section.
+   ========================================================================== */
+#main.b4u-final-content .b4u-kh{padding:84px 0;background:linear-gradient(180deg,#eef3f9 0%,#f8fbff 100%)}
+#main.b4u-final-content .b4u-kh-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:38px}
+#main.b4u-final-content .b4u-kh-card{display:flex;flex-direction:column;gap:12px;padding:24px 22px 22px;border-radius:20px;background:linear-gradient(160deg,#ffffff,#f5faff);box-shadow:0 0 0 1px rgba(11,22,38,.055),0 24px 46px -36px rgba(23,67,135,.65);text-decoration:none;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+#main.b4u-final-content .b4u-kh-card:hover{transform:translateY(-6px);box-shadow:0 0 0 1px rgba(21,94,234,.2),0 32px 58px -34px rgba(23,67,135,.75)}
+#main.b4u-final-content .b4u-kh-ico{display:grid;place-items:center;width:44px;height:44px;border-radius:14px;color:#fff;background:linear-gradient(145deg,#4b9aff,#155eea);box-shadow:0 14px 26px -14px rgba(21,94,234,.7),inset 0 1px 0 rgba(255,255,255,.4)}
+#main.b4u-final-content .b4u-kh-ico svg{width:22px;height:22px}
+#main.b4u-final-content .b4u-kh-card:nth-child(2) .b4u-kh-ico{background:linear-gradient(145deg,#3ddc97,#12a971);box-shadow:0 14px 26px -14px rgba(18,169,113,.65),inset 0 1px 0 rgba(255,255,255,.4)}
+#main.b4u-final-content .b4u-kh-card:nth-child(4) .b4u-kh-ico{background:linear-gradient(145deg,#22c3e6,#0a8fc0);box-shadow:0 14px 26px -14px rgba(10,143,192,.6),inset 0 1px 0 rgba(255,255,255,.4)}
+#main.b4u-final-content .b4u-kh-card:nth-child(5) .b4u-kh-ico{background:linear-gradient(145deg,#9d86ff,#6d4aff);box-shadow:0 14px 26px -14px rgba(109,74,255,.6),inset 0 1px 0 rgba(255,255,255,.4)}
+#main.b4u-final-content .b4u-kh-card b{font-size:.95rem;font-weight:700;color:#0b1626;letter-spacing:-.01em}
+#main.b4u-final-content .b4u-kh-card small{font-size:.78rem;line-height:1.65;color:#5d7493}
+#main.b4u-final-content .b4u-kh-card::after{content:'\2192';margin-top:auto;padding-top:10px;font-size:.9rem;font-weight:700;color:#a3b6cd;transition:transform .3s var(--ease),color .3s var(--ease)}
+#main.b4u-final-content .b4u-kh-card:hover::after{transform:translateX(4px);color:#155eea}
+#main.b4u-final-content .b4u-kh-cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:36px}
+
+@media (max-width:1180px){
+  #main.b4u-final-content .b4u-kh-grid{grid-template-columns:repeat(3,1fr)}
+  #main.b4u-final-content .b4u-kh-card:nth-child(4),#main.b4u-final-content .b4u-kh-card:nth-child(5){grid-column:span 1}
+}
+@media (max-width:820px){
+  #main.b4u-final-content .b4u-kh-grid{grid-template-columns:repeat(2,1fr)}
+  #main.b4u-final-content .b4u-tabbar{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  #main.b4u-final-content .b4u-tabbar::-webkit-scrollbar{display:none}
+  #main.b4u-final-content .b4u-tab{flex:0 0 auto;min-width:148px}
+  #main.b4u-final-content .tech-pillar-links{margin-top:12px}
+  #main.b4u-final-content .tech-pillar-faq,#main.b4u-final-content .tech-pillar-kh{padding:8px 12px;font-size:.68rem}
+}
+@media (max-width:560px){
+  #main.b4u-final-content .b4u-kh-grid{grid-template-columns:1fr}
+  #main.b4u-final-content .b4u-kh{padding:64px 0}
+}

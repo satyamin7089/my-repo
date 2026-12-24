@@ -74,11 +74,9 @@ function build4u_menu_fallback( $location ) {
 
 	$fallbacks = array(
 		'primary'          => array(
-			build4u_menu_node( 'Solutions', '/solutions/', '', $services ),
-			build4u_menu_node( 'Solutions', '/solutions/' ),
-			build4u_menu_node( 'Case Studies', '/case-studies/' ),
-			build4u_menu_node( 'Pricing', '/pricing/' ),
-			build4u_menu_node( 'Resources', '/resources/' ),
+			build4u_menu_node( 'Solutions', '/services/', '', $services ),
+			build4u_menu_node( 'Knowledge Hub', '/knowledge-hub/' ),
+			build4u_menu_node( 'FAQ', '/faq/' ),
 			build4u_menu_node( 'About', '/about/' ),
 			build4u_menu_node( 'Contact us', '/contact/' ),
 		),
@@ -91,14 +89,14 @@ function build4u_menu_fallback( $location ) {
 		),
 		'footer-company'   => array(
 			build4u_menu_node( 'About', '/about/' ),
-			build4u_menu_node( 'Case Studies', '/case-studies/' ),
+			build4u_menu_node( 'Knowledge Hub', '/knowledge-hub/' ),
+			build4u_menu_node( 'FAQ', '/faq/' ),
 			build4u_menu_node( 'Contact', '/contact/' ),
 		),
 		'footer-resources' => array(
-			build4u_menu_node( 'Digital presence checklist', '/resources/' ),
-			build4u_menu_node( 'FAQs', '/#faq' ),
-			build4u_menu_node( 'Pricing', '/pricing/' ),
-			build4u_menu_node( 'Solutions', '/solutions/' ),
+			build4u_menu_node( 'Knowledge Hub', '/knowledge-hub/' ),
+			build4u_menu_node( 'FAQs', '/faq/' ),
+			build4u_menu_node( 'Contact', '/contact/' ),
 		),
 		'footer-legal'     => array(
 			build4u_menu_node( 'Privacy Policy', '/privacy-policy/' ),
@@ -422,7 +420,7 @@ function build4u_brand_logo() {
  * @return string
  */
 function build4u_drawer_icon( $url ) {
-	$map = array( 'solutions' => 'grid', 'case-studies' => 'clipboard', 'pricing' => 'tag', 'resources' => 'file', 'about' => 'info', 'contact' => 'mail', 'live-demo' => 'play' );
+	$map = array( 'services' => 'grid', 'knowledge-hub' => 'file', 'faq' => 'info', 'about' => 'info', 'contact' => 'mail', 'live-demo' => 'play' );
 	foreach ( $map as $slug => $icon ) {
 		if ( false !== strpos( $url, '/' . $slug ) ) {
 			return $icon;

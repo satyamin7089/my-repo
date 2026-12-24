@@ -185,11 +185,11 @@ get_header();
     <div class="container">
       <div class="section-head section-head--center reveal"><span class="eyebrow eyebrow--center">The five-solution ecosystem</span><h2 class="section-title" id="pillars-title">One ecosystem. <span class="text-gradient">Five ways to grow.</span></h2><p class="section-copy">Start with one solution or combine them. Each is built to work with the others.</p></div>
       <div class="tech-pillar-grid">
-        <a class="tech-pillar reveal" href="<?php echo esc_url( home_url( '/services/website4u/' ) ); ?>" aria-label="Explore the Website4u solution"><div class="tech-pillar-top"><span class="tech-pillar-icon"><svg aria-hidden="true"><use href="#i-web"/></svg></span><span class="tech-pillar-number">01</span></div><div class="tech-pillar-head"><div class="tech-pillar-titles"><h3>Website4U</h3><span class="tech-pillar-badge">Website development</span></div><span class="tech-pillar-thumb" aria-hidden="true"><svg viewBox="0 0 116 74" fill="none"><defs><linearGradient id="tpWebCta" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2477FF"/><stop offset="1" stop-color="#00C6FF"/></linearGradient></defs><rect x="4" y="5" width="108" height="64" rx="11" fill="#F8FBFF" stroke="#DCE8F8" stroke-width="1.6"/><path d="M15 5h86a11 11 0 0 1 11 11v4H4v-4A11 11 0 0 1 15 5Z" fill="#EAF3FF"/><circle cx="13" cy="12.5" r="2.2" fill="#FF7B8B"/><circle cx="20" cy="12.5" r="2.2" fill="#FFD166"/><circle cx="27" cy="12.5" r="2.2" fill="#3DDC97"/><rect x="36" y="10" width="44" height="5" rx="2.5" fill="#D5E6FA"/><rect x="13" y="27" width="38" height="6" rx="3" fill="#1849A9"/><rect x="13" y="36" width="29" height="4.5" rx="2.25" fill="#90B4E8"/><rect x="13" y="43.5" width="34" height="4.5" rx="2.25" fill="#C4D9F5"/><rect x="13" y="53" width="30" height="9" rx="4.5" fill="url(#tpWebCta)"/><circle cx="84" cy="44" r="16.5" stroke="#E2EEFC" stroke-width="4.2"/><circle cx="84" cy="44" r="16.5" stroke="url(#tpWebCta)" stroke-width="4.2" stroke-linecap="round" stroke-dasharray="96 110" transform="rotate(-90 84 44)"/><text x="84" y="44" dominant-baseline="central" text-anchor="middle" fill="#0B1F44" font-family="IBM Plex Sans,sans-serif" font-size="11.5" font-weight="700">99</text></svg></span></div><p>Professional websites designed to attract visitors and convert them into enquiries.</p><div class="tech-pillar-foot"><span class="tech-pillar-signal"><svg aria-hidden="true"><use href="#i-bolt"/></svg>Signals: speed, visits, enquiry actions</span></div><span class="tech-pillar-visit" aria-hidden="true"><svg><use href="#i-arrow-up-right"/></svg></span></a>
-        <a class="tech-pillar tech-pillar--green reveal" href="<?php echo esc_url( home_url( '/services/whatsapp4u/' ) ); ?>" aria-label="Explore the Whatsapp4u solution" style="--delay:60ms"><div class="tech-pillar-top"><span class="tech-pillar-icon"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg></span><span class="tech-pillar-number">02</span></div><div class="tech-pillar-head"><div class="tech-pillar-titles"><h3>WhatsApp4U</h3><span class="tech-pillar-badge tech-pillar-badge--green">WhatsApp Business API</span></div><span class="tech-pillar-thumb" aria-hidden="true"><svg viewBox="0 0 116 74" fill="none"><defs><linearGradient id="tpWaGrad" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#25D366"/><stop offset="1" stop-color="#128C7E"/></linearGradient></defs><rect x="4" y="5" width="108" height="64" rx="11" fill="#F6FCF9" stroke="#D1EEE2" stroke-width="1.6"/><path d="M15 5h86a11 11 0 0 1 11 11v5H4v-5A11 11 0 0 1 15 5Z" fill="url(#tpWaGrad)"/><circle cx="15" cy="13" r="4" fill="#E6FFF5"/><rect x="23" y="10.5" width="36" height="5" rx="2.5" fill="#D5FBEA"/><rect x="86" y="9.5" width="19" height="7" rx="3.5" fill="rgba(255,255,255,.24)"/><rect x="12" y="26" width="56" height="14" rx="6" fill="#E6F1FB"/><rect x="18" y="31" width="38" height="4" rx="2" fill="#6E93BC"/><rect x="38" y="45" width="66" height="16" rx="7" fill="url(#tpWaGrad)"/><rect x="45" y="51" width="36" height="4" rx="2" fill="#E9FFF6"/><path d="m88 53 2.6 2.6 5-5.2m-3.2 5.2 2.6 2.6 5-5.2" stroke="#E9FFF6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><p>Connect customer enquiries, sales, notifications and support through the WhatsApp Business Platform.</p><div class="tech-pillar-foot"><span class="tech-pillar-signal"><svg aria-hidden="true"><use href="#i-bolt"/></svg>Signals: replies, response, resolution</span></div><span class="tech-pillar-visit" aria-hidden="true"><svg><use href="#i-arrow-up-right"/></svg></span></a>
-        <a class="tech-pillar reveal" href="<?php echo esc_url( home_url( '/services/seo4u/' ) ); ?>" aria-label="Explore the Seo4u solution" style="--delay:120ms"><div class="tech-pillar-top"><span class="tech-pillar-icon"><svg aria-hidden="true"><use href="#i-seo"/></svg></span><span class="tech-pillar-number">03</span></div><div class="tech-pillar-head"><div class="tech-pillar-titles"><h3>SEO4U</h3><span class="tech-pillar-badge">Search engine optimisation</span></div><span class="tech-pillar-thumb" aria-hidden="true"><svg viewBox="0 0 116 74" fill="none"><defs><linearGradient id="tpSeoBar" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#00C6FF"/><stop offset="1" stop-color="#155EEA"/></linearGradient></defs><rect x="4" y="5" width="108" height="64" rx="11" fill="#F8FBFF" stroke="#DCE8F8" stroke-width="1.6"/><rect x="11" y="11" width="94" height="13" rx="6.5" fill="#EAF3FF"/><circle cx="19" cy="17.5" r="3.2" stroke="#155EEA" stroke-width="1.6"/><path d="m21.5 20 2.3 2.3" stroke="#155EEA" stroke-width="1.6" stroke-linecap="round"/><rect x="28" y="15.5" width="46" height="4" rx="2" fill="#8FB3E5"/><rect x="11" y="29" width="56" height="20" rx="6" fill="#E8F2FF"/><rect x="15" y="33" width="15" height="12" rx="3.5" fill="#155EEA"/><text x="22.5" y="39" dominant-baseline="central" text-anchor="middle" fill="#FFF" font-family="IBM Plex Sans,sans-serif" font-size="8.5" font-weight="700">#1</text><rect x="34" y="34.5" width="27" height="4" rx="2" fill="#1849A9"/><rect x="34" y="41" width="20" height="3.5" rx="1.75" fill="#7EA5DC"/><rect x="11" y="53" width="56" height="9" rx="4.5" fill="#EEF4FC"/><rect x="74" y="49" width="6.5" height="13" rx="2.5" fill="#C2D9F8"/><rect x="83" y="42" width="6.5" height="20" rx="2.5" fill="#8AB8F4"/><rect x="92" y="34" width="6.5" height="28" rx="2.5" fill="url(#tpSeoBar)"/><rect x="101" y="27" width="6.5" height="35" rx="2.5" fill="url(#tpSeoBar)"/></svg></span></div><p>Build sustainable organic visibility and attract qualified search traffic.</p><div class="tech-pillar-foot"><span class="tech-pillar-signal"><svg aria-hidden="true"><use href="#i-bolt"/></svg>Signals: visibility, clicks, enquiries</span></div><span class="tech-pillar-visit" aria-hidden="true"><svg><use href="#i-arrow-up-right"/></svg></span></a>
-        <a class="tech-pillar reveal" href="<?php echo esc_url( home_url( '/services/smo4u/' ) ); ?>" aria-label="Explore the Smo4u solution" style="--delay:180ms"><div class="tech-pillar-top"><span class="tech-pillar-icon"><svg aria-hidden="true"><use href="#i-social"/></svg></span><span class="tech-pillar-number">04</span></div><div class="tech-pillar-head"><div class="tech-pillar-titles"><h3>SMO4U</h3><span class="tech-pillar-badge">Social media optimisation</span></div><span class="tech-pillar-thumb" aria-hidden="true"><svg viewBox="0 0 116 74" fill="none"><defs><linearGradient id="tpSmoArt" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2477FF"/><stop offset=".55" stop-color="#00B4FF"/><stop offset="1" stop-color="#5CE1E6"/></linearGradient></defs><rect x="4" y="5" width="108" height="64" rx="11" fill="#F8FBFF" stroke="#DCE8F8" stroke-width="1.6"/><rect x="11" y="12" width="52" height="50" rx="8" fill="#FFF" stroke="#E3ECF9" stroke-width="1.3"/><rect x="15" y="16" width="44" height="27" rx="5.5" fill="url(#tpSmoArt)"/><circle cx="27" cy="27" r="6" fill="rgba(255,255,255,.32)"/><circle cx="45" cy="33" r="4" fill="rgba(255,255,255,.45)"/><rect x="15" y="47" width="32" height="4" rx="2" fill="#3B66A8"/><rect x="15" y="53.5" width="22" height="3.5" rx="1.75" fill="#A9C3E8"/><circle cx="86" cy="32" r="15.5" stroke="#E3EEFC" stroke-width="4"/><circle cx="86" cy="32" r="15.5" stroke="#2477FF" stroke-width="4" stroke-linecap="round" stroke-dasharray="73 100" transform="rotate(-90 86 32)"/><text x="86" y="32" dominant-baseline="central" text-anchor="middle" fill="#0B1F44" font-family="IBM Plex Sans,sans-serif" font-size="9.5" font-weight="700">74%</text><rect x="69" y="52" width="34" height="11" rx="5.5" fill="#EAF3FF"/><path d="M77.8 55.7a1.9 1.9 0 0 0-2.7 0l-.4.4-.4-.4a1.9 1.9 0 0 0-2.7 2.7l3.1 3.1 3.1-3.1a1.9 1.9 0 0 0 0-2.7Z" fill="#2477FF"/><rect x="82" y="55.8" width="15" height="3.6" rx="1.8" fill="#4A79C0"/></svg></span></div><p>Improve your brand presence, content consistency and engagement across social channels.</p><div class="tech-pillar-foot"><span class="tech-pillar-signal"><svg aria-hidden="true"><use href="#i-bolt"/></svg>Signals: reach, engagement, profile visits</span></div><span class="tech-pillar-visit" aria-hidden="true"><svg><use href="#i-arrow-up-right"/></svg></span></a>
-        <a class="tech-pillar tech-pillar--violet reveal" href="<?php echo esc_url( home_url( '/services/marketing4u/' ) ); ?>" aria-label="Explore the Marketing4u solution" style="--delay:240ms"><div class="tech-pillar-top"><span class="tech-pillar-icon"><svg aria-hidden="true"><use href="#i-email"/></svg></span><span class="tech-pillar-number">05</span></div><div class="tech-pillar-head"><div class="tech-pillar-titles"><h3>Marketing4U</h3><span class="tech-pillar-badge tech-pillar-badge--violet">Email marketing</span></div><span class="tech-pillar-thumb" aria-hidden="true"><svg viewBox="0 0 116 74" fill="none"><defs><linearGradient id="tpMktGrad" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9B84FF"/><stop offset="1" stop-color="#6D4AFF"/></linearGradient></defs><rect x="4" y="5" width="108" height="64" rx="11" fill="#FAF8FF" stroke="#E5DDFC" stroke-width="1.6"/><rect x="11" y="13" width="32" height="23" rx="6" fill="url(#tpMktGrad)"/><path d="m15 18 12 8.5L39 18" stroke="#FFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><rect x="49" y="14" width="55" height="8" rx="4" fill="#E9E3FF"/><rect x="49" y="14" width="55" height="8" rx="4" fill="url(#tpMktGrad)"/><rect x="49" y="26" width="55" height="8" rx="4" fill="#ECE7FE"/><rect x="49" y="26" width="40" height="8" rx="4" fill="#8C75FF"/><rect x="49" y="38" width="55" height="8" rx="4" fill="#E7F6F0"/><rect x="49" y="38" width="28" height="8" rx="4" fill="#18B98A"/><rect x="11" y="51" width="93" height="11" rx="5.5" fill="#F1ECFF"/><circle cx="19" cy="56.5" r="3" fill="#6D4AFF"/><rect x="26" y="54.8" width="44" height="3.5" rx="1.75" fill="#7E69D6"/><text x="93" y="56.5" dominant-baseline="central" text-anchor="middle" fill="#12966E" font-family="IBM Plex Sans,sans-serif" font-size="8.2" font-weight="700">+62%</text></svg></span></div><p>Use targeted and automated email communication to engage prospects and existing customers.</p><div class="tech-pillar-foot"><span class="tech-pillar-signal"><svg aria-hidden="true"><use href="#i-bolt"/></svg>Signals: opens, clicks, conversions</span></div><span class="tech-pillar-visit" aria-hidden="true"><svg><use href="#i-arrow-up-right"/></svg></span></a>
+        <article class="tech-pillar reveal"><a class="tech-pillar-cover" href="<?php echo esc_url( home_url( '/services/website4u/' ) ); ?>" aria-label="Explore the Website4U solution"></a><div class="tech-pillar-top"><span class="tech-pillar-icon"><svg aria-hidden="true"><use href="#i-web"/></svg></span><span class="tech-pillar-number">01</span></div><div class="tech-pillar-head"><div class="tech-pillar-titles"><h3>Website4U</h3><span class="tech-pillar-badge">Website development</span></div><span class="tech-pillar-thumb" aria-hidden="true"><svg viewBox="0 0 116 74" fill="none"><defs><linearGradient id="tpWebCta" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2477FF"/><stop offset="1" stop-color="#00C6FF"/></linearGradient></defs><rect x="4" y="5" width="108" height="64" rx="11" fill="#F8FBFF" stroke="#DCE8F8" stroke-width="1.6"/><path d="M15 5h86a11 11 0 0 1 11 11v4H4v-4A11 11 0 0 1 15 5Z" fill="#EAF3FF"/><circle cx="13" cy="12.5" r="2.2" fill="#FF7B8B"/><circle cx="20" cy="12.5" r="2.2" fill="#FFD166"/><circle cx="27" cy="12.5" r="2.2" fill="#3DDC97"/><rect x="36" y="10" width="44" height="5" rx="2.5" fill="#D5E6FA"/><rect x="13" y="27" width="38" height="6" rx="3" fill="#1849A9"/><rect x="13" y="36" width="29" height="4.5" rx="2.25" fill="#90B4E8"/><rect x="13" y="43.5" width="34" height="4.5" rx="2.25" fill="#C4D9F5"/><rect x="13" y="53" width="30" height="9" rx="4.5" fill="url(#tpWebCta)"/><circle cx="84" cy="44" r="16.5" stroke="#E2EEFC" stroke-width="4.2"/><circle cx="84" cy="44" r="16.5" stroke="url(#tpWebCta)" stroke-width="4.2" stroke-linecap="round" stroke-dasharray="96 110" transform="rotate(-90 84 44)"/><text x="84" y="44" dominant-baseline="central" text-anchor="middle" fill="#0B1F44" font-family="IBM Plex Sans,sans-serif" font-size="11.5" font-weight="700">99</text></svg></span></div><p>Professional websites designed to attract visitors and convert them into enquiries.</p><div class="tech-pillar-foot"><span class="tech-pillar-signal"><svg aria-hidden="true"><use href="#i-bolt"/></svg>Signals: speed, visits, enquiry actions</span></div><div class="tech-pillar-links"><a class="tech-pillar-faq" href="<?php echo esc_url( home_url( '/faq/' ) ); ?>?tab=website4u">Questions about Website4U</a><a class="tech-pillar-kh" href="<?php echo esc_url( home_url( '/knowledge-hub/' ) ); ?>">Knowledge Hub</a></div></article>
+        <article class="tech-pillar tech-pillar--green reveal"><a class="tech-pillar-cover" href="<?php echo esc_url( home_url( '/services/whatsapp4u/' ) ); ?>" aria-label="Explore the WhatsApp4U solution"></a><div class="tech-pillar-top"><span class="tech-pillar-icon"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg></span><span class="tech-pillar-number">02</span></div><div class="tech-pillar-head"><div class="tech-pillar-titles"><h3>WhatsApp4U</h3><span class="tech-pillar-badge tech-pillar-badge--green">WhatsApp Business API</span></div><span class="tech-pillar-thumb" aria-hidden="true"><svg viewBox="0 0 116 74" fill="none"><defs><linearGradient id="tpWaGrad" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#25D366"/><stop offset="1" stop-color="#128C7E"/></linearGradient></defs><rect x="4" y="5" width="108" height="64" rx="11" fill="#F6FCF9" stroke="#D1EEE2" stroke-width="1.6"/><path d="M15 5h86a11 11 0 0 1 11 11v5H4v-5A11 11 0 0 1 15 5Z" fill="url(#tpWaGrad)"/><circle cx="15" cy="13" r="4" fill="#E6FFF5"/><rect x="23" y="10.5" width="36" height="5" rx="2.5" fill="#D5FBEA"/><rect x="86" y="9.5" width="19" height="7" rx="3.5" fill="rgba(255,255,255,.24)"/><rect x="12" y="26" width="56" height="14" rx="6" fill="#E6F1FB"/><rect x="18" y="31" width="38" height="4" rx="2" fill="#6E93BC"/><rect x="38" y="45" width="66" height="16" rx="7" fill="url(#tpWaGrad)"/><rect x="45" y="51" width="36" height="4" rx="2" fill="#E9FFF6"/><path d="m88 53 2.6 2.6 5-5.2m-3.2 5.2 2.6 2.6 5-5.2" stroke="#E9FFF6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><p>Connect customer enquiries, sales, notifications and support through the WhatsApp Business Platform.</p><div class="tech-pillar-foot"><span class="tech-pillar-signal"><svg aria-hidden="true"><use href="#i-bolt"/></svg>Signals: replies, response, resolution</span></div><div class="tech-pillar-links"><a class="tech-pillar-faq" href="<?php echo esc_url( home_url( '/faq/' ) ); ?>?tab=whatsapp4u">Questions about WhatsApp4U</a><a class="tech-pillar-kh" href="<?php echo esc_url( home_url( '/knowledge-hub/' ) ); ?>">Knowledge Hub</a></div></article>
+        <article class="tech-pillar reveal"><a class="tech-pillar-cover" href="<?php echo esc_url( home_url( '/services/seo4u/' ) ); ?>" aria-label="Explore the SEO4U solution"></a><div class="tech-pillar-top"><span class="tech-pillar-icon"><svg aria-hidden="true"><use href="#i-seo"/></svg></span><span class="tech-pillar-number">03</span></div><div class="tech-pillar-head"><div class="tech-pillar-titles"><h3>SEO4U</h3><span class="tech-pillar-badge">Search engine optimisation</span></div><span class="tech-pillar-thumb" aria-hidden="true"><svg viewBox="0 0 116 74" fill="none"><defs><linearGradient id="tpSeoBar" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#00C6FF"/><stop offset="1" stop-color="#155EEA"/></linearGradient></defs><rect x="4" y="5" width="108" height="64" rx="11" fill="#F8FBFF" stroke="#DCE8F8" stroke-width="1.6"/><rect x="11" y="11" width="94" height="13" rx="6.5" fill="#EAF3FF"/><circle cx="19" cy="17.5" r="3.2" stroke="#155EEA" stroke-width="1.6"/><path d="m21.5 20 2.3 2.3" stroke="#155EEA" stroke-width="1.6" stroke-linecap="round"/><rect x="28" y="15.5" width="46" height="4" rx="2" fill="#8FB3E5"/><rect x="11" y="29" width="56" height="20" rx="6" fill="#E8F2FF"/><rect x="15" y="33" width="15" height="12" rx="3.5" fill="#155EEA"/><text x="22.5" y="39" dominant-baseline="central" text-anchor="middle" fill="#FFF" font-family="IBM Plex Sans,sans-serif" font-size="8.5" font-weight="700">#1</text><rect x="34" y="34.5" width="27" height="4" rx="2" fill="#1849A9"/><rect x="34" y="41" width="20" height="3.5" rx="1.75" fill="#7EA5DC"/><rect x="11" y="53" width="56" height="9" rx="4.5" fill="#EEF4FC"/><rect x="74" y="49" width="6.5" height="13" rx="2.5" fill="#C2D9F8"/><rect x="83" y="42" width="6.5" height="20" rx="2.5" fill="#8AB8F4"/><rect x="92" y="34" width="6.5" height="28" rx="2.5" fill="url(#tpSeoBar)"/><rect x="101" y="27" width="6.5" height="35" rx="2.5" fill="url(#tpSeoBar)"/></svg></span></div><p>Build sustainable organic visibility and attract qualified search traffic.</p><div class="tech-pillar-foot"><span class="tech-pillar-signal"><svg aria-hidden="true"><use href="#i-bolt"/></svg>Signals: visibility, clicks, enquiries</span></div><div class="tech-pillar-links"><a class="tech-pillar-faq" href="<?php echo esc_url( home_url( '/faq/' ) ); ?>?tab=seo4u">Questions about SEO4U</a><a class="tech-pillar-kh" href="<?php echo esc_url( home_url( '/knowledge-hub/' ) ); ?>">Knowledge Hub</a></div></article>
+        <article class="tech-pillar reveal"><a class="tech-pillar-cover" href="<?php echo esc_url( home_url( '/services/smo4u/' ) ); ?>" aria-label="Explore the SMO4U solution"></a><div class="tech-pillar-top"><span class="tech-pillar-icon"><svg aria-hidden="true"><use href="#i-social"/></svg></span><span class="tech-pillar-number">04</span></div><div class="tech-pillar-head"><div class="tech-pillar-titles"><h3>SMO4U</h3><span class="tech-pillar-badge">Social media optimisation</span></div><span class="tech-pillar-thumb" aria-hidden="true"><svg viewBox="0 0 116 74" fill="none"><defs><linearGradient id="tpSmoArt" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2477FF"/><stop offset=".55" stop-color="#00B4FF"/><stop offset="1" stop-color="#5CE1E6"/></linearGradient></defs><rect x="4" y="5" width="108" height="64" rx="11" fill="#F8FBFF" stroke="#DCE8F8" stroke-width="1.6"/><rect x="11" y="12" width="52" height="50" rx="8" fill="#FFF" stroke="#E3ECF9" stroke-width="1.3"/><rect x="15" y="16" width="44" height="27" rx="5.5" fill="url(#tpSmoArt)"/><circle cx="27" cy="27" r="6" fill="rgba(255,255,255,.32)"/><circle cx="45" cy="33" r="4" fill="rgba(255,255,255,.45)"/><rect x="15" y="47" width="32" height="4" rx="2" fill="#3B66A8"/><rect x="15" y="53.5" width="22" height="3.5" rx="1.75" fill="#A9C3E8"/><circle cx="86" cy="32" r="15.5" stroke="#E3EEFC" stroke-width="4"/><circle cx="86" cy="32" r="15.5" stroke="#2477FF" stroke-width="4" stroke-linecap="round" stroke-dasharray="73 100" transform="rotate(-90 86 32)"/><text x="86" y="32" dominant-baseline="central" text-anchor="middle" fill="#0B1F44" font-family="IBM Plex Sans,sans-serif" font-size="9.5" font-weight="700">74%</text><rect x="69" y="52" width="34" height="11" rx="5.5" fill="#EAF3FF"/><path d="M77.8 55.7a1.9 1.9 0 0 0-2.7 0l-.4.4-.4-.4a1.9 1.9 0 0 0-2.7 2.7l3.1 3.1 3.1-3.1a1.9 1.9 0 0 0 0-2.7Z" fill="#2477FF"/><rect x="82" y="55.8" width="15" height="3.6" rx="1.8" fill="#4A79C0"/></svg></span></div><p>Improve your brand presence, content consistency and engagement across social channels.</p><div class="tech-pillar-foot"><span class="tech-pillar-signal"><svg aria-hidden="true"><use href="#i-bolt"/></svg>Signals: reach, engagement, profile visits</span></div><div class="tech-pillar-links"><a class="tech-pillar-faq" href="<?php echo esc_url( home_url( '/faq/' ) ); ?>?tab=smo4u">Questions about SMO4U</a><a class="tech-pillar-kh" href="<?php echo esc_url( home_url( '/knowledge-hub/' ) ); ?>">Knowledge Hub</a></div></article>
+        <article class="tech-pillar tech-pillar--violet reveal"><a class="tech-pillar-cover" href="<?php echo esc_url( home_url( '/services/marketing4u/' ) ); ?>" aria-label="Explore the Marketing4u solution"></a><div class="tech-pillar-top"><span class="tech-pillar-icon"><svg aria-hidden="true"><use href="#i-email"/></svg></span><span class="tech-pillar-number">05</span></div><div class="tech-pillar-head"><div class="tech-pillar-titles"><h3>Marketing4U</h3><span class="tech-pillar-badge tech-pillar-badge--violet">Email marketing</span></div><span class="tech-pillar-thumb" aria-hidden="true"><svg viewBox="0 0 116 74" fill="none"><defs><linearGradient id="tpMktGrad" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9B84FF"/><stop offset="1" stop-color="#6D4AFF"/></linearGradient></defs><rect x="4" y="5" width="108" height="64" rx="11" fill="#FAF8FF" stroke="#E5DDFC" stroke-width="1.6"/><rect x="11" y="13" width="32" height="23" rx="6" fill="url(#tpMktGrad)"/><path d="m15 18 12 8.5L39 18" stroke="#FFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><rect x="49" y="14" width="55" height="8" rx="4" fill="#E9E3FF"/><rect x="49" y="14" width="55" height="8" rx="4" fill="url(#tpMktGrad)"/><rect x="49" y="26" width="55" height="8" rx="4" fill="#ECE7FE"/><rect x="49" y="26" width="40" height="8" rx="4" fill="#8C75FF"/><rect x="49" y="38" width="55" height="8" rx="4" fill="#E7F6F0"/><rect x="49" y="38" width="28" height="8" rx="4" fill="#18B98A"/><rect x="11" y="51" width="93" height="11" rx="5.5" fill="#F1ECFF"/><circle cx="19" cy="56.5" r="3" fill="#6D4AFF"/><rect x="26" y="54.8" width="44" height="3.5" rx="1.75" fill="#7E69D6"/><text x="93" y="56.5" dominant-baseline="central" text-anchor="middle" fill="#12966E" font-family="IBM Plex Sans,sans-serif" font-size="8.2" font-weight="700">+62%</text></svg></span></div><p>Use targeted and automated email communication to engage prospects and existing customers.</p><div class="tech-pillar-foot"><span class="tech-pillar-signal"><svg aria-hidden="true"><use href="#i-bolt"/></svg>Signals: opens, clicks, conversions</span></div><div class="tech-pillar-links"><a class="tech-pillar-faq" href="<?php echo esc_url( home_url( '/faq/' ) ); ?>?tab=marketing4u">Questions about Marketing4U</a><a class="tech-pillar-kh" href="<?php echo esc_url( home_url( '/knowledge-hub/' ) ); ?>">Knowledge Hub</a></div></article>
       </div>
     </div>
   </section>
@@ -197,12 +197,26 @@ get_header();
 <!-- ==========================================================================
      SECTION 03: Five Connected Services Stack Deck (.stack-section)
      ========================================================================== -->
-<section class="stack-section" aria-label="Our five services"><div class="stack-deck">
+<section class="stack-section b4u-tabs" aria-labelledby="tabs-title">
+    <div class="container">
+      <div class="section-head section-head--center reveal">
+        <span class="eyebrow eyebrow--center">Service details</span>
+        <h2 class="section-title" id="tabs-title">Every solution, <span class="text-gradient">in detail.</span></h2>
+      </div>
+      <div class="b4u-tabbar" role="tablist" aria-label="Solution details">
+        <button class="b4u-tab is-active" type="button" role="tab" id="tabbtn-website4u" aria-controls="tab-website4u" aria-selected="true" tabindex="0" data-tab="website4u"><b>Website4U</b><span>Website Development</span></button>
+        <button class="b4u-tab" type="button" role="tab" id="tabbtn-whatsapp4u" aria-controls="tab-whatsapp4u" aria-selected="false" tabindex="-1" data-tab="whatsapp4u"><b>WhatsApp4U</b><span>WhatsApp Business API</span></button>
+        <button class="b4u-tab" type="button" role="tab" id="tabbtn-seo4u" aria-controls="tab-seo4u" aria-selected="false" tabindex="-1" data-tab="seo4u"><b>SEO4U</b><span>Search Engine Optimisation</span></button>
+        <button class="b4u-tab" type="button" role="tab" id="tabbtn-smo4u" aria-controls="tab-smo4u" aria-selected="false" tabindex="-1" data-tab="smo4u"><b>SMO4U</b><span>Social Media Optimisation</span></button>
+        <button class="b4u-tab" type="button" role="tab" id="tabbtn-marketing4u" aria-controls="tab-marketing4u" aria-selected="false" tabindex="-1" data-tab="marketing4u"><b>Marketing4U</b><span>Email Marketing</span></button>
+      </div>
+    </div>
+    <div class="stack-deck b4u-tabpanels">
 
 <!-- ==========================================================================
      SECTION 03A: Service 01 — Website4U (#website4u)
      ========================================================================== -->
-<section class="service-section" id="website4u" aria-labelledby="website4u-title">
+<div class="b4u-tabpanel is-active" id="tab-website4u" role="tabpanel" aria-labelledby="tabbtn-website4u" tabindex="0"><section class="service-section" id="website4u" aria-labelledby="website4u-title">
     <div class="container service-layout" data-sticky-pair>
       <div class="service-content reveal">
         <!--<div class="service-index">Service 01 / Digital foundation</div>-->
@@ -273,12 +287,12 @@ get_header();
         </div>
       </div>
     </div>
-  </section>
+  </section></div>
 
 <!-- ==========================================================================
      SECTION 03B: Service 02 — WhatsApp4U (#whatsapp4u)
      ========================================================================== -->
-<section class="service-section service-section--reverse" id="whatsapp4u" aria-labelledby="whatsapp4u-title">
+<div class="b4u-tabpanel" id="tab-whatsapp4u" role="tabpanel" aria-labelledby="tabbtn-whatsapp4u" tabindex="0" hidden><section class="service-section service-section--reverse" id="whatsapp4u" aria-labelledby="whatsapp4u-title">
     <div class="container service-layout" data-sticky-pair>
       <div class="service-content reveal">
         <!--<div class="service-index">Service 02 / Customer conversation</div>-->
@@ -340,12 +354,12 @@ get_header();
         </div>
       </div>
     </div>
-  </section>
+  </section></div>
 
 <!-- ==========================================================================
      SECTION 03C: Service 03 — SEO4U (#seo4u)
      ========================================================================== -->
-<section class="service-section" id="seo4u" aria-labelledby="seo4u-title">
+<div class="b4u-tabpanel" id="tab-seo4u" role="tabpanel" aria-labelledby="tabbtn-seo4u" tabindex="0" hidden><section class="service-section" id="seo4u" aria-labelledby="seo4u-title">
     <div class="container service-layout" data-sticky-pair>
       <div class="service-content reveal">
         <!--<div class="service-index">Service 03 / Organic discovery</div>-->
@@ -422,12 +436,12 @@ get_header();
         </div>
       </div>
     </div>
-  </section>
+  </section></div>
 
 <!-- ==========================================================================
      SECTION 03D: Service 04 — SMO4U (#smo4u)
      ========================================================================== -->
-<section class="service-section service-section--reverse" id="smo4u" aria-labelledby="smo4u-title">
+<div class="b4u-tabpanel" id="tab-smo4u" role="tabpanel" aria-labelledby="tabbtn-smo4u" tabindex="0" hidden><section class="service-section service-section--reverse" id="smo4u" aria-labelledby="smo4u-title">
     <div class="container service-layout" data-sticky-pair>
       <div class="service-content reveal">
         <!--<div class="service-index">Service 04 / Brand engagement</div>-->
@@ -494,12 +508,12 @@ get_header();
         </div>
       </div>
     </div>
-  </section>
+  </section></div>
 
 <!-- ==========================================================================
      SECTION 03E: Service 05 — Marketing4U (#marketing4u)
      ========================================================================== -->
-<section class="service-section" id="marketing4u" aria-labelledby="marketing4u-title">
+<div class="b4u-tabpanel" id="tab-marketing4u" role="tabpanel" aria-labelledby="tabbtn-marketing4u" tabindex="0" hidden><section class="service-section" id="marketing4u" aria-labelledby="marketing4u-title">
     <div class="container service-layout" data-sticky-pair>
       <div class="service-content reveal">
        <!-- <div class="service-index">Service 05 / Lead nurture</div>-->
@@ -558,354 +572,69 @@ get_header();
         </div>
       </div>
     </div>
-  </section></div></section>
+  </section></div></div></section>
+
 
 <!-- ==========================================================================
-     SECTION 04: Solutions Built Around Business Goals (#goals)
+     SECTION 04: Knowledge Hub (#knowledge-hub)
      ========================================================================== -->
-<section class="b4u-band" id="goals" aria-labelledby="goals-title">
+<section class="b4u-kh" id="knowledge-hub" aria-labelledby="kh-title">
   <div class="container">
     <div class="section-head section-head--center reveal">
-      <span class="eyebrow eyebrow--center">Solutions built around business goals</span>
-      <h2 class="section-title" id="goals-title">Choose the outcome you want. <span class="text-gradient">We combine the right solutions to get there.</span></h2>
-      <p class="section-copy">Start with one solution or combine them. Each is built to work with the others.</p>
+      <span class="eyebrow eyebrow--center">Knowledge Hub</span>
+      <h2 class="section-title" id="kh-title">Answers before you invest. <span class="text-gradient">Guides, not guesswork.</span></h2>
+      <p class="section-copy">Practical, honest guides on websites, WhatsApp, search, social and email — written for Indian SMEs and startups.</p>
     </div>
-    <div class="b4u-goals-grid reveal" style="--delay:80ms">
-      <article class="b4u-goal-card w4u-tilt">
-        <div class="b4u-goal-top"><span class="b4u-goal-icon"><svg aria-hidden="true"><use href="#i-target"/></svg></span><span class="b4u-goal-index">01</span></div>
-        <h3>Generate More Leads</h3>
-        <p>Get found in search, convert visitors on a fast website and continue the conversation instantly on WhatsApp.</p>
-        <div class="b4u-goal-tags"><a href="<?php echo esc_url( home_url( '/services/website4u/' ) ); ?>">Website4U</a><a href="<?php echo esc_url( home_url( '/services/seo4u/' ) ); ?>">SEO4U</a><a href="<?php echo esc_url( home_url( '/services/whatsapp4u/' ) ); ?>">WhatsApp4U</a></div>
-      </article>
-      <article class="b4u-goal-card w4u-tilt">
-        <div class="b4u-goal-top"><span class="b4u-goal-icon"><svg aria-hidden="true"><use href="#i-message"/></svg></span><span class="b4u-goal-index">02</span></div>
-        <h3>Improve Customer Communication</h3>
-        <p>Reach customers on the channel they prefer, with timely updates and organised follow-up.</p>
-        <div class="b4u-goal-tags"><a href="<?php echo esc_url( home_url( '/services/whatsapp4u/' ) ); ?>">WhatsApp4U</a><a href="<?php echo esc_url( home_url( '/services/marketing4u/' ) ); ?>">Marketing4U</a></div>
-      </article>
-      <article class="b4u-goal-card w4u-tilt">
-        <div class="b4u-goal-top"><span class="b4u-goal-icon"><svg aria-hidden="true"><use href="#i-globe"/></svg></span><span class="b4u-goal-index">03</span></div>
-        <h3>Build Online Presence</h3>
-        <p>A credible website, visibility in search and a consistent social profile that reinforce each other.</p>
-        <div class="b4u-goal-tags"><a href="<?php echo esc_url( home_url( '/services/website4u/' ) ); ?>">Website4U</a><a href="<?php echo esc_url( home_url( '/services/seo4u/' ) ); ?>">SEO4U</a><a href="<?php echo esc_url( home_url( '/services/smo4u/' ) ); ?>">SMO4U</a></div>
-      </article>
-      <article class="b4u-goal-card w4u-tilt">
-        <div class="b4u-goal-top"><span class="b4u-goal-icon"><svg aria-hidden="true"><use href="#i-users"/></svg></span><span class="b4u-goal-index">04</span></div>
-        <h3>Grow B2B Sales</h3>
-        <p>A B2B website, LinkedIn-focused social presence, search visibility and quick WhatsApp follow-up for decision-makers.</p>
-        <div class="b4u-goal-tags"><a href="<?php echo esc_url( home_url( '/services/website4u/' ) ); ?>">Website4U</a><a href="<?php echo esc_url( home_url( '/services/smo4u/' ) ); ?>">SMO4U</a><a href="<?php echo esc_url( home_url( '/services/seo4u/' ) ); ?>">SEO4U</a><a href="<?php echo esc_url( home_url( '/services/whatsapp4u/' ) ); ?>">WhatsApp4U</a></div>
-      </article>
-      <article class="b4u-goal-card w4u-tilt">
-        <div class="b4u-goal-top"><span class="b4u-goal-icon"><svg aria-hidden="true"><use href="#i-heart"/></svg></span><span class="b4u-goal-index">05</span></div>
-        <h3>Customer Retention</h3>
-        <p>Keep customers informed and engaged after the first sale, encouraging repeat orders.</p>
-        <div class="b4u-goal-tags"><a href="<?php echo esc_url( home_url( '/services/whatsapp4u/' ) ); ?>">WhatsApp4U</a><a href="<?php echo esc_url( home_url( '/services/marketing4u/' ) ); ?>">Marketing4U</a></div>
-      </article>
+    <div class="b4u-kh-grid reveal" style="--delay:80ms">
+      <a class="b4u-kh-card w4u-tilt" href="<?php echo esc_url( home_url( '/knowledge-hub/' ) ); ?>?solution=website4u"><span class="b4u-kh-ico"><svg aria-hidden="true"><use href="#i-web"/></svg></span><b>Website guides</b><small>What a business website should do, and what it should not cost you.</small></a>
+      <a class="b4u-kh-card w4u-tilt" href="<?php echo esc_url( home_url( '/knowledge-hub/' ) ); ?>?solution=whatsapp4u"><span class="b4u-kh-ico"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg></span><b>WhatsApp guides</b><small>The official platform, consent rules, templates and team routing.</small></a>
+      <a class="b4u-kh-card w4u-tilt" href="<?php echo esc_url( home_url( '/knowledge-hub/' ) ); ?>?solution=seo4u"><span class="b4u-kh-ico"><svg aria-hidden="true"><use href="#i-seo"/></svg></span><b>Search guides</b><small>How SEO actually works, how long it takes, and what nobody can promise.</small></a>
+      <a class="b4u-kh-card w4u-tilt" href="<?php echo esc_url( home_url( '/knowledge-hub/' ) ); ?>?solution=smo4u"><span class="b4u-kh-ico"><svg aria-hidden="true"><use href="#i-social"/></svg></span><b>Social guides</b><small>Planning content that builds a brand instead of just filling a feed.</small></a>
+      <a class="b4u-kh-card w4u-tilt" href="<?php echo esc_url( home_url( '/knowledge-hub/' ) ); ?>?solution=marketing4u"><span class="b4u-kh-ico"><svg aria-hidden="true"><use href="#i-email"/></svg></span><b>Email guides</b><small>Consent, deliverability and follow-up that does not feel like spam.</small></a>
     </div>
-  </div>
-</section>
-
-<!-- ==========================================================================
-     SECTION 05: Industry Solutions — Manufacturing (#industries)
-     ========================================================================== -->
-<section class="b4u-band b4u-band--alt" id="industries" aria-labelledby="industries-title">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Industry solutions</span>
-      <h2 class="section-title" id="industries-title">Manufacturing <span class="text-gradient">— where buyers research before they call.</span></h2>
-    </div>
-    <div class="b4u-industry-grid reveal" style="--delay:80ms">
-      <article class="b4u-industry-step w4u-tilt">
-        <span class="b4u-industry-num">01</span>
-        <h3>Industry challenge</h3>
-        <p>Buyers research suppliers online before making contact, but product capabilities are hard to find.</p>
-      </article>
-      <article class="b4u-industry-step w4u-tilt">
-        <span class="b4u-industry-num">02</span>
-        <h3>Digital solution</h3>
-        <p>A product-led website with capability pages, enquiry forms and WhatsApp follow-up.</p>
-      </article>
-      <article class="b4u-industry-step w4u-tilt">
-        <span class="b4u-industry-num">03</span>
-        <h3>Expected business benefit</h3>
-        <p>Clearer product discovery and faster, better-qualified RFQs.</p>
-      </article>
-    </div>
-    <div class="b4u-industry-foot reveal">
-      <span class="b4u-industry-foot-label">Relevant solutions</span>
-      <div class="b4u-goal-tags">
-        <a href="<?php echo esc_url( home_url( '/services/website4u/' ) ); ?>">Website4U</a>
-        <a href="<?php echo esc_url( home_url( '/services/seo4u/' ) ); ?>">SEO4U</a>
-        <a href="<?php echo esc_url( home_url( '/services/whatsapp4u/' ) ); ?>">WhatsApp4U</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ==========================================================================
-     SECTION 06: Why Businesses Choose Us (#why)
-     ========================================================================== -->
-<section class="b4u-band" id="why" aria-labelledby="why-title">
-  <div class="container">
-    <div class="section-head section-head--center reveal">
-      <span class="eyebrow eyebrow--center">Why businesses choose us</span>
-      <h2 class="section-title" id="why-title">One partner, <span class="text-gradient">fewer handoffs.</span></h2>
-    </div>
-    <div class="b4u-why-grid reveal" style="--delay:80ms">
-      <article class="b4u-why-card w4u-tilt"><span class="b4u-why-icon"><svg aria-hidden="true"><use href="#i-layers"/></svg></span><h3>One partner, fewer handoffs</h3><p>Website, WhatsApp, search, social and email planned together, so your channels support each other instead of competing.</p></article>
-      <article class="b4u-why-card w4u-tilt"><span class="b4u-why-icon"><svg aria-hidden="true"><use href="#i-target"/></svg></span><h3>Built around business goals</h3><p>We start from enquiries, sales and retention targets, then choose the solutions that move them.</p></article>
-      <article class="b4u-why-card w4u-tilt"><span class="b4u-why-icon"><svg aria-hidden="true"><use href="#i-cursor"/></svg></span><h3>Designed to capture leads</h3><p>Clear calls to action, short forms and WhatsApp entry points on every important page.</p></article>
-      <article class="b4u-why-card w4u-tilt"><span class="b4u-why-icon"><svg aria-hidden="true"><use href="#i-web"/></svg></span><h3>Mobile-first and search-friendly</h3><p>Fast pages and clean structure that work for customers on phones and for search engines.</p></article>
-      <article class="b4u-why-card w4u-tilt"><span class="b4u-why-icon"><svg aria-hidden="true"><use href="#i-bolt"/></svg></span><h3>Integration and automation</h3><p>Connect forms, WhatsApp and email so follow-up happens without manual copying.</p></article>
-      <article class="b4u-why-card w4u-tilt"><span class="b4u-why-icon"><svg aria-hidden="true"><use href="#i-shield"/></svg></span><h3>Transparent, scalable delivery</h3><p>A clear process, agreed milestones and ongoing support that grows with your business.</p></article>
-    </div>
-  </div>
-</section>
-
-<!-- ==========================================================================
-     SECTION 07: How It Works — Discover, Plan, Build & Launch, Optimise & Grow (#process)
-     ========================================================================== -->
-<section class="b4u-band b4u-band--alt" id="process" aria-labelledby="process-title">
-  <div class="container">
-    <div class="section-head section-head--center reveal">
-      <span class="eyebrow eyebrow--center">How it works</span>
-      <h2 class="section-title" id="process-title">Discover, plan, build, <span class="text-gradient">optimise.</span></h2>
-    </div>
-    <div class="b4u-process-grid reveal" style="--delay:80ms">
-      <article class="b4u-process-step w4u-tilt"><span class="b4u-process-num">01</span><h3>Discover</h3><p>Understand your business, audience, problems and growth objectives.</p></article>
-      <article class="b4u-process-step w4u-tilt"><span class="b4u-process-num">02</span><h3>Plan</h3><p>Create the website, communication and marketing strategy.</p></article>
-      <article class="b4u-process-step w4u-tilt"><span class="b4u-process-num">03</span><h3>Build &amp; Launch</h3><p>Design, develop, integrate, test and deploy the required solutions.</p></article>
-      <article class="b4u-process-step w4u-tilt"><span class="b4u-process-num">04</span><h3>Optimise &amp; Grow</h3><p>Measure results and continuously improve campaigns, content and conversion.</p></article>
-    </div>
-  </div>
-</section>
-
-<!-- ==========================================================================
-     SECTION 08: Case Studies — Verified Results Only (#case-studies)
-     ========================================================================== -->
-<section class="b4u-band" id="case-studies" aria-labelledby="case-studies-title">
-  <div class="container">
-    <div class="section-head section-head--center reveal">
-      <span class="eyebrow eyebrow--center">Case studies</span>
-      <h2 class="section-title" id="case-studies-title">Verified results <span class="text-gradient">only.</span></h2>
-    </div>
-    <div class="b4u-cases-placeholder reveal" style="--delay:80ms">
-      <span class="b4u-cases-placeholder-badge"><svg aria-hidden="true"><use href="#i-shield"/></svg>No published case studies yet</span>
-      <p>We publish case studies with client approval and verified numbers. Until then, we would rather walk you through real work for your industry in your free digital presence assessment than show an illustrative result here.</p>
-      <div class="b4u-cases-placeholder-actions">
-        <a class="btn btn-primary" href="#contact">Request the assessment <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
-        <a class="btn btn-secondary" href="https://wa.me/917007607191?text=Hello%20Build4U%20team%2C%20I%27d%20like%20to%20see%20verified%20results." target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Chat on WhatsApp</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ==========================================================================
-     SECTION 09: Flexible Plans — Starter, Growth, Scale (#plans)
-     ========================================================================== -->
-<section class="b4u-band b4u-band--alt" id="plans" aria-labelledby="plans-title">
-  <div class="container">
-    <div class="section-head section-head--center reveal">
-      <span class="eyebrow eyebrow--center">Flexible plans</span>
-      <h2 class="section-title" id="plans-title">Every business is different, <span class="text-gradient">so every plan is quoted to your scope.</span></h2>
-    </div>
-    <div class="b4u-plans-grid reveal" style="--delay:80ms">
-      <article class="b4u-plan-card w4u-tilt">
-        <h3>Starter</h3>
-        <p class="b4u-plan-for">For small businesses establishing their digital presence.</p>
-        <span class="b4u-plan-price">Custom quote</span>
-        <ul class="b4u-plan-list">
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Business website or landing page</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Google Business Profile setup</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>WhatsApp chat button</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Basic analytics</li>
-        </ul>
-      </article>
-      <article class="b4u-plan-card b4u-plan-card--featured w4u-tilt">
-        <span class="b4u-plan-flag">Recommended for lead generation</span>
-        <h3>Growth</h3>
-        <p class="b4u-plan-for">For businesses actively generating and nurturing leads.</p>
-        <span class="b4u-plan-price">Custom quote</span>
-        <ul class="b4u-plan-list">
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Everything in Starter</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Ongoing SEO</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Social media optimisation</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Email newsletters and nurture</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>WhatsApp Business Platform setup</li>
-        </ul>
-      </article>
-      <article class="b4u-plan-card w4u-tilt">
-        <h3>Scale</h3>
-        <p class="b4u-plan-for">For businesses needing higher automation, integrations and ongoing optimisation.</p>
-        <span class="b4u-plan-price">Custom quote</span>
-        <ul class="b4u-plan-list">
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Everything in Growth</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>CRM and automation integrations</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Multi-user WhatsApp workflows</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Advanced segmentation</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Conversion optimisation</li>
-        </ul>
-      </article>
-    </div>
-    <div class="b4u-quote-grid reveal" style="--delay:120ms">
-      <article class="b4u-quote-card"><h4>One-time implementation</h4><p>Design, development, setup and integrations.</p></article>
-      <article class="b4u-quote-card"><h4>Recurring service</h4><p>SEO, social, email campaigns, maintenance and support.</p></article>
-      <article class="b4u-quote-card"><h4>Third-party platform</h4><p>Domain, hosting, WhatsApp/Meta messaging, email sending tools; billed by the provider.</p></article>
-      <article class="b4u-quote-card"><h4>Optional add-ons</h4><p>Content writing, photography, paid ads management, extra integrations.</p></article>
-    </div>
-  </div>
-</section>
-
-<!-- ==========================================================================
-     SECTION 10: Free Digital Presence Checklist for SMEs (#checklist)
-     ========================================================================== -->
-<section class="b4u-band" id="checklist" aria-labelledby="checklist-title">
-  <div class="container">
-    <div class="section-head section-head--center reveal">
-      <span class="eyebrow eyebrow--center">Free digital presence checklist for SMEs</span>
-      <h2 class="section-title" id="checklist-title">Twelve checks. <span class="text-gradient">Tick what is already in place.</span></h2>
-    </div>
-    <div class="b4u-checklist reveal" style="--delay:80ms" data-checklist>
-      <div class="b4u-checklist-head">
-        <span class="b4u-checklist-count"><b data-check-count>0</b> of 12 in place</span>
-        <div class="b4u-checklist-bar"><i data-check-bar style="--w:0%"></i></div>
-      </div>
-      <ul class="b4u-checklist-list">
-        <li><label><input type="checkbox" data-check-item><span>Website loads quickly and works well on mobile</span></label></li>
-        <li><label><input type="checkbox" data-check-item><span>Every page has a clear call to action</span></label></li>
-        <li><label><input type="checkbox" data-check-item><span>Enquiry form is short and reaches the right person</span></label></li>
-        <li><label><input type="checkbox" data-check-item><span>Visitors can start a WhatsApp chat from the website</span></label></li>
-        <li><label><input type="checkbox" data-check-item><span>Google Business Profile is complete and up to date</span></label></li>
-        <li><label><input type="checkbox" data-check-item><span>Website appears for your main service searches</span></label></li>
-        <li><label><input type="checkbox" data-check-item><span>Analytics tracks enquiries, not just visits</span></label></li>
-        <li><label><input type="checkbox" data-check-item><span>Social profiles are complete and consistent with your brand</span></label></li>
-        <li><label><input type="checkbox" data-check-item><span>You post on social media on a planned schedule</span></label></li>
-        <li><label><input type="checkbox" data-check-item><span>Customer emails are collected with consent</span></label></li>
-        <li><label><input type="checkbox" data-check-item><span>New leads receive an automatic follow-up</span></label></li>
-        <li><label><input type="checkbox" data-check-item><span>Existing customers hear from you regularly</span></label></li>
-      </ul>
-      <p class="b4u-checklist-note">Tick the boxes to see where you stand. Anything unticked is a starting point for your free digital presence assessment.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ==========================================================================
-     SECTION 11: Frequently Asked Questions (#faq)
-     ========================================================================== -->
-<section class="b4u-band b4u-band--alt" id="faq" aria-labelledby="faq-title">
-  <div class="container">
-    <div class="section-head section-head--center reveal">
-      <span class="eyebrow eyebrow--center">Frequently asked questions</span>
-      <h2 class="section-title" id="faq-title">Straight answers, <span class="text-gradient">before you start.</span></h2>
-    </div>
-    <div class="b4u-faq-list reveal" style="--delay:80ms" data-faq-list>
-      <article class="faq b4u-faq-item open">
-        <h3><button class="faq-q b4u-faq-q" type="button" aria-expanded="true" aria-controls="home-faq-1"><span class="b4u-faq-num">01</span><span class="b4u-faq-question">What digital services do you provide?</span><span class="b4u-faq-orb" aria-hidden="true"><svg class="icon"><use href="#i-chevron-down"/></svg></span></button></h3>
-        <div class="faq-a b4u-faq-a" id="home-faq-1" aria-hidden="false"><div><p>Five solutions that work on their own or together: Website4U (website development), WhatsApp4U (WhatsApp Business API), SEO4U (search engine optimisation), SMO4U (social media optimisation) and Marketing4U (email marketing).</p></div></div>
-      </article>
-      <article class="faq b4u-faq-item">
-        <h3><button class="faq-q b4u-faq-q" type="button" aria-expanded="false" aria-controls="home-faq-2"><span class="b4u-faq-num">02</span><span class="b4u-faq-question">Can I choose only one service?</span><span class="b4u-faq-orb" aria-hidden="true"><svg class="icon"><use href="#i-chevron-down"/></svg></span></button></h3>
-        <div class="faq-a b4u-faq-a" id="home-faq-2" aria-hidden="true" inert><div><p>Yes. Start with one solution or combine them. Each is built to work with the others, so you can add the next one when it makes business sense.</p></div></div>
-      </article>
-      <article class="faq b4u-faq-item">
-        <h3><button class="faq-q b4u-faq-q" type="button" aria-expanded="false" aria-controls="home-faq-3"><span class="b4u-faq-num">03</span><span class="b4u-faq-question">Can you manage my website and digital marketing together?</span><span class="b4u-faq-orb" aria-hidden="true"><svg class="icon"><use href="#i-chevron-down"/></svg></span></button></h3>
-        <div class="faq-a b4u-faq-a" id="home-faq-3" aria-hidden="true" inert><div><p>Yes — that is the point of one partner. Website, WhatsApp, search, social and email are planned together so your channels support each other instead of competing.</p></div></div>
-      </article>
-      <article class="faq b4u-faq-item">
-        <h3><button class="faq-q b4u-faq-q" type="button" aria-expanded="false" aria-controls="home-faq-4"><span class="b4u-faq-num">04</span><span class="b4u-faq-question">How do I know which service my business needs?</span><span class="b4u-faq-orb" aria-hidden="true"><svg class="icon"><use href="#i-chevron-down"/></svg></span></button></h3>
-        <div class="faq-a b4u-faq-a" id="home-faq-4" aria-hidden="true" inert><div><p>We start from the outcome you want — more leads, better communication, a stronger presence, B2B sales or retention — then combine the solutions that move it. The free digital presence assessment is the fastest way to find out.</p></div></div>
-      </article>
-      <article class="faq b4u-faq-item">
-        <h3><button class="faq-q b4u-faq-q" type="button" aria-expanded="false" aria-controls="home-faq-5"><span class="b4u-faq-num">05</span><span class="b4u-faq-question">Do you work with small businesses?</span><span class="b4u-faq-orb" aria-hidden="true"><svg class="icon"><use href="#i-chevron-down"/></svg></span></button></h3>
-        <div class="faq-a b4u-faq-a" id="home-faq-5" aria-hidden="true" inert><div><p>Yes. We help Indian SMEs, MSMEs, startups, manufacturers, traders, exporters, professional firms, and local and e-commerce businesses. Plans are sized for SMEs and startups, with a Starter plan for businesses establishing their presence.</p></div></div>
-      </article>
-      <article class="faq b4u-faq-item">
-        <h3><button class="faq-q b4u-faq-q" type="button" aria-expanded="false" aria-controls="home-faq-6"><span class="b4u-faq-num">06</span><span class="b4u-faq-question">What information do you need before starting?</span><span class="b4u-faq-orb" aria-hidden="true"><svg class="icon"><use href="#i-chevron-down"/></svg></span></button></h3>
-        <div class="faq-a b4u-faq-a" id="home-faq-6" aria-hidden="true" inert><div><p>Your business, your audience, your current website and the enquiries you want more of. That is enough for us to review your needs and recommend a first step.</p></div></div>
-      </article>
-      <article class="faq b4u-faq-item">
-        <h3><button class="faq-q b4u-faq-q" type="button" aria-expanded="false" aria-controls="home-faq-7"><span class="b4u-faq-num">07</span><span class="b4u-faq-question">How do project timelines work?</span><span class="b4u-faq-orb" aria-hidden="true"><svg class="icon"><use href="#i-chevron-down"/></svg></span></button></h3>
-        <div class="faq-a b4u-faq-a" id="home-faq-7" aria-hidden="true" inert><div><p>We agree milestones before starting, so you know what happens in each stage rather than waiting for a surprise. Timelines depend on scope — a landing page moves faster than a full e-commerce build.</p></div></div>
-      </article>
-      <article class="faq b4u-faq-item">
-        <h3><button class="faq-q b4u-faq-q" type="button" aria-expanded="false" aria-controls="home-faq-8"><span class="b4u-faq-num">08</span><span class="b4u-faq-question">Do you provide ongoing support?</span><span class="b4u-faq-orb" aria-hidden="true"><svg class="icon"><use href="#i-chevron-down"/></svg></span></button></h3>
-        <div class="faq-a b4u-faq-a" id="home-faq-8" aria-hidden="true" inert><div><p>Yes. Ongoing support after launch is part of how we work, and recurring services such as SEO, social, email campaigns, maintenance and support can be quoted alongside the build.</p></div></div>
-      </article>
-      <article class="faq b4u-faq-item">
-        <h3><button class="faq-q b4u-faq-q" type="button" aria-expanded="false" aria-controls="home-faq-9"><span class="b4u-faq-num">09</span><span class="b4u-faq-question">Can existing websites be redesigned or optimised?</span><span class="b4u-faq-orb" aria-hidden="true"><svg class="icon"><use href="#i-chevron-down"/></svg></span></button></h3>
-        <div class="faq-a b4u-faq-a" id="home-faq-9" aria-hidden="true" inert><div><p>Yes. Website redesign is part of Website4U, and SEO4U can audit and improve an existing site without a full rebuild.</p></div></div>
-      </article>
-      <article class="faq b4u-faq-item">
-        <h3><button class="faq-q b4u-faq-q" type="button" aria-expanded="false" aria-controls="home-faq-10"><span class="b4u-faq-num">10</span><span class="b4u-faq-question">How can I request a proposal?</span><span class="b4u-faq-orb" aria-hidden="true"><svg class="icon"><use href="#i-chevron-down"/></svg></span></button></h3>
-        <div class="faq-a b4u-faq-a" id="home-faq-10" aria-hidden="true" inert><div><p>Request a consultation below, or message us on WhatsApp. We review your requirement, contact you the way you prefer, and you receive a clear recommendation and quote.</p></div></div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ==========================================================================
-     SECTION 12: Technology + Marketing + Business Growth (#technology)
-     ========================================================================== -->
-<section class="b4u-band" id="technology" aria-labelledby="technology-title">
-  <div class="container">
-    <div class="section-head section-head--center reveal">
-      <span class="eyebrow eyebrow--center">Technology + Marketing + Business Growth</span>
-      <h2 class="section-title" id="technology-title">Who we are, <span class="text-gradient">and how we work.</span></h2>
-    </div>
-    <div class="b4u-tech-grid reveal" style="--delay:80ms">
-      <article class="b4u-tech-card w4u-tilt"><h3>Who we are</h3><p>Build4U.in is owned by ASRSBot Technology. We combine technology and marketing under one roof.</p></article>
-      <article class="b4u-tech-card w4u-tilt"><h3>What we do</h3><p>We build websites, set up WhatsApp Business Platform, improve search visibility, strengthen social presence and run email marketing.</p></article>
-      <article class="b4u-tech-card w4u-tilt"><h3>Who we help</h3><p>Indian SMEs, MSMEs, startups, manufacturers, traders, exporters, professional firms, local and e-commerce businesses.</p></article>
-      <article class="b4u-tech-card w4u-tilt"><h3>How we work</h3><p>Discover, plan, build and optimise, with agreed milestones and plain-language reporting.</p></article>
-      <article class="b4u-tech-card w4u-tilt"><h3>Our principles</h3><p>Honest advice, no guaranteed-ranking promises, data collected only with consent, and clear pricing components.</p></article>
-      <article class="b4u-tech-card w4u-tilt"><h3>Technology approach</h3><p>Mobile-first, fast, secure and integration-ready, using official platforms and maintainable tools.</p></article>
-    </div>
-  </div>
-</section>
-
-<!-- ==========================================================================
-     SECTION 13: Let's Talk About Your Business (#contact)
-     ========================================================================== -->
-<section class="b4u-band b4u-band--alt" id="talk" aria-labelledby="contact-title">
-  <div class="container">
-    <div class="b4u-contact-cta reveal">
-      <div class="b4u-contact-cta-copy">
-        <span class="eyebrow eyebrow--light">Let's talk about your business</span>
-        <h2 class="section-title section-title--light" id="contact-title">Request a consultation</h2>
-        <ol class="b4u-contact-steps">
-          <li><span>1</span>We review your requirement</li>
-          <li><span>2</span>We contact you the way you prefer</li>
-          <li><span>3</span>You receive a clear recommendation and quote</li>
-        </ol>
-      </div>
-      <div class="b4u-contact-cta-actions">
-        <a class="btn btn-primary" href="<?php echo esc_url( home_url( '/contact/' ) ); ?>">Request Consultation <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
-        <a class="btn btn-outline-light" href="https://wa.me/917007607191?text=Hello%20Build4U%20team%2C%20I%27d%20like%20to%20discuss%20digital%20solutions%20for%20my%20business." target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Chat on WhatsApp</a>
-        <ul class="b4u-contact-details">
-          <li><a href="mailto:support@build4u.in">support@build4u.in</a></li>
-          <li><a href="tel:+917007607191">+91 700 760 7191</a></li>
-          <li>MIG-49, Barra-6, Kanpur (UP) 208027 — IN</li>
-        </ul>
-      </div>
+    <div class="b4u-kh-cta reveal">
+      <a class="btn btn-primary" href="<?php echo esc_url( home_url( '/knowledge-hub/' ) ); ?>">Browse the Knowledge Hub <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+      <a class="btn btn-secondary" href="<?php echo esc_url( home_url( '/faq/' ) ); ?>">Read the FAQs</a>
     </div>
   </div>
 </section>
 
 <script>
 (function () {
-  var list = document.querySelector('[data-checklist]');
-  if (!list) return;
-  var boxes = list.querySelectorAll('[data-check-item]');
-  var count = list.querySelector('[data-check-count]');
-  var bar = list.querySelector('[data-check-bar]');
-  function update() {
-    var done = 0;
-    boxes.forEach(function (b) { if (b.checked) done++; });
-    count.textContent = done;
-    bar.style.setProperty('--w', Math.round((done / boxes.length) * 100) + '%');
+  var tabs = document.querySelectorAll('.b4u-tabbar [role="tab"]');
+  if (!tabs.length) return;
+  function activate(slug, focus) {
+    tabs.forEach(function (t) {
+      var on = t.getAttribute('data-tab') === slug;
+      t.classList.toggle('is-active', on);
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      var panel = document.getElementById('tab-' + t.getAttribute('data-tab'));
+      if (panel) { panel.classList.toggle('is-active', on); if (on) { panel.removeAttribute('hidden'); } else { panel.setAttribute('hidden', ''); } }
+    });
+    if (focus) { var btn = document.getElementById('tabbtn-' + slug); if (btn) btn.focus(); }
   }
-  boxes.forEach(function (b) { b.addEventListener('change', update); });
-  update();
+  tabs.forEach(function (t) {
+    t.addEventListener('click', function () { activate(t.getAttribute('data-tab')); });
+    t.addEventListener('keydown', function (e) {
+      var list = Array.prototype.slice.call(tabs);
+      var i = list.indexOf(t);
+      if (e.key === 'ArrowRight' || e.key === 'ArrowDown') { e.preventDefault(); activate(list[(i + 1) % list.length].getAttribute('data-tab'), true); }
+      if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') { e.preventDefault(); activate(list[(i - 1 + list.length) % list.length].getAttribute('data-tab'), true); }
+    });
+  });
+  function fromHash() {
+    var m = (location.hash || '').match(/^#tab-([a-z0-9]+)$/);
+    if (!m) return;
+    var panel = document.getElementById('tab-' + m[1]);
+    if (!panel) return;
+    activate(m[1]);
+    if (panel.getBoundingClientRect().top < 0) {
+      panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  }
+  fromHash();
+  window.addEventListener('hashchange', fromHash);
 })();
 </script>
 

@@ -177,10 +177,10 @@ function build4u_seo_title( $data ) {
 		return $custom;
 	}
 	if ( ! empty( $data['title'] ) ) {
-		return $data['title'];
+		return apply_filters( 'build4u_seo_title', $data['title'], $data );
 	}
 
-	return wp_get_document_title();
+	return apply_filters( 'build4u_seo_title', wp_get_document_title(), $data );
 }
 
 /**
@@ -196,7 +196,9 @@ function build4u_seo_description( $data ) {
 		return $custom;
 	}
 
-	return ! empty( $data['description'] ) ? $data['description'] : '';
+	$description = ! empty( $data['description'] ) ? $data['description'] : '';
+
+	return apply_filters( 'build4u_seo_description', $description, $data );
 }
 
 /**
