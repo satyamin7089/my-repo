@@ -5,7 +5,7 @@
  */
 defined( 'ABSPATH' ) || exit;
 build4u_use_page( 'services-whatsapp4u' );
-get_header;
+get_header();
 ?>
 <main id="main" class="b4u-final-content">
 <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><defs><symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
@@ -899,4 +899,4 @@ get_header;
   </div>
 </section>
 </main>
-<?php get_footer; ?>
+<?php get_footer(); ?>
