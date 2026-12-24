@@ -37,6 +37,33 @@ function build4u_kh_solutions() {
 }
 
 /**
+ * The Knowledge Hub archive URL.
+ *
+ * A plain home_url() build rather than post_type_archive_link(): the archive lives
+ * at a fixed path and this cannot fail on a site where the post type is not
+ * registered yet.
+ *
+ * @return string
+ */
+function build4u_kh_archive_url() {
+	return home_url( '/knowledge-hub/' );
+}
+
+/**
+ * Published article count, safe to call before the post type exists.
+ *
+ * @return int
+ */
+function build4u_kh_count() {
+	if ( ! post_type_exists( BUILD4U_KH_POST_TYPE ) ) {
+		return 0;
+	}
+	$counts = wp_count_posts( BUILD4U_KH_POST_TYPE );
+
+	return isset( $counts->publish ) ? (int) $counts->publish : 0;
+}
+
+/**
  * Register the post type and taxonomy.
  */
 function build4u_kh_register() {
@@ -198,8 +225,9 @@ function build4u_kh_maybe_seed() {
 	if ( ! is_admin() || ! current_user_can( 'manage_options' ) ) {
 		return;
 	}
-	build4u_kh_seed();
-	flush_rewrite_rules();
+	if ( build4u_kh_seed() > 0 ) {
+		flush_rewrite_rules();
+	}
 }
 add_action( 'init', 'build4u_kh_maybe_seed', 20 );
 
@@ -241,10 +269,30 @@ add_action( 'admin_post_build4u_kh_seed', 'build4u_kh_admin_action' );
 
 /**
  * Tools > Knowledge Hub screen.
+ *
+ * Deliberately plain: no post_type_archive_link() and no submit_button(), so a
+ * missing post type or a stripped admin include cannot turn this screen into a
+ * critical error.
  */
 function build4u_kh_admin_page() {
-	$count   = (int) wp_count_posts( BUILD4U_KH_POST_TYPE )->publish;
+	try {
+		build4u_kh_admin_page_render();
+	} catch ( Throwable $e ) { // phpcs:ignore squidlabs/php-code-sniffer
+		echo '<div class="wrap"><h1>' . esc_html__( 'Knowledge Hub', 'build4u' ) . '</h1>';
+		echo '<div class="notice notice-error"><p>' . esc_html__( 'The Knowledge Hub screen could not be rendered. Please check the site error log for details.', 'build4u' ) . '</p></div>';
+		echo '<p><a href="' . esc_url( build4u_kh_archive_url() ) . '">' . esc_html__( 'View the Knowledge Hub archive', 'build4u' ) . '</a></p></div>';
+	}
+}
+
+/**
+ * The Tools screen body, kept separate so the caller can catch failures.
+ */
+function build4u_kh_admin_page_render() {
+	$count   = build4u_kh_count();
 	$created = isset( $_GET['created'] ) ? (int) $_GET['created'] : 0; // phpcs:ignore WordPress.Security.NonceVerification.Recommended
+	$archive = build4u_kh_archive_url();
+	$manage  = admin_url( 'edit.php?post_type=' . BUILD4U_KH_POST_TYPE );
+	$action  = admin_url( 'admin-post.php' );
 	?>
 	<div class="wrap">
 		<h1><?php esc_html_e( 'Knowledge Hub', 'build4u' ); ?></h1>
@@ -254,13 +302,13 @@ function build4u_kh_admin_page() {
 		<p><?php esc_html_e( 'The Knowledge Hub is a normal post type: every article is edited in the block editor, with featured images, excerpts and authors.', 'build4u' ); ?></p>
 		<ul style="list-style:disc;margin-left:20px">
 			<li><?php echo esc_html( sprintf( __( 'Published articles: %d', 'build4u' ), $count ) ); ?></li>
-			<li><a href="<?php echo esc_url( post_type_archive_link( BUILD4U_KH_POST_TYPE ) ); ?>"><?php esc_html_e( 'View the Knowledge Hub archive', 'build4u' ); ?></a></li>
-			<li><a href="<?php echo esc_url( admin_url( 'edit.php?post_type=' . BUILD4U_KH_POST_TYPE ) ); ?>"><?php esc_html_e( 'Manage articles', 'build4u' ); ?></a></li>
+			<li><a href="<?php echo esc_url( $archive ); ?>"><?php esc_html_e( 'View the Knowledge Hub archive', 'build4u' ); ?></a></li>
+			<li><a href="<?php echo esc_url( $manage ); ?>"><?php esc_html_e( 'Manage articles', 'build4u' ); ?></a></li>
 		</ul>
-		<form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>">
+		<form method="post" action="<?php echo esc_url( $action ); ?>">
 			<input type="hidden" name="action" value="build4u_kh_seed">
 			<?php wp_nonce_field( 'build4u-kh-seed' ); ?>
-			<?php submit_button( __( 'Import / update the 10 starter articles', 'build4u' ), 'primary', 'submit', false ); ?>
+			<p><button type="submit" class="button button-primary"><?php esc_html_e( 'Import / update the 10 starter articles', 'build4u' ); ?></button></p>
 		</form>
 		<p class="description"><?php esc_html_e( 'Articles that already exist are never overwritten.', 'build4u' ); ?></p>
 	</div>
@@ -274,8 +322,7 @@ function build4u_kh_admin_notice() {
 	if ( ! current_user_can( 'edit_posts' ) ) {
 		return;
 	}
-	$count = (int) wp_count_posts( BUILD4U_KH_POST_TYPE )->publish;
-	if ( $count > 0 ) {
+	if ( build4u_kh_count() > 0 ) {
 		return;
 	}
 	$url = wp_nonce_url( admin_url( 'admin-post.php?action=build4u_kh_seed' ), 'build4u-kh-seed' );
@@ -299,8 +346,25 @@ function build4u_kh_page_data( $data, $key ) {
 		return $data;
 	}
 
-	$data    = (array) $data;
-	$post    = get_queried_object();
+	try {
+		return build4u_kh_page_data_inner( $data );
+	} catch ( Throwable $e ) { // phpcs:ignore squidlabs/php-code-sniffer
+		return $data;
+	}
+}
+
+/**
+ * @param array|null $data Page data.
+ * @return array
+ */
+function build4u_kh_page_data_inner( $data ) {
+
+	$data = (array) $data;
+	$post = get_queried_object();
+	if ( ! ( $post instanceof WP_Post ) ) {
+		return $data;
+	}
+
 	$title   = get_the_title( $post );
 	$desc    = has_excerpt( $post ) ? wp_strip_all_tags( get_the_excerpt( $post ) ) : wp_trim_words( wp_strip_all_tags( $post->post_content ), 24 );
 	$url     = get_permalink( $post );
@@ -354,7 +418,23 @@ function build4u_kh_article_schema() {
 		return;
 	}
 
-	$post    = get_queried_object();
+	try {
+		build4u_kh_article_schema_inner();
+	} catch ( Throwable $e ) { // phpcs:ignore squidlabs/php-code-sniffer
+		return;
+	}
+}
+
+/**
+ * @return void
+ */
+function build4u_kh_article_schema_inner() {
+
+	$post = get_queried_object();
+	if ( ! ( $post instanceof WP_Post ) ) {
+		return;
+	}
+
 	$url     = get_permalink( $post );
 	$desc    = has_excerpt( $post ) ? wp_strip_all_tags( get_the_excerpt( $post ) ) : '';
 	$terms   = wp_get_post_terms( $post->ID, BUILD4U_KH_TAXONOMY, array( 'fields' => 'names' ) );
@@ -381,7 +461,7 @@ function build4u_kh_article_schema() {
 			'@type'           => 'BreadcrumbList',
 			'itemListElement' => array(
 				array( '@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => home_url( '/' ) ),
-				array( '@type' => 'ListItem', 'position' => 2, 'name' => 'Knowledge Hub', 'item' => post_type_archive_link( BUILD4U_KH_POST_TYPE ) ),
+				array( '@type' => 'ListItem', 'position' => 2, 'name' => 'Knowledge Hub', 'item' => build4u_kh_archive_url() ),
 				array( '@type' => 'ListItem', 'position' => 3, 'name' => get_the_title( $post ), 'item' => $url ),
 			),
 		),

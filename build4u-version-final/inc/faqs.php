@@ -68,6 +68,7 @@ function build4u_faq_groups() {
 		),
 		'website4u' => array(
 			'label' => 'Website4U',
+			'icon'  => 'i-web',
 			'items' => array(
 				array(
 					'How long does a business website take?',
@@ -90,13 +91,30 @@ function build4u_faq_groups() {
 					'We guide you through domain and hosting so the accounts stay in your name. You own the domain, the hosting and the website code.',
 				),
 				array(
+					'Do you offer maintenance?',
+					'Yes. Website maintenance is part of the Website4U scope — updates, backups, small content changes and performance checks after launch, so the site keeps working as your business changes.',
+				),
+				array(
 					'Who writes the website content?',
 					'Content writing is an optional add-on. If you provide the material, we structure and edit it around your services and the enquiries you want.',
+				),
+				array(
+					'Can you build an online store?',
+					'Yes. E-commerce websites are part of the Website4U scope: product pages, cart and checkout, payment integration and mobile-first layouts, with WhatsApp available for order updates.',
+				),
+				array(
+					'Will enquiries reach me directly?',
+					'Yes. Every build includes lead-generation forms and WhatsApp integration, so an enquiry goes straight to your inbox and to WhatsApp instead of sitting in a dashboard.',
+				),
+				array(
+					'Can I see how my website performs?',
+					'Yes. Analytics integration is included, so you can see visits, enquiries and where they came from — and we report on enquiries, not just traffic.',
 				),
 			),
 		),
 		'whatsapp4u' => array(
 			'label' => 'WhatsApp4U',
+			'icon'  => 'i-whatsapp',
 			'items' => array(
 				array(
 					'What is the WhatsApp Business Platform?',
@@ -126,6 +144,7 @@ function build4u_faq_groups() {
 		),
 		'seo4u' => array(
 			'label' => 'SEO4U',
+			'icon'  => 'i-seo',
 			'items' => array(
 				array(
 					'How long does SEO take?',
@@ -155,6 +174,7 @@ function build4u_faq_groups() {
 		),
 		'smo4u' => array(
 			'label' => 'SMO4U',
+			'icon'  => 'i-social',
 			'items' => array(
 				array(
 					'Which social media platforms should my business use?',
@@ -184,6 +204,7 @@ function build4u_faq_groups() {
 		),
 		'marketing4u' => array(
 			'label' => 'Marketing4U',
+			'icon'  => 'i-email',
 			'items' => array(
 				array(
 					'Do you use purchased email lists?',
@@ -195,7 +216,7 @@ function build4u_faq_groups() {
 				),
 				array(
 					'What kind of automated sequences work for Indian SMEs?',
-					'Welcome and capability overviews for new enquiries, proof-led follow-ups for open quotes, and reminder sequences for renewals and repeat orders.',
+					'Welcome and capability overviews for new enquiries, proof and case-led follow-ups for open quotes, and reminder sequences for renewals and repeat orders.',
 				),
 				array(
 					'Can email follow-up connect to my other channels?',
