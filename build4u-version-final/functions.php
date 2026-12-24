@@ -15,6 +15,8 @@ require_once get_template_directory() . '/inc/seo.php';
 require_once get_template_directory() . '/inc/admin-bar.php';
 require_once get_template_directory() . '/inc/menus.php';
 require_once get_template_directory() . '/inc/icons.php';
+require_once get_template_directory() . '/inc/faqs.php';
+require_once get_template_directory() . '/inc/knowledge-hub.php';
 
 
 /**

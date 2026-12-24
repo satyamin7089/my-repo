@@ -1,0 +1,85 @@
+{
+  "note": "Seed content for the Knowledge Hub. Imported as editable WordPress posts (custom post type: knowledge_hub) on theme activation or via Tools > Knowledge Hub.",
+  "articles": [
+    {
+      "title": "What a business website should actually do",
+      "slug": "what-a-business-website-should-actually-do",
+      "solution": "website4u",
+      "read_time": 6,
+      "excerpt": "Most business websites are brochures. Here is what build4u.in actually asks a website to do — and the five checks that tell you whether yours is doing it.",
+      "content": "<p>build4u.in describes Website4U in one line: <em>professional websites designed to attract visitors and convert them into enquiries.</em> That sentence is the whole brief. Everything else is decoration.</p><h2>The job is an enquiry, not a visit</h2><p>A website that looks good but produces no enquiries has failed at the only thing it exists for. When we scope a build, we start from the enquiry — what someone needs to see before they are willing to contact you — and work backwards to the page.</p><ul><li><strong>Credibility first.</strong> A visitor decides in seconds whether you look like a real business. Clear services, real photographs, a real address.</li><li><strong>A short path to contact.</strong> One obvious next step per page, a short form, and a WhatsApp entry point on every important page.</li><li><strong>Mobile before desktop.</strong> Most of your buyers are on a phone. We design for the small screen first.</li></ul><h2>Five checks on your current site</h2><ol><li>Does it load quickly on 4G?</li><li>Does every page have one clear call to action?</li><li>Is the enquiry form short, and does it reach a person?</li><li>Can a visitor start a WhatsApp chat from the page?</li><li>Does analytics track enquiries, not just visits?</li></ol><p>If you answered no to two or more, the website is not the problem — the brief was. Start with a free digital presence assessment and we will tell you what to fix first.</p>"
+    },
+    {
+      "title": "How long does a business website take?",
+      "slug": "how-long-does-a-business-website-take",
+      "solution": "website4u",
+      "read_time": 4,
+      "excerpt": "There is no honest single number. There is an honest answer about what drives the timeline — and the seven stages every Website4U build moves through.",
+      "content": "<p>We get asked this on almost every first call. The honest answer is that it depends on scope, and anyone who quotes a fixed number before understanding your business is guessing.</p><h2>What actually drives the timeline</h2><ul><li><strong>Scope.</strong> A landing page moves faster than a full e-commerce build.</li><li><strong>Content.</strong> The single biggest delay is waiting for photographs, product lists and written copy.</li><li><strong>Approvals.</strong> One decision-maker is faster than five.</li><li><strong>Integrations.</strong> Payments, WhatsApp, booking and analytics each add a stage.</li></ul><h2>The seven stages we agree up front</h2><p>Every Website4U build follows the same sequence: <strong>Discovery → UX → Design → Development → Testing → Launch → Optimisation.</strong> We agree the milestones before starting, so you know what happens in each week rather than waiting for a surprise.</p><h2>What you can do to speed it up</h2><p>Decide who signs off. Gather your logo, photographs and service list early. And tell us what you want to be called for — the enquiry you most want — before design starts. That one decision saves more time than any tool.</p>"
+    },
+    {
+      "title": "WhatsApp Business API vs the free WhatsApp Business app",
+      "slug": "whatsapp-business-api-vs-whatsapp-business-app",
+      "solution": "whatsapp4u",
+      "read_time": 7,
+      "excerpt": "They look similar and behave completely differently. Here is what the official platform gives a business that the free app cannot — and why we only set up the official one.",
+      "content": "<p>The free WhatsApp Business app is a phone app. The <strong>WhatsApp Business Platform</strong> is an official API from Meta. For a business with more than one person answering customers, the difference decides whether conversations get answered or lost.</p><h2>What the platform adds</h2><ul><li><strong>Team access.</strong> Several people share one business number, with clear ownership of each conversation.</li><li><strong>Approved templates.</strong> Notifications such as order updates and appointment reminders go out through templates Meta has approved.</li><li><strong>Integration.</strong> Website forms, email and social enquiries can be routed alongside WhatsApp.</li><li><strong>Reliability.</strong> Official access, rather than a browser automation tool that can get a number banned.</li></ul><h2>What it does not do</h2><p>It does not turn your customers into a broadcast list. Marketing messages still need opt-in, and customers can opt out at any time. build4u.in's principle is simple: <em>data collected only with consent</em>.</p><h2>Which one do you need?</h2><p>If one person answers a handful of chats a day, the free app may be enough. If enquiries arrive from a website, ads and a QR code, and more than one person replies, the platform is the difference between organised follow-up and a personal phone full of unread messages.</p>"
+    },
+    {
+      "title": "Consent rules for WhatsApp messaging in India",
+      "slug": "consent-rules-for-whatsapp-messaging",
+      "solution": "whatsapp4u",
+      "read_time": 5,
+      "excerpt": "Opt-in is not paperwork. It is the difference between a channel that works for years and a number that gets restricted. Here is how we set it up.",
+      "content": "<p>Every WhatsApp4U setup starts with consent, not with a message. build4u.in lists it as a principle: <em>data collected only with consent</em>. That is not a legal footnote — it is how the channel stays usable.</p><h2>What counts as opt-in</h2><p>A customer has to knowingly agree to hear from you on WhatsApp. In practice that means a clear statement at the point of collection — a form field, a tick box, or a message they send you first — recorded with a timestamp.</p><h2>What it does not mean</h2><ul><li>Buying or scraping a list of numbers.</li><li>Adding someone because they bought once.</li><li>Assuming a business card is permission.</li></ul><h2>Opt-out has to be easy</h2><p>Every marketing message needs a way out, and an opt-out has to be honoured immediately. We record it so nobody on your team can message that contact again by accident.</p><h2>Why this matters commercially</h2><p>Meta restricts numbers that generate complaints. A restricted number stops working for <em>everyone</em> — including the customer who just messaged you about an order. Consent is how you protect the channel you already paid to build.</p>"
+    },
+    {
+      "title": "How long does SEO really take?",
+      "slug": "how-long-does-seo-really-take",
+      "solution": "seo4u",
+      "read_time": 6,
+      "excerpt": "Six to twelve weeks for movement, longer for compounding growth. Here is why SEO is research work, not a switch — and what happens in the first month.",
+      "content": "<p>build4u.in is direct about this: <em>SEO is research-based work and it takes time.</em> Movement usually appears from six to twelve weeks and compounds after that. Anyone promising a ranking in fifteen days is selling something else.</p><h2>What happens first</h2><p>We spend the first weeks analysing your website, your competitors and the queries your buyers actually type. Only then do we produce pages and blogs. Skipping the research is how businesses end up ranking for words nobody buys from.</p><h2>The work that compounds</h2><ul><li><strong>Technical health.</strong> Crawling, indexing, canonicals, sitemaps and Core Web Vitals.</li><li><strong>Intent mapping.</strong> Service, industry and city pages built around commercial queries.</li><li><strong>Useful content.</strong> Original pages written for buyers, with no spam backlinks.</li><li><strong>Local visibility.</strong> Google Business Profile and local page structure.</li></ul><h2>How we report it</h2><p>Plain language, tied to enquiries. Clicks and impressions matter, but the number that matters is how many qualified enquiries organic search produced. If that is not moving, we say so and change the plan.</p>"
+    },
+    {
+      "title": "Why nobody can guarantee a number-one Google ranking",
+      "slug": "why-nobody-can-guarantee-a-google-ranking",
+      "solution": "seo4u",
+      "read_time": 4,
+      "excerpt": "If an agency guarantees a ranking, ask them what they control. build4u.in's principle is honest advice and no guaranteed-ranking promises — here is the reasoning.",
+      "content": "<p>Google's results are produced by a system none of us owns. No agency, consultant or tool controls where a page appears for a given search, on a given day, in a given city.</p><h2>What can be promised</h2><ul><li>Research into the queries your buyers type.</li><li>Technical fixes that remove real obstacles.</li><li>Content written for buyers, not for tricks.</li><li>Transparent reporting on what changed and what happened.</li></ul><h2>What cannot</h2><p>A specific position, by a specific date. build4u.in states it plainly: <em>no guaranteed-ranking promises</em>. We would rather tell you that in the first meeting than in the third invoice.</p><h2>The test to apply to any agency</h2><p>Ask what they will do in week one, week four and week twelve — and what they will report if nothing moves. A good answer is specific. A bad answer is a guarantee.</p>"
+    },
+    {
+      "title": "How to plan a month of social content for an SME",
+      "slug": "how-to-plan-a-month-of-social-content",
+      "solution": "smo4u",
+      "read_time": 6,
+      "excerpt": "Random festival graphics do not build a brand. Here is the content-pillar approach SMO4U uses, and the calendar structure you can copy.",
+      "content": "<p>Most SME social feeds are a mix of festival greetings and product photos, posted when someone remembers. It fills a feed. It does not build a brand.</p><h2>Start with three pillars</h2><p>Every SMO4U calendar is built from a small number of repeatable content types:</p><ul><li><strong>Proof.</strong> Case results, before-and-after, customer words, factory or office reality.</li><li><strong>Education.</strong> Carousels that answer a question your buyer actually has.</li><li><strong>People.</strong> Founder and team voice — the part a competitor cannot copy.</li></ul><h2>Then a realistic cadence</h2><p>Three to four posts a week, planned a month ahead and approved before publishing, beats daily posting for a fortnight and then silence. Consistency is the whole mechanism.</p><h2>Adapt the format, keep the voice</h2><p>Instagram wants carousels and reels. LinkedIn wants B2B authority. Facebook wants community. The format changes; the typography, colour and tone do not.</p><h2>Measure the right thing</h2><p>Reach and engagement are leading indicators. The number that matters is profile visits and the enquiries those visits produce — which is why every profile needs a clear link and a clear next step.</p>"
+    },
+    {
+      "title": "Organic social or paid ads: what should an SME do first?",
+      "slug": "organic-social-or-paid-ads-first",
+      "solution": "smo4u",
+      "read_time": 5,
+      "excerpt": "Paid ads amplify whatever already exists. If the profile and website are not ready, you are paying to send people somewhere that does not convert.",
+      "content": "<p>Paid advertising is a separate optional add-on at Build4U, not part of SMO4U. That is deliberate: the two solve different problems, and doing them in the wrong order wastes money.</p><h2>Ads amplify, they do not fix</h2><p>An ad sends a stranger to your profile or website. If the profile is incomplete, the bio is vague and there is no obvious next step, you have paid for a visit that goes nowhere.</p><h2>Fix the destination first</h2><ul><li>Complete, consistent profiles across the channels your buyers use.</li><li>A clear positioning line in the bio.</li><li>A link that goes somewhere useful, not to a homepage.</li><li>Proof — real work, real results, real people.</li></ul><h2>Then decide about ads</h2><p>Once organic content is consistent and the destination converts, paid spend has something to amplify. Until then, the same budget spent on better content and a better landing page usually returns more.</p>"
+    },
+    {
+      "title": "How to build an email list people actually want to be on",
+      "slug": "how-to-build-an-email-list-people-want",
+      "solution": "marketing4u",
+      "read_time": 6,
+      "excerpt": "No purchased lists, no scraped contacts. Here is how Marketing4U builds consent-based segments that stay deliverable and worth reading.",
+      "content": "<p>build4u.in's principle is unambiguous: <em>data collected only with consent</em>, and Marketing4U never uses purchased lists. That is not idealism — purchased lists destroy your sending reputation and breach consent rules.</p><h2>Where a clean list comes from</h2><ul><li>Enquiry forms, with a clear statement about what the person will receive.</li><li>Quote and order confirmations, where an opt-in is offered separately.</li><li>WhatsApp conversations where the customer asks to be kept updated.</li><li>Events and calls, with consent recorded at the time.</li></ul><h2>Segment before you send</h2><p>A list is only useful if you know why each person is on it. We segment by service interest, deal stage and location, so a manufacturer does not receive a D2C newsletter.</p><h2>Make unsubscribing easy</h2><p>One click, honoured immediately. A list that people can leave is a list that stays healthy — and a list that stays healthy is the only one worth paying to send to.</p>"
+    },
+    {
+      "title": "Why your emails land in spam (and how to fix it)",
+      "slug": "why-your-emails-land-in-spam",
+      "solution": "marketing4u",
+      "read_time": 5,
+      "excerpt": "Deliverability is mostly plumbing: authentication, list hygiene and sending reputation. Here is the checklist Marketing4U works through.",
+      "content": "<p>If your emails are not arriving, the copy is rarely the problem. Deliverability is infrastructure — and it is fixable.</p><h2>The three things that matter most</h2><ol><li><strong>Domain authentication.</strong> SPF, DKIM and DMARC aligned on your sending domain, so receiving servers can verify the mail is really from you.</li><li><strong>List hygiene.</strong> Bounces and complaints pruned, invalid addresses removed, inactive contacts handled deliberately.</li><li><strong>Sending reputation.</strong> Consistent volume, relevant content and a low complaint rate.</li></ol><h2>What usually breaks it</h2><ul><li>Sending marketing mail from the same domain and volume as transactional mail.</li><li>A sudden jump in volume after months of silence.</li><li>A list that was bought, scraped or never consented.</li></ul><h2>How we measure success</h2><p>Delivery, replies, clicks, bookings and repeat orders. Opens alone are not treated as success — and we report the numbers that connect to revenue, not the ones that look good in a slide.</p>"
+    }
+  ]
+}

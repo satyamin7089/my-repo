@@ -7,7 +7,7 @@
 defined( 'ABSPATH' ) || exit;
 
 /** Current setup revision. Bump only when provisioning rules change. */
-const BUILD4U_PAGES_SETUP_VERSION = '5';
+const BUILD4U_PAGES_SETUP_VERSION = '6';
 
 /**
  * The title shown in Pages; service labels in the data include a prefix.
@@ -72,6 +72,11 @@ function build4u_provision_pages( $force = false ) {
 	$pages = build4u_pages_data();
 	$routes = array();
 	foreach ( $pages as $key => $data ) {
+		// Templates that are not page templates (the Knowledge Hub archive) are served by
+		// WordPress itself and must not be duplicated as a page at the same URL.
+		if ( array_key_exists( 'provision', $data ) && ! $data['provision'] ) {
+			continue;
+		}
 		if ( empty( $data['path'] ) || empty( $data['template'] ) || ! file_exists( get_template_directory() . '/' . $data['template'] ) ) {
 			continue;
 		}

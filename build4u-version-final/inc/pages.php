@@ -41,7 +41,7 @@ function build4u_pages_data() {
 function build4u_page_data( $key ) {
 	$pages = build4u_pages_data();
 
-	return isset( $pages[ $key ] ) ? $pages[ $key ] : null;
+	return apply_filters( 'build4u_page_data', isset( $pages[ $key ] ) ? $pages[ $key ] : null, $key );
 }
 
 /**
