@@ -1443,7 +1443,6 @@
   max-width:590px;
   min-width:0;
   box-sizing:border-box;
-  min-height:440px;
 }
 #main.b4u-final-content .b4u-dico{
   display:inline-grid!important;
@@ -3278,6 +3277,8 @@ body.admin-bar #main.b4u-final-content{--b4u-wp-admin-offset:32px}
   min-width:0;
 }
 #main.b4u-final-content .b4u-flow-node{
+  position:relative;
+  z-index:1;
   display:grid;
   place-items:center;
   width:32px;
@@ -3383,26 +3384,4 @@ body.admin-bar #main.b4u-final-content{--b4u-wp-admin-offset:32px}
   #main.b4u-final-content .b4u-flow-rail li:last-child::after{display:none}
   #main.b4u-final-content .b4u-flow-node{width:26px;height:26px;font-size:10px}
   #main.b4u-final-content .b4u-flow-name{font-size:10px}
-  #main.b4u-final-content .b4u-diag{min-height:0}
 }
-
-/* Each diagram keeps one panel that stretches, so all five land on the same
-   height without leaving dead space at the bottom of the mockup. */
-#main.b4u-final-content .b4u-dweb-browser,
-#main.b4u-final-content .b4u-dwa-canvas,
-#main.b4u-final-content .b4u-dseo-analytics,
-#main.b4u-final-content .b4u-dsmo-bento,
-#main.b4u-final-content .b4u-dmkt-timeline{flex:1 1 auto;min-height:0}
-#main.b4u-final-content .b4u-dweb-browser{display:flex;flex-direction:column}
-#main.b4u-final-content .b4u-dweb-stage{flex:1 1 auto}
-
-/* The five diagrams share one height, so the panel that stretches also spreads
-   its own children to fill it - no dead space at the bottom of a mockup. */
-#main.b4u-final-content .b4u-dweb-hero{justify-content:space-between}
-#main.b4u-final-content .b4u-dweb-form{justify-content:space-between}
-#main.b4u-final-content .b4u-dwa-canvas{justify-content:space-between}
-#main.b4u-final-content .b4u-dseo-health,
-#main.b4u-final-content .b4u-dseo-trend{display:flex;flex-direction:column;justify-content:space-between}
-#main.b4u-final-content .b4u-dsmo-post{justify-content:space-between}
-#main.b4u-final-content .b4u-dsmo-channels{align-content:space-between}
-#main.b4u-final-content .b4u-dmkt-timeline{align-content:space-between}

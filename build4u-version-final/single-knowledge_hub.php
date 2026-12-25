@@ -66,7 +66,7 @@ $kh_archive   = function_exists( 'build4u_kh_archive_url' ) ? build4u_kh_archive
     </span>
     <h1 class="kh-post-title reveal"><?php the_title(); ?></h1>
     <?php if ( has_excerpt() ) : ?>
-      <p class="kh-post-lede reveal" style="--delay:60ms"><?php the_excerpt(); ?></p>
+      <p class="kh-post-lede reveal" style="--delay:60ms"><?php echo esc_html( get_the_excerpt() ); ?></p>
     <?php endif; ?>
     <div class="kh-post-meta reveal" style="--delay:120ms">
       <span><svg aria-hidden="true"><use href="#i-calendar"/></svg><?php echo esc_html( get_the_date( 'j M Y' ) ); ?></span>
@@ -142,7 +142,7 @@ $kh_archive   = function_exists( 'build4u_kh_archive_url' ) ? build4u_kh_archive
             <ul class="kh-aside-list">
               <?php while ( $kh_related->have_posts() ) : $kh_related->the_post(); ?>
                 <li>
-                  <a href="<?php the_permalink(); ?>">
+                  <a href="<?php echo esc_url( get_permalink() ); ?>">
                     <span class="kh-aside-link-title"><?php the_title(); ?></span>
                     <span class="kh-aside-link-meta"><?php echo (int) build4u_kh_read_time( get_the_ID() ); ?> min read</span>
                   </a>
