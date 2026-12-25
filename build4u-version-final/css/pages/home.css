@@ -1500,7 +1500,7 @@
   padding:4px 12px;
   border-radius:999px;
   background:#FFFFFF;
-  box-shadow:;
+  box-shadow:0 16px 30px -24px rgba(11,22,38,.4),inset 0 1px 0 #FFFFFF;
   color:#26364D;
   font-size:12px;
   font-weight:600;
@@ -1576,7 +1576,7 @@
   padding:13px;
   border-radius:17px;
   background:#F5F9FE;
-  box-shadow:;
+  box-shadow:0 16px 30px -24px rgba(11,22,38,.4),inset 0 1px 0 #FFFFFF;
   min-width:0;
 }
 #main.b4u-final-content .b4u-dweb-form-head{
@@ -1593,7 +1593,7 @@
   padding:7px 10px;
   border-radius:10px;
   background:#FFFFFF;
-  box-shadow:;
+  box-shadow:0 16px 30px -24px rgba(11,22,38,.4),inset 0 1px 0 #FFFFFF;
   font-size:11.5px;
 }
 #main.b4u-final-content .b4u-dweb-field small{color:#6C7F97;font-size:10.5px;font-weight:600}
@@ -1674,7 +1674,7 @@
   padding:4px 10px;
   border-radius:999px;
   background:rgba(37,211,102,.22);
-  box-shadow:;
+  box-shadow:0 16px 30px -24px rgba(11,22,38,.4),inset 0 1px 0 #FFFFFF;
   color:#99F6C3;
   font-size:11px;
   font-weight:700;
@@ -1775,7 +1775,7 @@
   padding:10px 12px;
   border-radius:15px;
   background:rgba(255,255,255,.78);
-  box-shadow:;
+  box-shadow:0 16px 30px -24px rgba(11,22,38,.4),inset 0 1px 0 #FFFFFF;
 }
 #main.b4u-final-content .b4u-dseo-row--featured{
   align-items:start;
@@ -1854,7 +1854,7 @@
   padding:12px 14px;
   border-radius:17px;
   background:#FFFFFF;
-  box-shadow:;
+  box-shadow:0 16px 30px -24px rgba(11,22,38,.4),inset 0 1px 0 #FFFFFF;
   min-width:0;
 }
 #main.b4u-final-content .b4u-dseo-sub{
@@ -2681,21 +2681,22 @@ body.admin-bar #main.b4u-final-content{--b4u-wp-admin-offset:32px}
 
 #main.b4u-final-content .hero-trust {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 10px 16px;
-  margin: 26px 0 0;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 26px;
+  margin: 26px auto 0;
   padding: 0;
   list-style: none;
-  max-width: 860px;
+  max-width: 560px;
+  text-align: left;
 }
 #main.b4u-final-content .hero-trust li {
   display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
   gap: 9px;
   font-size: 14px;
   font-weight: 600;
-  text-align: center;
+  text-align: left;
   color: var(--text-soft);
 }
 #main.b4u-final-content .hero-trust svg {
@@ -3187,7 +3188,6 @@ body.admin-bar #main.b4u-final-content{--b4u-wp-admin-offset:32px}
   #main.b4u-final-content .b4u-industry-grid,
   #main.b4u-final-content .b4u-process-grid,
   #main.b4u-final-content .b4u-quote-grid { grid-template-columns: 1fr; }
-  #main.b4u-final-content .hero-trust { grid-template-columns: 1fr 1fr; }
   #main.b4u-final-content .b4u-checklist { padding: 24px 18px; }
   #main.b4u-final-content .b4u-faq-a { padding-left: 22px; }
 }
@@ -3335,7 +3335,7 @@ body.admin-bar #main.b4u-final-content{--b4u-wp-admin-offset:32px}
   padding:7px 13px;
   border-radius:999px;
   background:rgba(37,211,102,.14);
-  box-shadow:;
+  box-shadow:0 16px 30px -24px rgba(11,22,38,.4),inset 0 1px 0 #FFFFFF;
   color:#0A7A45;
   font-size:12px;
   font-weight:700;
@@ -3365,9 +3365,22 @@ body.admin-bar #main.b4u-final-content{--b4u-wp-admin-offset:32px}
   #main.b4u-final-content .hero-trust{grid-template-columns:1fr}
   /* pillar cards: the two buttons stack into one column, two rows */
   #main.b4u-final-content .tech-pillar-actions{grid-template-columns:1fr}
-  /* the rail stays horizontal on mobile, just scaled down */
-  #main.b4u-final-content .b4u-flow-rail{gap:4px}
-  #main.b4u-final-content .b4u-flow-rail::before{top:13px}
+  /* the rail wraps: four steps on the first row, the rest on the second */
+  #main.b4u-final-content .b4u-flow-rail{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 6px}
+  #main.b4u-final-content .b4u-flow-rail::before{display:none}
+  #main.b4u-final-content .b4u-flow-rail li::after{
+    content:'';
+    position:absolute;
+    top:13px;
+    left:50%;
+    width:100%;
+    height:2px;
+    background:linear-gradient(90deg,rgba(21,94,234,.5),rgba(0,180,216,.4));
+    z-index:0;
+  }
+  #main.b4u-final-content .b4u-flow--violet .b4u-flow-rail li::after{background:linear-gradient(90deg,rgba(109,74,255,.6),rgba(177,140,255,.35))}
+  #main.b4u-final-content .b4u-flow-rail li:nth-child(4n)::after,
+  #main.b4u-final-content .b4u-flow-rail li:last-child::after{display:none}
   #main.b4u-final-content .b4u-flow-node{width:26px;height:26px;font-size:10px}
   #main.b4u-final-content .b4u-flow-name{font-size:10px}
   #main.b4u-final-content .b4u-diag{min-height:0}
@@ -3382,3 +3395,14 @@ body.admin-bar #main.b4u-final-content{--b4u-wp-admin-offset:32px}
 #main.b4u-final-content .b4u-dmkt-timeline{flex:1 1 auto;min-height:0}
 #main.b4u-final-content .b4u-dweb-browser{display:flex;flex-direction:column}
 #main.b4u-final-content .b4u-dweb-stage{flex:1 1 auto}
+
+/* The five diagrams share one height, so the panel that stretches also spreads
+   its own children to fill it - no dead space at the bottom of a mockup. */
+#main.b4u-final-content .b4u-dweb-hero{justify-content:space-between}
+#main.b4u-final-content .b4u-dweb-form{justify-content:space-between}
+#main.b4u-final-content .b4u-dwa-canvas{justify-content:space-between}
+#main.b4u-final-content .b4u-dseo-health,
+#main.b4u-final-content .b4u-dseo-trend{display:flex;flex-direction:column;justify-content:space-between}
+#main.b4u-final-content .b4u-dsmo-post{justify-content:space-between}
+#main.b4u-final-content .b4u-dsmo-channels{align-content:space-between}
+#main.b4u-final-content .b4u-dmkt-timeline{align-content:space-between}
