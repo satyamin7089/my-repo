@@ -209,26 +209,13 @@ get_header();
         <div class="service-name"><span class="icon-box"><svg aria-hidden="true"><use href="#i-web"/></svg></span><h2 id="website4u-title">Website4U</h2></div>
         <span class="service-tagline">Websites built for business growth.</span>
         <p class="service-description">Professional websites designed to attract visitors and convert them into enquiries — fast, mobile-first, and easy for the right customers to contact you through.</p>
-        <h3 class="capability-title">What's included</h3>
-        <ul class="capability-list">
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Business websites</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Corporate websites</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Landing pages</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>E-commerce websites</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Website redesign</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Mobile-responsive development</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Performance optimisation</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Website maintenance</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Analytics integration</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Lead-generation forms</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>WhatsApp integration</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>SEO-ready architecture</li>
-        </ul>
+        <h3 class="capability-title">What&#8217;s included</h3>
+        <ul class="capability-list"><li><svg aria-hidden="true"><use href="#i-check"/></svg>Business websites</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Corporate websites</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Landing pages</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>E-commerce websites</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Website redesign</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Mobile-responsive development</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Performance optimisation</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Website maintenance</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Analytics integration</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Lead-generation forms</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>WhatsApp integration</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>SEO-ready architecture</li></ul>
         <h3 class="capability-title">Website development process</h3>
         <ol class="capability-process">
           <li>Discovery</li><li>UX</li><li>Design</li><li>Development</li><li>Testing</li><li>Launch</li><li>Optimisation</li>
         </ol>
-        <div class="service-benefits"><span class="service-benefits-label">Business benefits</span><ul class="service-benefits-list"><li><svg aria-hidden="true"><use href="#i-check"/></svg>Stronger professional credibility</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Better experience on mobile</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Faster customer enquiries</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Foundation for search visibility</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>More visitors turned into leads</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Direct enquiry capture</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Performance-optimised pages</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Clearer service presentation</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Analytics from day one</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Easier to maintain and grow</li></ul></div>
+        <div class="service-benefits"><span class="service-benefits-label">Business benefits</span><ul class="service-benefits-list"><li><svg aria-hidden="true"><use href="#i-check"/></svg>Stronger professional credibility</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Better experience on mobile</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Faster customer enquiries</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>A foundation for search visibility</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>More visitors turned into leads</li></ul></div>
         <div class="service-actions"><a class="btn btn-primary" href="#contact">Build My Website <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a><a class="btn btn-secondary" href="<?php echo esc_url( home_url( '/services/website4u/' ) ); ?>">Explore Website4U <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a><a class="btn btn-ghost" href="<?php echo esc_url( home_url( '/knowledge-hub/' ) ); ?>?solution=website4u"><svg aria-hidden="true"><use href="#i-layers"/></svg> Knowledge Hub</a><a class="btn btn-ghost" href="<?php echo esc_url( home_url( '/faq/' ) ); ?>?tab=website4u"><svg aria-hidden="true"><use href="#i-message"/></svg> FAQs</a></div>
       </div>
       <div class="service-visual reveal" style="--delay:100ms">
@@ -284,17 +271,9 @@ get_header();
         <div class="service-name"><span class="icon-box"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg></span><h2 id="whatsapp4u-title">WhatsApp4U</h2></div>
         <span class="service-tagline">Turn conversations into business.</span>
         <p class="service-description">Connect customer enquiries, sales, notifications and support through the WhatsApp Business Platform.</p>
-        <h3 class="capability-title">What we can set up</h3>
-        <ul class="capability-list">
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>WhatsApp Business Platform setup</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Enquiry entry points</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Customer notifications</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Sales &amp; support conversations</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Multi-user workflows</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Consent-aware messaging</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Ongoing optimisation</li>
-        </ul>
-        <div class="service-benefits"><span class="service-benefits-label">Business benefits</span><ul class="service-benefits-list"><li><svg aria-hidden="true"><use href="#i-check"/></svg>Faster responses</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Clearer ownership of enquiries</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>A convenient channel for customers</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Every enquiry captured</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Sales and support in one thread</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Multi-user team inbox</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Consent-aware messaging</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Order and appointment updates</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Fewer missed conversations</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Ongoing optimisation</li></ul></div>
+        <h3 class="capability-title">What&#8217;s included</h3>
+        <ul class="capability-list"><li><svg aria-hidden="true"><use href="#i-check"/></svg>Customer enquiry management</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Automated responses</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Lead capture</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Marketing campaigns</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Notifications</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Customer support</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Approved message templates</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Website-to-WhatsApp conversations</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>CRM integration</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Automation</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Analytics</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Multi-user workflows</li></ul>
+        <div class="service-benefits"><span class="service-benefits-label">Business benefits</span><ul class="service-benefits-list"><li><svg aria-hidden="true"><use href="#i-check"/></svg>Respond where customers already are</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Fewer missed enquiries</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Timely, template-based updates</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Shared inbox for sales and support</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Conversations linked to your CRM</li></ul></div>
         <div class="service-actions"><a class="btn btn-primary" href="#contact">Request WhatsApp Consultation <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a><a class="btn btn-secondary" href="<?php echo esc_url( home_url( '/services/whatsapp4u/' ) ); ?>">Explore WhatsApp4U <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a><a class="btn btn-ghost" href="<?php echo esc_url( home_url( '/knowledge-hub/' ) ); ?>?solution=whatsapp4u"><svg aria-hidden="true"><use href="#i-layers"/></svg> Knowledge Hub</a><a class="btn btn-ghost" href="<?php echo esc_url( home_url( '/faq/' ) ); ?>?tab=whatsapp4u"><svg aria-hidden="true"><use href="#i-message"/></svg> FAQs</a></div>
       </div>
       <div class="service-visual reveal" style="--delay:100ms">
@@ -340,18 +319,9 @@ get_header();
         <div class="service-name"><span class="icon-box"><svg aria-hidden="true"><use href="#i-seo"/></svg></span><h2 id="seo4u-title">SEO4U</h2></div>
         <span class="service-tagline">Get found when customers search.</span>
         <p class="service-description">Build sustainable organic visibility and attract qualified search traffic.</p>
-        <h3 class="capability-title">What we focus on</h3>
-        <ul class="capability-list">
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Website &amp; SEO audits</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Keyword &amp; intent research</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Technical SEO</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>On-page optimisation</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Content structure</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Local search visibility</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Internal linking</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Performance &amp; reporting</li>
-        </ul>
-        <div class="service-benefits"><span class="service-benefits-label">Business benefits</span><ul class="service-benefits-list"><li><svg aria-hidden="true"><use href="#i-check"/></svg>Honest SEO work</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Clear reporting</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>No guaranteed rankings</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Qualified search traffic</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Technical foundation fixed</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Keyword and intent research</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>On-page optimisation</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Local search visibility</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Content structure</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Measurable organic progress</li></ul></div>
+        <h3 class="capability-title">What&#8217;s included</h3>
+        <ul class="capability-list"><li><svg aria-hidden="true"><use href="#i-check"/></svg>SEO audit</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Technical SEO</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>On-page optimisation</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Content optimisation</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Keyword research</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Local SEO</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Google Business Profile optimisation</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Competitor analysis</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Website performance</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Search reporting</li></ul>
+        <div class="service-benefits"><span class="service-benefits-label">Business benefits</span><ul class="service-benefits-list"><li><svg aria-hidden="true"><use href="#i-check"/></svg>More qualified organic visitors</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Better local visibility</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Content aligned to real searches</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Fewer technical barriers</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Clear monthly reporting</li></ul></div>
         <div class="service-actions"><a class="btn btn-primary" href="#contact">Get My SEO Audit <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a><a class="btn btn-secondary" href="<?php echo esc_url( home_url( '/services/seo4u/' ) ); ?>">Explore SEO4U <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a><a class="btn btn-ghost" href="<?php echo esc_url( home_url( '/knowledge-hub/' ) ); ?>?solution=seo4u"><svg aria-hidden="true"><use href="#i-layers"/></svg> Knowledge Hub</a><a class="btn btn-ghost" href="<?php echo esc_url( home_url( '/faq/' ) ); ?>?tab=seo4u"><svg aria-hidden="true"><use href="#i-message"/></svg> FAQs</a></div>
       </div>
       <div class="service-visual reveal" style="--delay:100ms">
@@ -421,18 +391,9 @@ get_header();
         <div class="service-name"><span class="icon-box"><svg aria-hidden="true"><use href="#i-social"/></svg></span><h2 id="smo4u-title">SMO4U</h2></div>
         <span class="service-tagline">Strengthen your social presence.</span>
         <p class="service-description">Improve your brand presence, content consistency and engagement across social channels.</p>
-        <h3 class="capability-title">What we can manage</h3>
-        <ul class="capability-list">
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Social media strategy</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Profile optimisation</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Content planning</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Content calendar</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Brand consistency</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Community engagement</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Performance reporting</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Ongoing optimisation</li>
-        </ul>
-        <div class="service-benefits"><span class="service-benefits-label">Business benefits</span><ul class="service-benefits-list"><li><svg aria-hidden="true"><use href="#i-check"/></svg>More recognisable brand</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Consistent presence</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>More meaningful engagement</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Planned content calendar</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Optimised profiles</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Brand consistency across channels</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Active community engagement</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Performance reporting</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Ongoing optimisation</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Clear channel strategy</li></ul></div>
+        <h3 class="capability-title">What&#8217;s included</h3>
+        <ul class="capability-list"><li><svg aria-hidden="true"><use href="#i-check"/></svg>Social profile optimisation</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Social media strategy</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Content planning</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Creative content</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Brand consistency</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Campaign support</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Engagement</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Performance reporting</li></ul>
+        <div class="service-benefits"><span class="service-benefits-label">Business benefits</span><ul class="service-benefits-list"><li><svg aria-hidden="true"><use href="#i-check"/></svg>A professional first impression</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Consistent brand voice</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Planned, regular content</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Better engagement with prospects</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Clear view of what works</li></ul></div>
         <div class="service-actions"><a class="btn btn-primary" href="#contact">Improve My Social Presence <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a><a class="btn btn-secondary" href="<?php echo esc_url( home_url( '/services/smo4u/' ) ); ?>">Explore SMO4U <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a><a class="btn btn-ghost" href="<?php echo esc_url( home_url( '/knowledge-hub/' ) ); ?>?solution=smo4u"><svg aria-hidden="true"><use href="#i-layers"/></svg> Knowledge Hub</a><a class="btn btn-ghost" href="<?php echo esc_url( home_url( '/faq/' ) ); ?>?tab=smo4u"><svg aria-hidden="true"><use href="#i-message"/></svg> FAQs</a></div>
       </div>
       <div class="service-visual reveal" style="--delay:100ms">
@@ -494,18 +455,9 @@ get_header();
         <div class="service-name"><span class="icon-box"><svg aria-hidden="true"><use href="#i-email"/></svg></span><h2 id="marketing4u-title">Marketing4U</h2></div>
         <span class="service-tagline">Nurture leads into customers.</span>
         <p class="service-description">Use targeted and automated email communication to engage prospects and existing customers.</p>
-        <h3 class="capability-title">What we can deliver</h3>
-        <ul class="capability-list">
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Email strategy</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Newsletter campaigns</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Lead nurture sequences</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Audience segmentation</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Email template design</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Automation workflows</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Consent management</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Campaign reporting</li>
-        </ul>
-        <div class="service-benefits"><span class="service-benefits-label">Business benefits</span><ul class="service-benefits-list"><li><svg aria-hidden="true"><use href="#i-check"/></svg>Stay top-of-mind</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Nurture interest</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Encourage repeat business</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>No manual follow-up</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Segmented audiences</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Automated nurture sequences</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Consent-managed sending</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Branded email templates</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Newsletter campaigns</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Campaign reporting</li></ul></div>
+        <h3 class="capability-title">What&#8217;s included</h3>
+        <ul class="capability-list"><li><svg aria-hidden="true"><use href="#i-check"/></svg>Email campaign strategy</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Newsletter campaigns</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Lead nurturing</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Customer retention campaigns</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Email automation</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Audience segmentation</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Campaign templates</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Personalisation</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Performance reporting</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Integration with website lead forms</li></ul>
+        <div class="service-benefits"><span class="service-benefits-label">Business benefits</span><ul class="service-benefits-list"><li><svg aria-hidden="true"><use href="#i-check"/></svg>Leads followed up automatically</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Messages matched to each segment</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>More repeat business</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Consistent brand communication</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Measurable campaign results</li></ul></div>
         <div class="service-actions"><a class="btn btn-primary" href="#contact">Start Email Marketing <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a><a class="btn btn-secondary" href="<?php echo esc_url( home_url( '/services/marketing4u/' ) ); ?>">Explore Marketing4U <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a><a class="btn btn-ghost" href="<?php echo esc_url( home_url( '/knowledge-hub/' ) ); ?>?solution=marketing4u"><svg aria-hidden="true"><use href="#i-layers"/></svg> Knowledge Hub</a><a class="btn btn-ghost" href="<?php echo esc_url( home_url( '/faq/' ) ); ?>?tab=marketing4u"><svg aria-hidden="true"><use href="#i-message"/></svg> FAQs</a></div>
       </div>
       <div class="service-visual reveal" style="--delay:100ms">
