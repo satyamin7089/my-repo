@@ -2687,8 +2687,9 @@ body.admin-bar #main.b4u-final-content{--b4u-wp-admin-offset:32px}
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 10px 22px;
-  margin: 26px 0 0;
-  padding: 0;
+  padding-top: 26px;
+  margin:0 auto;
+ 
   list-style: none;
   max-width: 620px;
 }
@@ -3197,7 +3198,7 @@ body.admin-bar #main.b4u-final-content{--b4u-wp-admin-offset:32px}
 /* ==========================================================================
    Pillar cards: full-cover link plus FAQ / Knowledge Hub entry points.
    ========================================================================== */
-#main.b4u-final-content .tech-pillar-actions{display:grid;grid-template-columns:1fr;gap:8px;margin-top:18px}
+#main.b4u-final-content .tech-pillar-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:18px}
 #main.b4u-final-content .tech-pillar-actions .btn{width:100%;justify-content:center;gap:6px}
 #main.b4u-final-content .tech-pillar-actions .btn svg{width:15px;height:15px;flex:0 0 auto}
 #main.b4u-final-content .tech-pillar-actions .btn-primary{background:linear-gradient(135deg,#0096C7,#00708F)!important;color:#fff!important;box-shadow:0 12px 26px -14px rgba(0,112,143,.6),inset 0 1px 0 rgba(255,255,255,.25)!important}
@@ -3245,15 +3246,7 @@ body.admin-bar #main.b4u-final-content{--b4u-wp-admin-offset:32px}
   box-shadow:0 0 0 1px rgba(21,94,234,.13),0 28px 50px -36px rgba(23,67,135,.75);
   overflow:hidden;
 }
-#main.b4u-final-content .b4u-dweb-process::before,
-#main.b4u-final-content .b4u-dseo-process::before,
-#main.b4u-final-content .b4u-dmkt-journey::before{
-  content:'';
-  position:absolute;
-  inset:0 0 auto 0;
-  height:3px;
-  background:linear-gradient(90deg,#155EEA,#00B4D8);
-}
+
 #main.b4u-final-content .b4u-dweb-process-label,
 #main.b4u-final-content .b4u-dseo-process-label,
 #main.b4u-final-content .b4u-dmkt-journey-label{
@@ -3339,9 +3332,9 @@ body.admin-bar #main.b4u-final-content{--b4u-wp-admin-offset:32px}
 #main.b4u-final-content .b4u-dwa-usecases{
   display:grid;
   gap:10px;
-  margin-top:12px;
+ 
   padding:16px 18px 18px;
-  border-radius:18px;
+  
   background:linear-gradient(150deg,#FFFFFF,#F0FBF4);
   box-shadow:0 0 0 1px rgba(37,211,102,.18),0 24px 44px -34px rgba(11,122,69,.6);
 }
@@ -3365,7 +3358,7 @@ body.admin-bar #main.b4u-final-content{--b4u-wp-admin-offset:32px}
   margin-top:12px;
   padding:16px 18px;
   border-radius:18px;
-  border-left:3px solid #155EEA;
+
   background:linear-gradient(150deg,#FFFFFF,#F4F9FF);
   box-shadow:inset 0 0 0 1px rgba(21,94,234,.1),0 24px 44px -34px rgba(23,67,135,.6);
 }
