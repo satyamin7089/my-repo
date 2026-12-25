@@ -62,7 +62,6 @@ $active    = isset( $groups[ $requested ] ) ? $requested : 'general';
         <button class="faq-tab<?php echo $slug === $active ? ' is-active' : ''; ?>" type="button" role="tab" id="faqtbtn-<?php echo esc_attr( $slug ); ?>" aria-controls="faqtab-<?php echo esc_attr( $slug ); ?>" aria-selected="<?php echo $slug === $active ? 'true' : 'false'; ?>" tabindex="<?php echo $slug === $active ? '0' : '-1'; ?>" data-tab="<?php echo esc_attr( $slug ); ?>">
           <svg aria-hidden="true"><use href="#<?php echo esc_attr( isset( $icons[ $slug ] ) ? $icons[ $slug ] : 'i-spark' ); ?>"/></svg>
           <b><?php echo esc_html( $group['label'] ); ?></b>
-          <span><?php echo esc_html( count( $group['items'] ) ); ?> questions</span>
         </button>
       <?php $i++; endforeach; ?>
     </div>

@@ -72,44 +72,45 @@ function build4u_faq_groups() {
 			'items' => array(
 				array(
 					'How long does a business website take?',
-					'It depends on scope. A landing page moves faster than a full e-commerce build. We agree the milestones before starting, so you know what happens in each week rather than waiting for a surprise.',
+					'A focused business website typically takes a few weeks; larger or e-commerce sites take longer. We agree a timeline after discovery, based on pages, features and how quickly content is ready.',
 				),
 				array(
 					'Will my website work on mobile phones?',
-					'Yes. Every build is mobile-first: layouts are designed for small screens first and then expanded, so the site works properly on the phones your customers actually use.',
+					'Yes. Every site is designed mobile-first and tested on common phone, tablet and desktop sizes.',
 				),
 				array(
 					'Can you redesign my existing website?',
-					'Yes. We can redesign an existing site, keeping the content and search equity that already works while improving structure, speed and the path to an enquiry.',
+					'Yes. We review what works today, keep valuable content and search signals where possible, and rebuild the experience around your current goals.',
 				),
 				array(
 					'Is the website ready for SEO?',
-					'Yes. Websites are built with SEO-ready architecture — clean headings, semantic structure and fast pages — so SEO4U has a sound foundation to work from.',
+					'We build with clean structure, page titles, meta descriptions, fast loading and readable URLs. Ongoing ranking work is part of SEO4U.',
 				),
 				array(
 					'Do you arrange domain and hosting?',
-					'We guide you through domain and hosting so the accounts stay in your name. You own the domain, the hosting and the website code.',
+					'We can advise on and set up domain and hosting in your name, or work with what you already have. Third-party charges are billed by the provider.',
 				),
 				array(
 					'Do you offer maintenance?',
-					'Yes. Website maintenance is part of the Website4U scope — updates, backups, small content changes and performance checks after launch, so the site keeps working as your business changes.',
+					'Yes. Maintenance plans cover updates, backups, security checks and small content changes.',
 				),
 				array(
 					'Who writes the website content?',
-					'Content writing is an optional add-on. If you provide the material, we structure and edit it around your services and the enquiries you want.',
+					'You know your business best, so we start from your input. We can structure, edit and write copy as an optional service.',
 				),
 				array(
 					'Can you build an online store?',
-					'Yes. E-commerce websites are part of the Website4U scope: product pages, cart and checkout, payment integration and mobile-first layouts, with WhatsApp available for order updates.',
+					'Yes. We build e-commerce websites with product catalogues, payments and order flows suited to your scale.',
 				),
 				array(
 					'Will enquiries reach me directly?',
-					'Yes. Every build includes lead-generation forms and WhatsApp integration, so an enquiry goes straight to your inbox and to WhatsApp instead of sitting in a dashboard.',
+					'Lead forms can send enquiries to email, WhatsApp or a CRM, depending on how your team works.',
 				),
 				array(
 					'Can I see how my website performs?',
-					'Yes. Analytics integration is included, so you can see visits, enquiries and where they came from — and we report on enquiries, not just traffic.',
+					'We set up analytics so you can see visits, sources and enquiries, with consent handling where required.',
 				),
+			
 			),
 		),
 		'whatsapp4u' => array(
@@ -117,29 +118,46 @@ function build4u_faq_groups() {
 			'icon'  => 'i-whatsapp',
 			'items' => array(
 				array(
-					'What is the WhatsApp Business Platform?',
-					'It is the official business API from Meta. It lets a business send and receive messages at scale with approved templates, team access and integration options — unlike the free consumer app.',
+					'What is the WhatsApp Business Platform (API)?',
+					'It is Meta’s platform for medium and larger businesses to send and receive WhatsApp messages at scale through software, with templates, automation and integrations.',
 				),
 				array(
-					'Will my customers need to install anything?',
-					'No. Customers message you on the WhatsApp they already use. Only your team works inside the business platform.',
+					'How is it different from the WhatsApp Business App?',
+					'The app runs on one phone for small teams. The Platform connects to software, supports multiple users, automation, CRM integration and approved bulk notifications.',
 				),
 				array(
-					'Can my existing phone number be used?',
-					'In many cases yes, subject to Meta\'s eligibility rules for that number. We check this during setup and explain the options before anything is migrated.',
+					'Is business verification required?',
+					'Verification through Meta Business Manager is usually needed for higher messaging limits and some features. We guide you through the current requirements.',
 				),
 				array(
-					'How do you avoid number bans?',
-					'We use official platform access, approved templates and consent-based messaging only. We do not use browser automation or scraped contact lists.',
+					'Can I use my existing phone number?',
+					'Often yes, but a number registered on the Platform generally cannot be used in the regular WhatsApp app at the same time. We review options before setup.',
 				),
 				array(
-					'Can several people in my team reply?',
-					'Yes. Multi-user workflows give your team shared access with clear ownership, so conversations are answered rather than left unread.',
+					'What are message templates?',
+					'Pre-approved message formats used to start conversations, such as order updates or reminders. Meta reviews templates before use.',
 				),
 				array(
-					'Does WhatsApp connect to my other channels?',
-					'It can. Website forms, email and social enquiries can be routed alongside WhatsApp so follow-up happens in one place.',
+					'What can be automated?',
+					'Greetings, FAQs, lead qualification questions, routing to the right team member and notification flows.',
 				),
+				array(
+					'Do customers need to opt in?',
+					'Yes. You need customer consent before sending business-initiated messages, in line with WhatsApp’s policies.',
+				),
+				array(
+					'Can it connect to my CRM?',
+					'Yes. Conversations and leads can be linked to common CRMs or to your own systems through integrations.',
+				),
+				array(
+					'Can visitors start a chat from my website?',
+					'Yes. We add website chat buttons and entry points that open a pre-filled WhatsApp conversation.',
+				),
+				array(
+					'What does messaging cost?',
+					'Meta charges per conversation or message type, and rates change over time. We share the current official pricing during consultation rather than quoting fixed figures here.',
+				),
+			
 			),
 		),
 		'seo4u' => array(
@@ -147,29 +165,42 @@ function build4u_faq_groups() {
 			'icon'  => 'i-seo',
 			'items' => array(
 				array(
-					'How long does SEO take?',
-					'SEO is research-based work and it takes time. We spend the first weeks analysing your website, competitors and the queries your buyers type, then produce the pages and blogs. Movement usually appears from six to twelve weeks and compounds after that.',
+					'How does SEO work?',
+					'We improve your site’s technical health, content and authority so search engines can understand it and match it to relevant searches.',
 				),
 				array(
-					'Do you guarantee first-page rankings?',
-					'No. Nobody controls search results. We commit to the research, the content and transparent reporting, and we explain every change we make.',
+					'How long before I see results?',
+					'SEO is a long-term channel. Early improvements can appear within weeks; meaningful growth usually builds over several months.',
 				),
 				array(
-					'What is the difference between on-page and technical SEO?',
-					'On-page SEO improves content and page elements. Technical SEO focuses on crawling, indexing, architecture and performance. Both matter, and we work on them together.',
+					'Can you guarantee rankings?',
+					'No. No one can guarantee search rankings or results, because search engines control their own algorithms. We commit to a clear process, transparent reporting and steady improvement.',
 				),
 				array(
-					'Can you help with local search?',
-					'Yes. We work on Google Business Profile and local page structure so nearby buyers find your business rather than a generic directory listing.',
+					'What is local SEO?',
+					'Optimising your Google Business Profile, local pages and listings so you appear for searches in the areas you serve.',
 				),
 				array(
-					'How is SEO performance measured?',
-					'Through Google Search Console clicks, impressions, keyword visibility and — most importantly — the enquiries those visits produce.',
+					'What is technical SEO?',
+					'Fixing issues such as page speed, crawlability, indexing, structured data and mobile usability.',
 				),
 				array(
-					'Can SEO4U work with my existing website?',
-					'Yes. We can audit and improve an existing site, or build the SEO-ready structure as part of a Website4U rebuild.',
+					'Do I need to create new content?',
+					'Usually yes. Helpful, focused content is one of the strongest signals. We can plan, write or optimise it with you.',
 				),
+				array(
+					'How do you choose keywords?',
+					'We research what your customers actually search for, then prioritise terms by relevance and intent, not just volume.',
+				),
+				array(
+					'What reports will I get?',
+					'Regular reports on visibility, traffic, enquiries and the work completed, in plain language.',
+				),
+				array(
+					'Can you optimise my existing website?',
+					'Yes. Most engagements start with an audit of your current site.',
+				),
+			
 			),
 		),
 		'smo4u' => array(
@@ -177,29 +208,38 @@ function build4u_faq_groups() {
 			'icon'  => 'i-social',
 			'items' => array(
 				array(
-					'Which social media platforms should my business use?',
-					'The most suitable platforms depend on your target audience, industry and business goals. We recommend the two or three where your buyers actually spend time, rather than spreading effort everywhere.',
+					'Which platforms should my business use?',
+					'It depends on your audience. B2B firms often prioritise LinkedIn; retail and consumer brands may lean on Instagram, Facebook or YouTube. We recommend after a review.',
 				),
 				array(
-					'Do you plan the content, or just post it?',
-					'We plan it. A monthly calendar of post themes, captions and publishing schedule is agreed with you before anything goes live.',
+					'Do you create the content?',
+					'Yes. We plan, design and write posts, and can work with your photos, videos and brand assets.',
 				),
 				array(
-					'Can you reply to comments and messages automatically?',
-					'Yes, for common questions — and real buyer conversations are handed to a person. Automation handles the first response, not the relationship.',
+					'How often will you post?',
+					'Posting frequency is agreed in your plan, based on goals, channels and the content you can support.',
 				),
 				array(
-					'Is this paid advertising?',
-					'No. SMO4U is organic social media optimisation. Paid ads management is a separate optional add-on.',
+					'Do I approve posts before publishing?',
+					'Yes. We share a content calendar for review and only publish approved posts.',
 				),
 				array(
-					'Do we keep ownership of our accounts and creatives?',
-					'Yes. Your handles, audience and creative assets stay yours, and you receive editable source templates after handover.',
+					'Do you handle comments and messages?',
+					'Engagement support can be included. Sensitive or sales-specific queries are routed to your team.',
 				),
 				array(
-					'How is performance measured?',
-					'Through reach, engagement, profile visits and the enquiries those visits produce — not follower counts alone.',
+					'Is paid promotion included?',
+					'Organic optimisation is the core. Paid campaigns are optional, and ad spend is billed by the platform separately.',
 				),
+				array(
+					'Will you follow our brand guidelines?',
+					'Yes. If you don’t have guidelines yet, we help define simple ones for colours, tone and visuals.',
+				),
+				array(
+					'What reporting do you provide?',
+					'Regular reports on reach, engagement, follower growth and traffic to your website.',
+				),
+			
 			),
 		),
 		'marketing4u' => array(
@@ -207,29 +247,42 @@ function build4u_faq_groups() {
 			'icon'  => 'i-email',
 			'items' => array(
 				array(
-					'Do you use purchased email lists?',
-					'Never. We only email contacts who have opted in. Purchased lists damage your sending reputation and breach consent rules.',
+					'What do you set up for a campaign?',
+					'Goals, audience segments, templates, content, sending schedule and tracking, ready for your approval.',
 				),
 				array(
-					'How do you keep emails out of spam?',
-					'By authenticating your sending domain correctly, keeping lists clean, pruning bounces and sending only to people who expect to hear from you.',
+					'Can I use my existing email list?',
+					'Yes, if contacts have agreed to receive emails from you. We help clean and organise the list before sending.',
 				),
 				array(
-					'What kind of automated sequences work for Indian SMEs?',
-					'Welcome and capability overviews for new enquiries, proof and case-led follow-ups for open quotes, and reminder sequences for renewals and repeat orders.',
+					'How do you handle consent?',
+					'We only email people who have opted in, include clear unsubscribe options and follow applicable privacy rules.',
 				),
 				array(
-					'Can email follow-up connect to my other channels?',
-					'Yes. Email can sit alongside WhatsApp and website enquiries so follow-up happens in one place instead of three.',
+					'What is segmentation?',
+					'Grouping contacts by interest, stage or behaviour so each group receives more relevant messages.',
 				),
 				array(
-					'Do we own our subscriber data and templates?',
-					'Yes. Your lists, domain reputation and templates stay yours, and you receive the modular email system after handover.',
+					'What can be automated?',
+					'Welcome series, enquiry follow-ups, nurture sequences, re-engagement and post-purchase emails.',
 				),
 				array(
-					'How is email performance measured?',
-					'Through delivery, replies, clicks, bookings and repeat orders — opens alone are not treated as success.',
+					'Do you design email templates?',
+					'Yes. Templates are on-brand, mobile-friendly and reusable.',
 				),
+				array(
+					'How do you protect deliverability?',
+					'Domain authentication, list hygiene, sensible sending volumes and content checks help emails reach the inbox.',
+				),
+				array(
+					'What will I be able to measure?',
+					'Opens, clicks, conversions, unsubscribes and the leads or sales influenced by each campaign.',
+				),
+				array(
+					'Can it connect to my website forms?',
+					'Yes. New enquiries can enter the right nurture sequence automatically.',
+				),
+			
 			),
 		),
 	);
