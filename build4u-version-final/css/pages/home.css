@@ -1404,8 +1404,6 @@
 #main.b4u-final-content .capability-list{display:grid;grid-template-columns:1fr 1fr;gap:10px 16px;margin:0 0 26px;padding:0;list-style:none}
 #main.b4u-final-content .capability-list li{display:flex;align-items:flex-start;gap:8px;color:#61738f;font-size:.81rem;line-height:1.5}
 #main.b4u-final-content .capability-list svg{width:14px;height:14px;flex:0 0 auto;margin-top:3px;padding:2px;border-radius:50%;background:#dceeff;color:var(--blue-600)}
-#main.b4u-final-content .service-benefit{display:flex;align-items:flex-start;gap:12px;margin-bottom:28px;padding:17px 19px;border-radius:17px;background:linear-gradient(145deg,#f3f9ff,#e7f3ff);box-shadow:inset 0 1px 0 #fff,0 12px 25px -22px rgba(21,67,135,.4);color:#536b8c;font-size:.82rem;line-height:1.6}
-#main.b4u-final-content .service-benefit svg{width:19px;height:19px;flex:0 0 auto;margin-top:1px;color:var(--blue-500)}
 #main.b4u-final-content .service-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:26px}
 #main.b4u-final-content .service-actions .btn{min-height:48px;font-size:.84rem;width:100%;justify-content:center}
 #main.b4u-final-content .service-actions .btn svg{width:16px;height:16px;flex:0 0 auto}
@@ -2385,7 +2383,6 @@
 #main.b4u-final-content .tech-hero .btn-primary,#main.b4u-final-content .service-section .btn-primary{background:linear-gradient(135deg,#0096C7,#00708F)!important;color:#FFFFFF!important;border:0!important;box-shadow:0 12px 28px -12px rgba(0,112,143,.5),inset 0 1px 0 rgba(255,255,255,.25)!important}
 #main.b4u-final-content .tech-hero .btn-outline-light{background:rgba(255,255,255,.06)!important;color:#FFFFFF!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.1)!important}
 #main.b4u-final-content .service-section .btn-secondary{background:#FFFFFF!important;color:#0B1626!important;box-shadow:0 10px 24px -14px rgba(11,22,38,.22),inset 0 0 0 1px #D5E0EC,inset 0 1px 0 #FFFFFF!important}
-#main.b4u-final-content .service-section .service-benefit{background:linear-gradient(145deg,#FFFFFF,#EEF3F9);color:#5A6B82}
 #main.b4u-final-content .tech-principles{background:#FFFFFF}
 #main.b4u-final-content .tech-principle-item{background:linear-gradient(145deg,#FFFFFF,#EEF3F9)}
 @media(max-width:900px){
@@ -2610,13 +2607,6 @@ body.admin-bar #main.b4u-final-content{--b4u-wp-admin-offset:32px}
     font-size:13.5px!important;
     line-height:1.42!important;
     color:#3A4E69;
-  }
-  #main.b4u-final-content .service-benefit{
-    padding:14px 16px;
-    border-radius:16px;
-    font-size:13.5px!important;
-    line-height:1.55!important;
-    margin-bottom:20px;
   }
   #main.b4u-final-content .service-actions{
     display:grid;
@@ -3384,4 +3374,36 @@ body.admin-bar #main.b4u-final-content{--b4u-wp-admin-offset:32px}
   #main.b4u-final-content .b4u-flow-rail li:last-child::after{display:none}
   #main.b4u-final-content .b4u-flow-node{width:26px;height:26px;font-size:10px}
   #main.b4u-final-content .b4u-flow-name{font-size:10px}
+}
+
+/* ==========================================================================
+   Business benefits as a pill set, in all five service sections.
+   Soft rounded rectangles rather than full pills, on the theme's own light
+   card language, so they read as one premium row of benefits.
+   ========================================================================== */
+#main.b4u-final-content .service-benefits{display:flex;flex-direction:column;gap:11px;margin:24px 0 28px}
+#main.b4u-final-content .service-benefits-label{font-size:10px;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:#7D93B0}
+#main.b4u-final-content .service-benefits-list{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+#main.b4u-final-content .service-benefits-list li{
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  padding:8px 13px;
+  border-radius:11px;
+  background:linear-gradient(150deg,#FFFFFF,#F2F8FF);
+  box-shadow:0 12px 22px -18px rgba(23,67,135,.7),inset 0 1px 0 #FFFFFF;
+  color:#33465C;
+  font-size:12px;
+  font-weight:600;
+  line-height:1.3;
+  transition:transform .25s cubic-bezier(.22,1,.36,1),box-shadow .25s ease;
+}
+#main.b4u-final-content .service-benefits-list li svg{width:13px;height:13px;flex:0 0 13px;color:#155EEA}
+#main.b4u-final-content .service-benefits-list li:hover{
+  transform:translateY(-2px);
+  box-shadow:0 16px 26px -18px rgba(23,67,135,.85),inset 0 1px 0 #FFFFFF;
+}
+@media (max-width:560px){
+  #main.b4u-final-content .service-benefits-list{gap:6px}
+  #main.b4u-final-content .service-benefits-list li{padding:7px 11px;border-radius:10px;font-size:11.5px}
 }
