@@ -224,10 +224,7 @@ get_header();
           <li><svg aria-hidden="true"><use href="#i-check"/></svg>WhatsApp integration</li>
           <li><svg aria-hidden="true"><use href="#i-check"/></svg>SEO-ready architecture</li>
         </ul>
-        <h3 class="capability-title">Website development process</h3>
-        <ol class="capability-process">
-          <li>Discovery</li><li>UX</li><li>Design</li><li>Development</li><li>Testing</li><li>Launch</li><li>Optimisation</li>
-        </ol>
+        
         <div class="service-benefit"><svg aria-hidden="true"><use href="#i-target"/></svg><span><strong>Business benefits:</strong> stronger professional credibility, a better experience on mobile, faster customer enquiries, a foundation for search visibility, and more visitors turned into leads.</span></div>
         <div class="service-actions"><a class="btn btn-primary" href="#contact">Build My Website <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a><a class="btn btn-secondary" href="<?php echo esc_url( home_url( '/services/website4u/' ) ); ?>">Explore Website4U <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a><a class="btn btn-ghost" href="<?php echo esc_url( home_url( '/knowledge-hub/' ) ); ?>?solution=website4u"><svg aria-hidden="true"><use href="#i-layers"/></svg> Knowledge Hub</a><a class="btn btn-ghost" href="<?php echo esc_url( home_url( '/faq/' ) ); ?>?tab=website4u"><svg aria-hidden="true"><use href="#i-message"/></svg> FAQs</a></div>
       </div>
