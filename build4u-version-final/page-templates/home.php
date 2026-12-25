@@ -83,10 +83,10 @@ get_header();
               ></a>
             </div>
             <ul class="hero-trust" data-hero>
-              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Free digital presence assessment</li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Free online presence assessment</li>
               <li><svg aria-hidden="true"><use href="#i-check"/></svg>Website &amp; SEO audits on request</li>
-              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Plans sized for SMEs and startups</li>
-              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Ongoing support after launch</li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Plans sized for SMEs &amp; startups</li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Ongoing support once you launch</li>
             </ul>
           </div>
 
@@ -224,12 +224,27 @@ get_header();
           <li><svg aria-hidden="true"><use href="#i-check"/></svg>WhatsApp integration</li>
           <li><svg aria-hidden="true"><use href="#i-check"/></svg>SEO-ready architecture</li>
         </ul>
-        
+        <h3 class="capability-title">Website development process</h3>
+        <ol class="capability-process">
+          <li>Discovery</li><li>UX</li><li>Design</li><li>Development</li><li>Testing</li><li>Launch</li><li>Optimisation</li>
+        </ol>
         <div class="service-benefit"><svg aria-hidden="true"><use href="#i-target"/></svg><span><strong>Business benefits:</strong> stronger professional credibility, a better experience on mobile, faster customer enquiries, a foundation for search visibility, and more visitors turned into leads.</span></div>
         <div class="service-actions"><a class="btn btn-primary" href="#contact">Build My Website <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a><a class="btn btn-secondary" href="<?php echo esc_url( home_url( '/services/website4u/' ) ); ?>">Explore Website4U <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a><a class="btn btn-ghost" href="<?php echo esc_url( home_url( '/knowledge-hub/' ) ); ?>?solution=website4u"><svg aria-hidden="true"><use href="#i-layers"/></svg> Knowledge Hub</a><a class="btn btn-ghost" href="<?php echo esc_url( home_url( '/faq/' ) ); ?>?tab=website4u"><svg aria-hidden="true"><use href="#i-message"/></svg> FAQs</a></div>
       </div>
       <div class="service-visual reveal" style="--delay:100ms">
-        <div class="b4u-diag b4u-diag-web" role="img" aria-label="Website4U browser blueprint with a mobile-first layout and native enquiry form, followed by the seven-stage website development process">
+        <div class="b4u-flow" role="group" aria-label="Website development process">
+          <span class="b4u-flow-label">Website development process</span>
+          <ol class="b4u-flow-rail" style="--fd-cols:7">
+            <li style="--i:1"><span class="b4u-flow-node">01</span><span class="b4u-flow-name">Discovery</span></li>
+            <li style="--i:2"><span class="b4u-flow-node">02</span><span class="b4u-flow-name">UX</span></li>
+            <li style="--i:3"><span class="b4u-flow-node">03</span><span class="b4u-flow-name">Design</span></li>
+            <li style="--i:4"><span class="b4u-flow-node">04</span><span class="b4u-flow-name">Development</span></li>
+            <li style="--i:5"><span class="b4u-flow-node">05</span><span class="b4u-flow-name">Testing</span></li>
+            <li style="--i:6"><span class="b4u-flow-node">06</span><span class="b4u-flow-name">Launch</span></li>
+            <li style="--i:7"><span class="b4u-flow-node">07</span><span class="b4u-flow-name">Optimisation</span></li>
+          </ol>
+        </div>
+        <div class="b4u-diag b4u-diag-web" role="img" aria-label="Website4U browser blueprint with a mobile-first layout and a native enquiry form">
           <div class="b4u-dweb-browser">
             <div class="b4u-dweb-chrome">
               <span class="b4u-dweb-dots"><i></i><i></i><i></i></span>
@@ -253,10 +268,6 @@ get_header();
                 <div class="b4u-dweb-submit"><svg aria-hidden="true"><use href="#i-check"/></svg>Enquiry Captured</div>
               </div>
             </div>
-          </div>
-          <div class="b4u-dweb-process">
-            <span class="b4u-dweb-process-label">Website development process</span>
-            <ol class="b4u-dweb-process-rail"><li style="--i:1"><b>01</b><span>Discovery</span></li><li style="--i:2"><b>02</b><span>UX</span></li><li style="--i:3"><b>03</b><span>Design</span></li><li style="--i:4"><b>04</b><span>Development</span></li><li style="--i:5"><b>05</b><span>Testing</span></li><li style="--i:6"><b>06</b><span>Launch</span></li><li style="--i:7"><b>07</b><span>Optimisation</span></li></ol>
           </div>
         </div>
       </div>
@@ -344,7 +355,19 @@ get_header();
         <div class="service-actions"><a class="btn btn-primary" href="#contact">Get My SEO Audit <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a><a class="btn btn-secondary" href="<?php echo esc_url( home_url( '/services/seo4u/' ) ); ?>">Explore SEO4U <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a><a class="btn btn-ghost" href="<?php echo esc_url( home_url( '/knowledge-hub/' ) ); ?>?solution=seo4u"><svg aria-hidden="true"><use href="#i-layers"/></svg> Knowledge Hub</a><a class="btn btn-ghost" href="<?php echo esc_url( home_url( '/faq/' ) ); ?>?tab=seo4u"><svg aria-hidden="true"><use href="#i-message"/></svg> FAQs</a></div>
       </div>
       <div class="service-visual reveal" style="--delay:100ms">
-        <div class="b4u-diag b4u-diag-seo" role="img" aria-label="SEO4U search ranking board with a featured result, technical health scorecard and organic traffic curve, followed by the seven-stage SEO process">
+        <div class="b4u-flow" role="group" aria-label="SEO process">
+          <span class="b4u-flow-label">SEO process</span>
+          <ol class="b4u-flow-rail" style="--fd-cols:7">
+            <li style="--i:1"><span class="b4u-flow-node">01</span><span class="b4u-flow-name">Audit</span></li>
+            <li style="--i:2"><span class="b4u-flow-node">02</span><span class="b4u-flow-name">Opportunity Analysis</span></li>
+            <li style="--i:3"><span class="b4u-flow-node">03</span><span class="b4u-flow-name">Strategy</span></li>
+            <li style="--i:4"><span class="b4u-flow-node">04</span><span class="b4u-flow-name">Implementation</span></li>
+            <li style="--i:5"><span class="b4u-flow-node">05</span><span class="b4u-flow-name">Content</span></li>
+            <li style="--i:6"><span class="b4u-flow-node">06</span><span class="b4u-flow-name">Measurement</span></li>
+            <li style="--i:7"><span class="b4u-flow-node">07</span><span class="b4u-flow-name">Improvement</span></li>
+          </ol>
+        </div>
+        <div class="b4u-diag b4u-diag-seo" role="img" aria-label="SEO4U search ranking board with a featured result, technical health scorecard and organic traffic curve">
           <div class="b4u-dseo-search">
             <svg aria-hidden="true"><use href="#i-search"/></svg>
             <span>industrial &amp; business solutions india</span>
@@ -383,10 +406,6 @@ get_header();
             </div>
           </div>
 
-          <div class="b4u-dseo-process">
-            <span class="b4u-dseo-process-label">SEO process</span>
-            <ol class="b4u-dseo-process-rail"><li style="--i:1"><b>01</b><span>Audit</span></li><li style="--i:2"><b>02</b><span>Opportunity Analysis</span></li><li style="--i:3"><b>03</b><span>Strategy</span></li><li style="--i:4"><b>04</b><span>Implementation</span></li><li style="--i:5"><b>05</b><span>Content</span></li><li style="--i:6"><b>06</b><span>Measurement</span></li><li style="--i:7"><b>07</b><span>Improvement</span></li></ol>
-          </div>
         </div>
       </div>
     </div>
@@ -490,7 +509,18 @@ get_header();
         <div class="service-actions"><a class="btn btn-primary" href="#contact">Start Email Marketing <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a><a class="btn btn-secondary" href="<?php echo esc_url( home_url( '/services/marketing4u/' ) ); ?>">Explore Marketing4U <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a><a class="btn btn-ghost" href="<?php echo esc_url( home_url( '/knowledge-hub/' ) ); ?>?solution=marketing4u"><svg aria-hidden="true"><use href="#i-layers"/></svg> Knowledge Hub</a><a class="btn btn-ghost" href="<?php echo esc_url( home_url( '/faq/' ) ); ?>?tab=marketing4u"><svg aria-hidden="true"><use href="#i-message"/></svg> FAQs</a></div>
       </div>
       <div class="service-visual reveal" style="--delay:100ms">
-        <div class="b4u-diag b4u-diag-mkt" role="img" aria-label="Marketing4U automated email drip timeline, followed by the six-stage customer journey">
+        <div class="b4u-flow b4u-flow--violet" role="group" aria-label="Customer journey">
+          <span class="b4u-flow-label">Customer journey</span>
+          <ol class="b4u-flow-rail" style="--fd-cols:6">
+            <li style="--i:1"><span class="b4u-flow-node">01</span><span class="b4u-flow-name">Visitor</span></li>
+            <li style="--i:2"><span class="b4u-flow-node">02</span><span class="b4u-flow-name">Lead</span></li>
+            <li style="--i:3"><span class="b4u-flow-node">03</span><span class="b4u-flow-name">Nurture</span></li>
+            <li style="--i:4"><span class="b4u-flow-node">04</span><span class="b4u-flow-name">Opportunity</span></li>
+            <li style="--i:5"><span class="b4u-flow-node">05</span><span class="b4u-flow-name">Customer</span></li>
+            <li style="--i:6" class="is-goal"><span class="b4u-flow-node">06</span><span class="b4u-flow-name">Repeat Customer</span></li>
+          </ol>
+        </div>
+        <div class="b4u-diag b4u-diag-mkt" role="img" aria-label="Marketing4U automated email drip timeline">
           <div class="b4u-dmkt-trigger">
             <i class="b4u-dico b4u-dico--violet"><svg aria-hidden="true"><use href="#i-users"/></svg></i>
             <div><strong>Trigger: Segmented Lead / Customer</strong><small>100% Consent-Verified · Unsubscribe Safe</small></div>
@@ -518,10 +548,6 @@ get_header();
                 <strong>Consultation Invite &amp; Deal Activity Logged</strong>
               </div>
             </div>
-          </div>
-          <div class="b4u-dmkt-journey">
-            <span class="b4u-dmkt-journey-label">Customer journey</span>
-            <ol class="b4u-dmkt-journey-rail"><li style="--i:1"><b>1</b><span>Visitor</span></li><li style="--i:2"><b>2</b><span>Lead</span></li><li style="--i:3"><b>3</b><span>Nurture</span></li><li style="--i:4"><b>4</b><span>Opportunity</span></li><li style="--i:5"><b>5</b><span>Customer</span></li><li style="--i:6" class="is-goal"><b>6</b><span>Repeat Customer</span></li></ol>
           </div>
         </div>
       </div>
