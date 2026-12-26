@@ -409,7 +409,7 @@ function build4u_render_desktop_panels() {
 function build4u_brand_logo() {
 	return sprintf(
 		'<img class="brand-logo" src="%s" width="253" height="60" alt="" decoding="async">',
-		esc_url( build4u_theme_asset_url( 'assets/brand/logo.png' ) )
+		esc_url( home_url( '/wp-content/uploads/2026/12/build4u-logo-v2.webp' ) )
 	);
 }
 
