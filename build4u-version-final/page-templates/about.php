@@ -64,6 +64,486 @@ get_header();
 </section>
 
 <!-- ==========================================================================
+     SECTION: Solutions built around business goals (#business-goals)
+     ========================================================================== -->
+<section class="w4u-section w4u-goals" id="business-goals" aria-labelledby="goals-title">
+  <div class="container">
+    <header class="w4u-head reveal">
+      <div>
+        <span class="eyebrow">Business Goals</span>
+        <h2 class="section-title" id="goals-title">Solutions built around <span class="text-gradient">business goals</span></h2>
+      </div>
+      <p class="section-copy">Choose the outcome you want. We combine the right services to get there.</p>
+    </header>
+
+    <div class="w4u-goals-grid reveal" style="--delay:80ms">
+      <article class="w4u-goal-card w4u-spot">
+        <div class="w4u-goal-top">
+          <span class="w4u-goal-ico"><svg aria-hidden="true"><use href="#i-target"/></svg></span>
+          <span class="w4u-goal-kicker">Goal 01</span>
+        </div>
+        <h3>Generate More Leads</h3>
+        <ul class="w4u-goal-tags"><li>Website4U</li><li>SEO4U</li><li>WhatsApp4U</li></ul>
+        <p>Get found in search, convert visitors on a fast website and continue the conversation instantly on WhatsApp.</p>
+        <a class="w4u-goal-cta" href="/contact/?goal=generate-more-leads">Discuss this goal <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+      </article>
+
+      <article class="w4u-goal-card w4u-spot">
+        <div class="w4u-goal-top">
+          <span class="w4u-goal-ico"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg></span>
+          <span class="w4u-goal-kicker">Goal 02</span>
+        </div>
+        <h3>Improve Customer Communication</h3>
+        <ul class="w4u-goal-tags"><li>WhatsApp4U</li><li>Marketing4U</li></ul>
+        <p>Reach customers on the channel they prefer, with timely updates and organised follow-up.</p>
+        <a class="w4u-goal-cta" href="/contact/?goal=improve-customer-communication">Discuss this goal <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+      </article>
+
+      <article class="w4u-goal-card w4u-spot">
+        <div class="w4u-goal-top">
+          <span class="w4u-goal-ico"><svg aria-hidden="true"><use href="#i-globe"/></svg></span>
+          <span class="w4u-goal-kicker">Goal 03</span>
+        </div>
+        <h3>Build Online Presence</h3>
+        <ul class="w4u-goal-tags"><li>Website4U</li><li>SEO4U</li><li>SMO4U</li></ul>
+        <p>A credible website, visibility in search and a consistent social profile that reinforce each other.</p>
+        <a class="w4u-goal-cta" href="/contact/?goal=build-online-presence">Discuss this goal <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+      </article>
+
+      <article class="w4u-goal-card w4u-spot">
+        <div class="w4u-goal-top">
+          <span class="w4u-goal-ico"><svg aria-hidden="true"><use href="#i-chart"/></svg></span>
+          <span class="w4u-goal-kicker">Goal 04</span>
+        </div>
+        <h3>Grow B2B Sales</h3>
+        <ul class="w4u-goal-tags"><li>Website4U</li><li>SMO4U</li><li>SEO4U</li><li>WhatsApp4U</li></ul>
+        <p>A B2B website, LinkedIn-focused social presence, search visibility and quick WhatsApp follow-up for decision-makers.</p>
+        <a class="w4u-goal-cta" href="/contact/?goal=grow-b2b-sales">Discuss this goal <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+      </article>
+
+      <article class="w4u-goal-card w4u-spot">
+        <div class="w4u-goal-top">
+          <span class="w4u-goal-ico"><svg aria-hidden="true"><use href="#i-users"/></svg></span>
+          <span class="w4u-goal-kicker">Goal 05</span>
+        </div>
+        <h3>Customer Retention</h3>
+        <ul class="w4u-goal-tags"><li>WhatsApp4U</li><li>Marketing4U</li></ul>
+        <p>Keep customers informed and engaged after the first sale, encouraging repeat orders.</p>
+        <a class="w4u-goal-cta" href="/contact/?goal=customer-retention">Discuss this goal <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+      </article>
+
+      <article class="w4u-goal-card w4u-goal-card--add w4u-spot">
+        <div class="w4u-goal-top">
+          <span class="w4u-goal-ico"><svg aria-hidden="true"><use href="#i-layers"/></svg></span>
+          <span class="w4u-goal-kicker">Goal 06</span>
+        </div>
+        <h3>Build Your Own Combination</h3>
+        <ul class="w4u-goal-tags"><li>Website4U</li><li>WhatsApp4U</li><li>SEO4U</li><li>SMO4U</li><li>Marketing4U</li></ul>
+        <p>Tell us the outcome your business needs. We will recommend the right combination of services and a practical plan to get there.</p>
+        <a class="w4u-goal-cta" href="/contact/?goal=custom-combination">Build your own plan <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================================================
+     SECTION: Industry solutions (#industry-solutions)
+     ========================================================================== -->
+<section class="w4u-section w4u-ind" id="industry-solutions" aria-labelledby="ind-title">
+  <div class="container">
+    <header class="w4u-head reveal">
+      <div>
+        <span class="eyebrow">Industry Solutions</span>
+        <h2 class="section-title" id="ind-title">Industry <span class="text-gradient">solutions</span></h2>
+      </div>
+      <p class="section-copy">The challenges differ by sector. Pick your industry to see the services we would combine.</p>
+    </header>
+
+    <div class="w4u-ind-shell reveal" style="--delay:80ms">
+      <div class="w4u-ind-rail" role="tablist" aria-label="Industries" aria-orientation="vertical">
+      <button class="w4u-ind-tab is-active" type="button" role="tab" id="ind-tab-manufacturing" aria-controls="ind-panel-manufacturing" aria-selected="true" tabindex="0" data-ind="manufacturing">
+        <span class="w4u-ind-ico"><svg aria-hidden="true"><use href="#i-factory"/></svg></span>
+        <span class="w4u-ind-name">Manufacturing</span>
+        <span class="w4u-ind-arrow" aria-hidden="true"><svg><use href="#i-arrow-right"/></svg></span>
+      </button>
+      <button class="w4u-ind-tab" type="button" role="tab" id="ind-tab-trading-and-distribution" aria-controls="ind-panel-trading-and-distribution" aria-selected="false" tabindex="-1" data-ind="trading-and-distribution">
+        <span class="w4u-ind-ico"><svg aria-hidden="true"><use href="#i-layers"/></svg></span>
+        <span class="w4u-ind-name">Trading & Distribution</span>
+        <span class="w4u-ind-arrow" aria-hidden="true"><svg><use href="#i-arrow-right"/></svg></span>
+      </button>
+      <button class="w4u-ind-tab" type="button" role="tab" id="ind-tab-export-and-import" aria-controls="ind-panel-export-and-import" aria-selected="false" tabindex="-1" data-ind="export-and-import">
+        <span class="w4u-ind-ico"><svg aria-hidden="true"><use href="#i-globe"/></svg></span>
+        <span class="w4u-ind-name">Export & Import</span>
+        <span class="w4u-ind-arrow" aria-hidden="true"><svg><use href="#i-arrow-right"/></svg></span>
+      </button>
+      <button class="w4u-ind-tab" type="button" role="tab" id="ind-tab-professional-services" aria-controls="ind-panel-professional-services" aria-selected="false" tabindex="-1" data-ind="professional-services">
+        <span class="w4u-ind-ico"><svg aria-hidden="true"><use href="#i-users"/></svg></span>
+        <span class="w4u-ind-name">Professional Services</span>
+        <span class="w4u-ind-arrow" aria-hidden="true"><svg><use href="#i-arrow-right"/></svg></span>
+      </button>
+      <button class="w4u-ind-tab" type="button" role="tab" id="ind-tab-retail" aria-controls="ind-panel-retail" aria-selected="false" tabindex="-1" data-ind="retail">
+        <span class="w4u-ind-ico"><svg aria-hidden="true"><use href="#i-pin"/></svg></span>
+        <span class="w4u-ind-name">Retail</span>
+        <span class="w4u-ind-arrow" aria-hidden="true"><svg><use href="#i-arrow-right"/></svg></span>
+      </button>
+      <button class="w4u-ind-tab" type="button" role="tab" id="ind-tab-e-commerce" aria-controls="ind-panel-e-commerce" aria-selected="false" tabindex="-1" data-ind="e-commerce">
+        <span class="w4u-ind-ico"><svg aria-hidden="true"><use href="#i-bolt"/></svg></span>
+        <span class="w4u-ind-name">E-commerce</span>
+        <span class="w4u-ind-arrow" aria-hidden="true"><svg><use href="#i-arrow-right"/></svg></span>
+      </button>
+      <button class="w4u-ind-tab" type="button" role="tab" id="ind-tab-real-estate" aria-controls="ind-panel-real-estate" aria-selected="false" tabindex="-1" data-ind="real-estate">
+        <span class="w4u-ind-ico"><svg aria-hidden="true"><use href="#i-web"/></svg></span>
+        <span class="w4u-ind-name">Real Estate</span>
+        <span class="w4u-ind-arrow" aria-hidden="true"><svg><use href="#i-arrow-right"/></svg></span>
+      </button>
+      <button class="w4u-ind-tab" type="button" role="tab" id="ind-tab-education" aria-controls="ind-panel-education" aria-selected="false" tabindex="-1" data-ind="education">
+        <span class="w4u-ind-ico"><svg aria-hidden="true"><use href="#i-code"/></svg></span>
+        <span class="w4u-ind-name">Education</span>
+        <span class="w4u-ind-arrow" aria-hidden="true"><svg><use href="#i-arrow-right"/></svg></span>
+      </button>
+      <button class="w4u-ind-tab" type="button" role="tab" id="ind-tab-healthcare" aria-controls="ind-panel-healthcare" aria-selected="false" tabindex="-1" data-ind="healthcare">
+        <span class="w4u-ind-ico"><svg aria-hidden="true"><use href="#i-shield"/></svg></span>
+        <span class="w4u-ind-name">Healthcare</span>
+        <span class="w4u-ind-arrow" aria-hidden="true"><svg><use href="#i-arrow-right"/></svg></span>
+      </button>
+      <button class="w4u-ind-tab" type="button" role="tab" id="ind-tab-local-businesses" aria-controls="ind-panel-local-businesses" aria-selected="false" tabindex="-1" data-ind="local-businesses">
+        <span class="w4u-ind-ico"><svg aria-hidden="true"><use href="#i-target"/></svg></span>
+        <span class="w4u-ind-name">Local Businesses</span>
+        <span class="w4u-ind-arrow" aria-hidden="true"><svg><use href="#i-arrow-right"/></svg></span>
+      </button>
+      </div>
+
+      <div class="w4u-ind-panels">
+      <article class="w4u-ind-panel is-active" id="ind-panel-manufacturing" role="tabpanel" aria-labelledby="ind-tab-manufacturing">
+        <header class="w4u-ind-panel-head">
+          <span class="w4u-ind-kicker">Industry Solutions</span>
+          <h3>Manufacturing</h3>
+        </header>
+        <div class="w4u-ind-grid">
+          <div class="w4u-ind-block">
+            <span class="w4u-ind-label">Industry challenge</span>
+            <p>Buyers research suppliers online before making contact, but product capabilities are hard to find.</p>
+          </div>
+          <div class="w4u-ind-block w4u-ind-block--solution">
+            <span class="w4u-ind-label">Digital solution</span>
+            <p>A product-led website with capability pages, enquiry forms and WhatsApp follow-up.</p>
+          </div>
+          <div class="w4u-ind-block w4u-ind-block--benefit">
+            <span class="w4u-ind-label">Expected business benefit</span>
+            <p>Clearer product discovery and faster, better-qualified RFQs.</p>
+          </div>
+        </div>
+        <footer class="w4u-ind-panel-foot">
+          <div class="w4u-ind-services">
+            <span class="w4u-ind-label">Relevant services</span>
+            <ul class="w4u-ind-tags"><li><a href="/services/website4u/">Website4U</a></li><li><a href="/services/seo4u/">SEO4U</a></li><li><a href="/services/whatsapp4u/">WhatsApp4U</a></li></ul>
+          </div>
+          <a class="btn btn-primary w4u-ind-cta" href="/contact/?industry=manufacturing">Talk to us about manufacturing <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+        </footer>
+      </article>
+      <article class="w4u-ind-panel" id="ind-panel-trading-and-distribution" role="tabpanel" aria-labelledby="ind-tab-trading-and-distribution" hidden>
+        <header class="w4u-ind-panel-head">
+          <span class="w4u-ind-kicker">Industry Solutions</span>
+          <h3>Trading & Distribution</h3>
+        </header>
+        <div class="w4u-ind-grid">
+          <div class="w4u-ind-block">
+            <span class="w4u-ind-label">Industry challenge</span>
+            <p>Price and stock enquiries arrive across phone, email and chat, and some get missed.</p>
+          </div>
+          <div class="w4u-ind-block w4u-ind-block--solution">
+            <span class="w4u-ind-label">Digital solution</span>
+            <p>WhatsApp Business Platform with templates and routing, plus email updates for dealers.</p>
+          </div>
+          <div class="w4u-ind-block w4u-ind-block--benefit">
+            <span class="w4u-ind-label">Expected business benefit</span>
+            <p>Faster responses and a shared view of enquiries.</p>
+          </div>
+        </div>
+        <footer class="w4u-ind-panel-foot">
+          <div class="w4u-ind-services">
+            <span class="w4u-ind-label">Relevant services</span>
+            <ul class="w4u-ind-tags"><li><a href="/services/whatsapp4u/">WhatsApp4U</a></li><li><a href="/services/marketing4u/">Marketing4U</a></li></ul>
+          </div>
+          <a class="btn btn-primary w4u-ind-cta" href="/contact/?industry=trading-and-distribution">Talk to us about trading &amp; distribution <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+        </footer>
+      </article>
+      <article class="w4u-ind-panel" id="ind-panel-export-and-import" role="tabpanel" aria-labelledby="ind-tab-export-and-import" hidden>
+        <header class="w4u-ind-panel-head">
+          <span class="w4u-ind-kicker">Industry Solutions</span>
+          <h3>Export & Import</h3>
+        </header>
+        <div class="w4u-ind-grid">
+          <div class="w4u-ind-block">
+            <span class="w4u-ind-label">Industry challenge</span>
+            <p>International buyers need confidence in a supplier they have never met.</p>
+          </div>
+          <div class="w4u-ind-block w4u-ind-block--solution">
+            <span class="w4u-ind-label">Digital solution</span>
+            <p>A credible multi-market website, search visibility for target markets and a LinkedIn presence.</p>
+          </div>
+          <div class="w4u-ind-block w4u-ind-block--benefit">
+            <span class="w4u-ind-label">Expected business benefit</span>
+            <p>A stronger first impression with overseas buyers.</p>
+          </div>
+        </div>
+        <footer class="w4u-ind-panel-foot">
+          <div class="w4u-ind-services">
+            <span class="w4u-ind-label">Relevant services</span>
+            <ul class="w4u-ind-tags"><li><a href="/services/website4u/">Website4U</a></li><li><a href="/services/seo4u/">SEO4U</a></li><li><a href="/services/smo4u/">SMO4U</a></li></ul>
+          </div>
+          <a class="btn btn-primary w4u-ind-cta" href="/contact/?industry=export-and-import">Talk to us about export &amp; import <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+        </footer>
+      </article>
+      <article class="w4u-ind-panel" id="ind-panel-professional-services" role="tabpanel" aria-labelledby="ind-tab-professional-services" hidden>
+        <header class="w4u-ind-panel-head">
+          <span class="w4u-ind-kicker">Industry Solutions</span>
+          <h3>Professional Services</h3>
+        </header>
+        <div class="w4u-ind-grid">
+          <div class="w4u-ind-block">
+            <span class="w4u-ind-label">Industry challenge</span>
+            <p>Expertise is hard to show, and prospects take time to decide.</p>
+          </div>
+          <div class="w4u-ind-block w4u-ind-block--solution">
+            <span class="w4u-ind-label">Digital solution</span>
+            <p>An authority-building website, helpful content and an email nurture sequence.</p>
+          </div>
+          <div class="w4u-ind-block w4u-ind-block--benefit">
+            <span class="w4u-ind-label">Expected business benefit</span>
+            <p>More trust before the first meeting and steady follow-up.</p>
+          </div>
+        </div>
+        <footer class="w4u-ind-panel-foot">
+          <div class="w4u-ind-services">
+            <span class="w4u-ind-label">Relevant services</span>
+            <ul class="w4u-ind-tags"><li><a href="/services/website4u/">Website4U</a></li><li><a href="/services/seo4u/">SEO4U</a></li><li><a href="/services/marketing4u/">Marketing4U</a></li></ul>
+          </div>
+          <a class="btn btn-primary w4u-ind-cta" href="/contact/?industry=professional-services">Talk to us about  Professional Services <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+        </footer>
+      </article>
+      <article class="w4u-ind-panel" id="ind-panel-retail" role="tabpanel" aria-labelledby="ind-tab-retail" hidden>
+        <header class="w4u-ind-panel-head">
+          <span class="w4u-ind-kicker">Industry Solutions</span>
+          <h3>Retail</h3>
+        </header>
+        <div class="w4u-ind-grid">
+          <div class="w4u-ind-block">
+            <span class="w4u-ind-label">Industry challenge</span>
+            <p>Local shoppers compare options on their phone before visiting.</p>
+          </div>
+          <div class="w4u-ind-block w4u-ind-block--solution">
+            <span class="w4u-ind-label">Digital solution</span>
+            <p>Local SEO, Google Business Profile optimisation and social content.</p>
+          </div>
+          <div class="w4u-ind-block w4u-ind-block--benefit">
+            <span class="w4u-ind-label">Expected business benefit</span>
+            <p>More visibility to nearby customers and easier contact.</p>
+          </div>
+        </div>
+        <footer class="w4u-ind-panel-foot">
+          <div class="w4u-ind-services">
+            <span class="w4u-ind-label">Relevant services</span>
+            <ul class="w4u-ind-tags"><li><a href="/services/seo4u/">SEO4U</a></li><li><a href="/services/smo4u/">SMO4U</a></li><li><a href="/services/whatsapp4u/">WhatsApp4U</a></li></ul>
+          </div>
+          <a class="btn btn-primary w4u-ind-cta" href="/contact/?industry=retail">Talk to us about  Retail <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+        </footer>
+      </article>
+      <article class="w4u-ind-panel" id="ind-panel-e-commerce" role="tabpanel" aria-labelledby="ind-tab-e-commerce" hidden>
+        <header class="w4u-ind-panel-head">
+          <span class="w4u-ind-kicker">Industry Solutions</span>
+          <h3>E-commerce</h3>
+        </header>
+        <div class="w4u-ind-grid">
+          <div class="w4u-ind-block">
+            <span class="w4u-ind-label">Industry challenge</span>
+            <p>Traffic is costly and many shoppers buy once and never return.</p>
+          </div>
+          <div class="w4u-ind-block w4u-ind-block--solution">
+            <span class="w4u-ind-label">Digital solution</span>
+            <p>A conversion-focused store, order updates on WhatsApp and retention emails.</p>
+          </div>
+          <div class="w4u-ind-block w4u-ind-block--benefit">
+            <span class="w4u-ind-label">Expected business benefit</span>
+            <p>Better conversion and more repeat purchases.</p>
+          </div>
+        </div>
+        <footer class="w4u-ind-panel-foot">
+          <div class="w4u-ind-services">
+            <span class="w4u-ind-label">Relevant services</span>
+            <ul class="w4u-ind-tags"><li><a href="/services/website4u/">Website4U</a></li><li><a href="/services/whatsapp4u/">WhatsApp4U</a></li><li><a href="/services/marketing4u/">Marketing4U</a></li></ul>
+          </div>
+          <a class="btn btn-primary w4u-ind-cta" href="/contact/?industry=e-commerce">Talk to us about e-commerce <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+        </footer>
+      </article>
+      <article class="w4u-ind-panel" id="ind-panel-real-estate" role="tabpanel" aria-labelledby="ind-tab-real-estate" hidden>
+        <header class="w4u-ind-panel-head">
+          <span class="w4u-ind-kicker">Industry Solutions</span>
+          <h3>Real Estate</h3>
+        </header>
+        <div class="w4u-ind-grid">
+          <div class="w4u-ind-block">
+            <span class="w4u-ind-label">Industry challenge</span>
+            <p>Enquiries need fast follow-up before prospects move on.</p>
+          </div>
+          <div class="w4u-ind-block w4u-ind-block--solution">
+            <span class="w4u-ind-label">Digital solution</span>
+            <p>Project landing pages with instant WhatsApp enquiry and appointment reminders.</p>
+          </div>
+          <div class="w4u-ind-block w4u-ind-block--benefit">
+            <span class="w4u-ind-label">Expected business benefit</span>
+            <p>Quicker responses and more site visits scheduled.</p>
+          </div>
+        </div>
+        <footer class="w4u-ind-panel-foot">
+          <div class="w4u-ind-services">
+            <span class="w4u-ind-label">Relevant services</span>
+            <ul class="w4u-ind-tags"><li><a href="/services/website4u/">Website4U</a></li><li><a href="/services/whatsapp4u/">WhatsApp4U</a></li><li><a href="/services/smo4u/">SMO4U</a></li></ul>
+          </div>
+          <a class="btn btn-primary w4u-ind-cta" href="/contact/?industry=real-estate">Talk to us about real estate <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+        </footer>
+      </article>
+      <article class="w4u-ind-panel" id="ind-panel-education" role="tabpanel" aria-labelledby="ind-tab-education" hidden>
+        <header class="w4u-ind-panel-head">
+          <span class="w4u-ind-kicker">Industry Solutions</span>
+          <h3>Education</h3>
+        </header>
+        <div class="w4u-ind-grid">
+          <div class="w4u-ind-block">
+            <span class="w4u-ind-label">Industry challenge</span>
+            <p>Admissions depend on reaching parents and students at the right time.</p>
+          </div>
+          <div class="w4u-ind-block w4u-ind-block--solution">
+            <span class="w4u-ind-label">Digital solution</span>
+            <p>Programme pages, social presence and reminder messages for key dates.</p>
+          </div>
+          <div class="w4u-ind-block w4u-ind-block--benefit">
+            <span class="w4u-ind-label">Expected business benefit</span>
+            <p>More timely communication through the admissions cycle.</p>
+          </div>
+        </div>
+        <footer class="w4u-ind-panel-foot">
+          <div class="w4u-ind-services">
+            <span class="w4u-ind-label">Relevant services</span>
+            <ul class="w4u-ind-tags"><li><a href="/services/website4u/">Website4U</a></li><li><a href="/services/smo4u/">SMO4U</a></li><li><a href="/services/whatsapp4u/">WhatsApp4U</a></li></ul>
+          </div>
+          <a class="btn btn-primary w4u-ind-cta" href="/contact/?industry=education">Talk to us about education <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+        </footer>
+      </article>
+      <article class="w4u-ind-panel" id="ind-panel-healthcare" role="tabpanel" aria-labelledby="ind-tab-healthcare" hidden>
+        <header class="w4u-ind-panel-head">
+          <span class="w4u-ind-kicker">Industry Solutions</span>
+          <h3>Healthcare</h3>
+        </header>
+        <div class="w4u-ind-grid">
+          <div class="w4u-ind-block">
+            <span class="w4u-ind-label">Industry challenge</span>
+            <p>Patients look for nearby, trustworthy providers and simple booking.</p>
+          </div>
+          <div class="w4u-ind-block w4u-ind-block--solution">
+            <span class="w4u-ind-label">Digital solution</span>
+            <p>A clear clinic website, local SEO and appointment reminders, with care around patient data.</p>
+          </div>
+          <div class="w4u-ind-block w4u-ind-block--benefit">
+            <span class="w4u-ind-label">Expected business benefit</span>
+            <p>Easier discovery and fewer missed appointments.</p>
+          </div>
+        </div>
+        <footer class="w4u-ind-panel-foot">
+          <div class="w4u-ind-services">
+            <span class="w4u-ind-label">Relevant services</span>
+            <ul class="w4u-ind-tags"><li><a href="/services/website4u/">Website4U</a></li><li><a href="/services/seo4u/">SEO4U</a></li><li><a href="/services/whatsapp4u/">WhatsApp4U</a></li></ul>
+          </div>
+          <a class="btn btn-primary w4u-ind-cta" href="/contact/?industry=healthcare">Talk to us about healthcare <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+        </footer>
+      </article>
+      <article class="w4u-ind-panel" id="ind-panel-local-businesses" role="tabpanel" aria-labelledby="ind-tab-local-businesses" hidden>
+        <header class="w4u-ind-panel-head">
+          <span class="w4u-ind-kicker">Industry Solutions</span>
+          <h3>Local Businesses</h3>
+        </header>
+        <div class="w4u-ind-grid">
+          <div class="w4u-ind-block">
+            <span class="w4u-ind-label">Industry challenge</span>
+            <p>Customers search nearby but find competitors first.</p>
+          </div>
+          <div class="w4u-ind-block w4u-ind-block--solution">
+            <span class="w4u-ind-label">Digital solution</span>
+            <p>A simple website, Google Business Profile optimisation and WhatsApp chat.</p>
+          </div>
+          <div class="w4u-ind-block w4u-ind-block--benefit">
+            <span class="w4u-ind-label">Expected business benefit</span>
+            <p>Better local visibility and easier enquiries.</p>
+          </div>
+        </div>
+        <footer class="w4u-ind-panel-foot">
+          <div class="w4u-ind-services">
+            <span class="w4u-ind-label">Relevant services</span>
+            <ul class="w4u-ind-tags"><li><a href="/services/website4u/">Website4U</a></li><li><a href="/services/seo4u/">SEO4U</a></li><li><a href="/services/whatsapp4u/">WhatsApp4U</a></li></ul>
+          </div>
+          <a class="btn btn-primary w4u-ind-cta" href="/contact/?industry=local-businesses">Talk to us about local businesses <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+        </footer>
+      </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<noscript>
+  <style>
+    #main.b4u-final-content .w4u-ind-rail{display:none}
+    #main.b4u-final-content .w4u-ind-shell{grid-template-columns:minmax(0,1fr)}
+    #main.b4u-final-content .w4u-ind-panel[hidden]{display:flex!important}
+  </style>
+</noscript>
+
+<script>
+(function () {
+  var shell = document.getElementById('industry-solutions');
+  if (!shell) return;
+  var tabs = Array.prototype.slice.call(shell.querySelectorAll('[data-ind]'));
+  var panels = Array.prototype.slice.call(shell.querySelectorAll('.w4u-ind-panel'));
+  if (!tabs.length || !panels.length) return;
+
+  function show(slug, focus) {
+    tabs.forEach(function (tab) {
+      var on = tab.getAttribute('data-ind') === slug;
+      tab.classList.toggle('is-active', on);
+      tab.setAttribute('aria-selected', on ? 'true' : 'false');
+      tab.tabIndex = on ? 0 : -1;
+    });
+    panels.forEach(function (panel) {
+      var on = panel.id === 'ind-panel-' + slug;
+      panel.classList.toggle('is-active', on);
+      if (on) panel.removeAttribute('hidden');
+      else panel.setAttribute('hidden', '');
+    });
+    if (focus) {
+      var current = shell.querySelector('[data-ind="' + slug + '"]');
+      if (current) current.focus({ preventScroll: true });
+    }
+  }
+
+  tabs.forEach(function (tab, i) {
+    tab.addEventListener('click', function () { show(tab.getAttribute('data-ind')); });
+    tab.addEventListener('keydown', function (event) {
+      var next = null;
+      if (event.key === 'ArrowDown' || event.key === 'ArrowRight') next = tabs[(i + 1) % tabs.length];
+      else if (event.key === 'ArrowUp' || event.key === 'ArrowLeft') next = tabs[(i - 1 + tabs.length) % tabs.length];
+      else if (event.key === 'Home') next = tabs[0];
+      else if (event.key === 'End') next = tabs[tabs.length - 1];
+      if (next) {
+        event.preventDefault();
+        show(next.getAttribute('data-ind'), true);
+      }
+    });
+  });
+})();
+</script>
+
+</section>
+
+<!-- ==========================================================================
      SECTION 01: Who we are (.w4u-split)
      ========================================================================== -->
 <section class="w4u-section w4u-split" id="split-craft" aria-labelledby="split-craft-title">
