@@ -252,7 +252,7 @@ get_header();
         </div>
         <div class="w4u-ind-services">
           <span class="w4u-ind-label">Relevant services</span>
-          <ul class="w4u-ind-tags"></ul>
+          <ul class="w4u-ind-tags"><li><a href="/services/website4u/">Website4U</a></li><li><a href="/services/seo4u/">SEO4U</a></li><li><a href="/services/whatsapp4u/">WhatsApp4U</a></li></ul>
         </div>
         <footer class="w4u-ind-panel-foot">
           <a class="btn btn-primary w4u-ind-cta" href="/contact/?industry=manufacturing">Talk to us about manufacturing <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
@@ -296,7 +296,7 @@ get_header();
         </div>
         <div class="w4u-ind-services">
           <span class="w4u-ind-label">Relevant services</span>
-          <ul class="w4u-ind-tags"></ul>
+          <ul class="w4u-ind-tags"><li><a href="/services/whatsapp4u/">WhatsApp4U</a></li><li><a href="/services/marketing4u/">Marketing4U</a></li></ul>
         </div>
         <footer class="w4u-ind-panel-foot">
           <a class="btn btn-primary w4u-ind-cta" href="/contact/?industry=trading-and-distribution">Talk to us about trading &amp; distribution <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
@@ -340,7 +340,7 @@ get_header();
         </div>
         <div class="w4u-ind-services">
           <span class="w4u-ind-label">Relevant services</span>
-          <ul class="w4u-ind-tags"></ul>
+          <ul class="w4u-ind-tags"><li><a href="/services/website4u/">Website4U</a></li><li><a href="/services/seo4u/">SEO4U</a></li><li><a href="/services/smo4u/">SMO4U</a></li></ul>
         </div>
         <footer class="w4u-ind-panel-foot">
           <a class="btn btn-primary w4u-ind-cta" href="/contact/?industry=export-and-import">Talk to us about export &amp; import <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
@@ -384,7 +384,7 @@ get_header();
         </div>
         <div class="w4u-ind-services">
           <span class="w4u-ind-label">Relevant services</span>
-          <ul class="w4u-ind-tags"></ul>
+          <ul class="w4u-ind-tags"><li><a href="/services/website4u/">Website4U</a></li><li><a href="/services/seo4u/">SEO4U</a></li><li><a href="/services/marketing4u/">Marketing4U</a></li></ul>
         </div>
         <footer class="w4u-ind-panel-foot">
           <a class="btn btn-primary w4u-ind-cta" href="/contact/?industry=professional-services">Talk to us about  Professional Services <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
@@ -428,7 +428,7 @@ get_header();
         </div>
         <div class="w4u-ind-services">
           <span class="w4u-ind-label">Relevant services</span>
-          <ul class="w4u-ind-tags"></ul>
+          <ul class="w4u-ind-tags"><li><a href="/services/seo4u/">SEO4U</a></li><li><a href="/services/smo4u/">SMO4U</a></li><li><a href="/services/whatsapp4u/">WhatsApp4U</a></li></ul>
         </div>
         <footer class="w4u-ind-panel-foot">
           <a class="btn btn-primary w4u-ind-cta" href="/contact/?industry=retail">Talk to us about  Retail <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
@@ -472,7 +472,7 @@ get_header();
         </div>
         <div class="w4u-ind-services">
           <span class="w4u-ind-label">Relevant services</span>
-          <ul class="w4u-ind-tags"></ul>
+          <ul class="w4u-ind-tags"><li><a href="/services/website4u/">Website4U</a></li><li><a href="/services/whatsapp4u/">WhatsApp4U</a></li><li><a href="/services/marketing4u/">Marketing4U</a></li></ul>
         </div>
         <footer class="w4u-ind-panel-foot">
           <a class="btn btn-primary w4u-ind-cta" href="/contact/?industry=e-commerce">Talk to us about e-commerce <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
@@ -516,7 +516,7 @@ get_header();
         </div>
         <div class="w4u-ind-services">
           <span class="w4u-ind-label">Relevant services</span>
-          <ul class="w4u-ind-tags"></ul>
+          <ul class="w4u-ind-tags"><li><a href="/services/website4u/">Website4U</a></li><li><a href="/services/whatsapp4u/">WhatsApp4U</a></li><li><a href="/services/smo4u/">SMO4U</a></li></ul>
         </div>
         <footer class="w4u-ind-panel-foot">
           <a class="btn btn-primary w4u-ind-cta" href="/contact/?industry=real-estate">Talk to us about real estate <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
@@ -560,7 +560,7 @@ get_header();
         </div>
         <div class="w4u-ind-services">
           <span class="w4u-ind-label">Relevant services</span>
-          <ul class="w4u-ind-tags"></ul>
+          <ul class="w4u-ind-tags"><li><a href="/services/website4u/">Website4U</a></li><li><a href="/services/smo4u/">SMO4U</a></li><li><a href="/services/whatsapp4u/">WhatsApp4U</a></li></ul>
         </div>
         <footer class="w4u-ind-panel-foot">
           <a class="btn btn-primary w4u-ind-cta" href="/contact/?industry=education">Talk to us about education <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
@@ -604,7 +604,7 @@ get_header();
         </div>
         <div class="w4u-ind-services">
           <span class="w4u-ind-label">Relevant services</span>
-          <ul class="w4u-ind-tags"></ul>
+          <ul class="w4u-ind-tags"><li><a href="/services/website4u/">Website4U</a></li><li><a href="/services/seo4u/">SEO4U</a></li><li><a href="/services/whatsapp4u/">WhatsApp4U</a></li></ul>
         </div>
         <footer class="w4u-ind-panel-foot">
           <a class="btn btn-primary w4u-ind-cta" href="/contact/?industry=healthcare">Talk to us about healthcare <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
@@ -648,7 +648,7 @@ get_header();
         </div>
         <div class="w4u-ind-services">
           <span class="w4u-ind-label">Relevant services</span>
-          <ul class="w4u-ind-tags"></ul>
+          <ul class="w4u-ind-tags"><li><a href="/services/website4u/">Website4U</a></li><li><a href="/services/seo4u/">SEO4U</a></li><li><a href="/services/whatsapp4u/">WhatsApp4U</a></li></ul>
         </div>
         <footer class="w4u-ind-panel-foot">
           <a class="btn btn-primary w4u-ind-cta" href="/contact/?industry=local-businesses">Talk to us about local businesses <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
