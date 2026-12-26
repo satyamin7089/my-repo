@@ -616,7 +616,7 @@ transition: opacity .24s var(--ease), visibility .24s, transform .34s var(--ease
    ========================================================================== */
 .rd .drawer { padding-bottom: calc(22px + env(safe-area-inset-bottom, 0px)); gap: 14px; }
 .rd .drawer > .drawer-nav { flex: 1 1 auto; min-height: 0px; overflow-y: auto; overscroll-behavior: contain; margin-right: -6px; padding-right: 6px; scrollbar-width: thin; }
-.rd .drawer > a.btn-primary { display: flex; flex-direction: row; align-items: center; justify-content: space-between; gap: 12px; width: 100%; height: 52px; padding: 0px 18px; border-radius: 16px; font-size: 14.5px; font-weight: 800; letter-spacing: -0.1px; background: linear-gradient(135deg, #00e0ff, #00a8d6); color: #04121b; }
+.rd .drawer > a.btn-primary { display: flex; flex-direction: row; align-items: center; justify-content: space-between; gap: 12px; width: 100%; height: 52px; padding: 0px 18px; border-radius: 10px; font-size: 14.5px; font-weight: 800; letter-spacing: -0.1px; background: linear-gradient(135deg, #00e0ff, #00a8d6); color: #04121b; }
 .rd .drawer > a.btn-primary .icon { flex: 0 0 auto; }
 .rd .drawer > a.btn-primary:hover { transform: translateY(-2px); color: #04121b; }
 :root .rd .drawer > a.btn-primary { background: linear-gradient(135deg, #19c2e8, #00708f); color: #ffffff; }
@@ -787,7 +787,7 @@ transition: opacity .24s var(--ease), visibility .24s, transform .34s var(--ease
     justify-content: center;
     width: 100%;
     min-height: 54px;
-    border-radius: 999px;
+    border-radius: 10px;
     background: linear-gradient(110deg, #0674d5, #00d2ff);
     color: #fff;
     font-size: 16px;
