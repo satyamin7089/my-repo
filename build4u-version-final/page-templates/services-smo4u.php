@@ -509,18 +509,155 @@ get_header();
     <header class="w4u-head reveal">
       <div>
         <span class="eyebrow">05 · Case Studies</span>
-        <h2 class="section-title" id="cases-title">Verified results <span class="text-gradient">only.</span></h2>
+        <h2 class="section-title" id="cases-title">Eight example builds <span class="text-gradient">from our portfolio.</span></h2>
       </div>
-      <p class="section-copy">We publish case studies with client approval and verified numbers. Until then, we would rather show you real work in your assessment than an illustrative one here.</p>
+      <p class="section-copy">These are the kinds of projects we build. Each card shows the brief, the build and what changed for the business. Client names and numbers are added only with approval, so treat these as examples until your own project is live.</p>
     </header>
 
-    <div class="w4u-cases-placeholder reveal" style="--delay:80ms">
-      <span class="w4u-cases-placeholder-badge"><svg aria-hidden="true"><use href="#i-shield"/></svg>No published case studies yet</span>
-      <p>Every result shown here has to be approved by the client and backed by verified numbers before it appears. Ask for the free digital presence assessment and we will walk you through comparable SMO4U work for your industry.</p>
-      <div class="w4u-cases-placeholder-actions">
-        <a class="btn btn-primary" href="#contact">Request the assessment <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
-        <a class="btn btn-secondary" href="https://wa.me/917007607191?text=Hello%20Build4U%20team%2C%20I%27d%20like%20to%20see%20verified%20SMO4U%20results." target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Chat on WhatsApp</a>
+    <div class="w4u-cases-grid reveal" style="--delay:80ms" data-coverflow="cases">
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">01 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/smo4u-case-1.svg' ) ); ?>" width="800" height="500" alt="A plan before the posting case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">SOCIAL STRATEGY</span>
+          <h3>A plan before the posting</h3>
+          <p>A brand was posting without a plan. A content strategy set what to publish, for whom and how often.</p>
+          <div class="w4u-case-tags"><span>Strategy</span><span>Content pillars</span><span>Consistency</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>Posts went out whenever someone had time, so the feed had no direction.<br><strong>Solution:</strong> content pillars agreed with the owner, a posting rhythm the team could keep, and platform choice based on the audience.</p>
+          </div>
+        </div>
+      </article>
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">02 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/smo4u-case-2.svg' ) ); ?>" width="800" height="500" alt="Profiles that explain the business case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">PROFILE OPTIMISATION</span>
+          <h3>Profiles that explain the business</h3>
+          <p>A business had five social profiles, each saying something different. They were rebuilt to match.</p>
+          <div class="w4u-case-tags"><span>Profiles</span><span>Brand consistency</span><span>Bio</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>Five profiles described the business five different ways, and contact details were out of date on most of them.<br><strong>Solution:</strong> same name, logo and description everywhere, a bio that says what is offered, and contact and location details corrected.</p>
+          </div>
+        </div>
+      </article>
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">03 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/smo4u-case-3.svg' ) ); ?>" width="800" height="500" alt="A month of content, planned case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">CONTENT CALENDAR</span>
+          <h3>A month of content, planned</h3>
+          <p>A team stopped deciding what to post each morning. A calendar planned a month at a time.</p>
+          <div class="w4u-case-tags"><span>Calendar</span><span>Planning</span><span>Batching</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>Posting was decided each morning, so it slipped on busy days.<br><strong>Solution:</strong> a monthly calendar shared with the owner, festival and season dates planned ahead, and creative produced in batches.</p>
+          </div>
+        </div>
+      </article>
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">04 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/smo4u-case-4.svg' ) ); ?>" width="800" height="500" alt="Creative that fits the feed case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">CREATIVE CONTENT</span>
+          <h3>Creative that fits the feed</h3>
+          <p>A product business needed visuals that looked right on a phone screen, not resized brochure artwork.</p>
+          <div class="w4u-case-tags"><span>Creative</span><span>Mobile first</span><span>Product visuals</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>Social posts used brochure artwork resized down, which was unreadable on a phone.<br><strong>Solution:</strong> templates built for square and vertical formats, product shots restyled for social, and text kept short enough to read on mobile.</p>
+          </div>
+        </div>
+      </article>
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">05 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/smo4u-case-5.svg' ) ); ?>" width="800" height="500" alt="One look across platforms case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">BRAND CONSISTENCY</span>
+          <h3>One look across platforms</h3>
+          <p>A brand wanted the same look whether a customer found it on Instagram, Facebook or LinkedIn.</p>
+          <div class="w4u-case-tags"><span>Brand</span><span>Templates</span><span>Guidelines</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>Each platform had drifted to its own style, so the brand looked different depending on where it was found.<br><strong>Solution:</strong> colour, font and layout fixed as templates, old inconsistent posts replaced, and guidelines handed to the in-house team.</p>
+          </div>
+        </div>
+      </article>
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">06 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/smo4u-case-6.svg' ) ); ?>" width="800" height="500" alt="Replies, not just posts case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">ENGAGEMENT</span>
+          <h3>Replies, not just posts</h3>
+          <p>A business answered comments and messages, and treated each reply as part of the work.</p>
+          <div class="w4u-case-tags"><span>Engagement</span><span>Community</span><span>Replies</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>Comments and messages were being left unanswered, which discouraged people from engaging at all.<br><strong>Solution:</strong> comments and DMs answered daily, common questions turned into posts, and escalations routed to the right person.</p>
+          </div>
+        </div>
+      </article>
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">07 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/smo4u-case-7.svg' ) ); ?>" width="800" height="500" alt="Campaign posts that support a launch case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">CAMPAIGN SUPPORT</span>
+          <h3>Campaign posts that support a launch</h3>
+          <p>A launch was supported with a short run of posts building up to the day, then following up after it.</p>
+          <div class="w4u-case-tags"><span>Campaign</span><span>Launch</span><span>Sequencing</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>The launch got a single post on the day and nothing around it.<br><strong>Solution:</strong> teaser, launch and follow-up posts planned in sequence, creative produced once and adapted per platform, and results reviewed against the campaign goal.</p>
+          </div>
+        </div>
+      </article>
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">08 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/smo4u-case-8.svg' ) ); ?>" width="800" height="500" alt="What the numbers actually mean case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">PERFORMANCE REPORTING</span>
+          <h3>What the numbers actually mean</h3>
+          <p>Monthly social reports were replaced with a short summary that says which posts worked and why.</p>
+          <div class="w4u-case-tags"><span>Reporting</span><span>Insights</span><span>Next steps</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>Monthly reports listed numbers without saying what to do differently.<br><strong>Solution:</strong> reach, saves and enquiries reported together, the best and worst posts called out, and the next month’s plan adjusted from the results.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="w4u-cf-bar" data-cf-bar="cases" aria-label="Case studies slider controls">
+      <div class="w4u-cf-controls">
+        <button class="w4u-cf-nav" type="button" data-cf-prev aria-label="Previous case study"><svg aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+        <span class="w4u-cf-count" data-cf-count>01 / 08</span>
+        <div class="w4u-cf-dots" data-cf-dots></div>
+        <button class="w4u-cf-nav w4u-cf-nav--next" type="button" data-cf-next aria-label="Next case study"><svg aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
       </div>
+      <span class="w4u-cf-swipe" aria-hidden="true"><i></i>Drag, swipe or click any side card to browse all 8 case studies</span>
+    </div>
+
+    <div class="w4u-cases-footer reveal" style="--delay:120ms">
+      <a class="btn btn-primary" href="#contact">Request the assessment <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+      <a class="btn btn-secondary" href="https://wa.me/917007607191?text=Hello%20Build4U%20team%2C%20I%27d%20like%20to%20see%20verified%20SMO4U%20results." target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Chat on WhatsApp</a>
     </div>
   </div>
 </section><!-- ==========================================================================

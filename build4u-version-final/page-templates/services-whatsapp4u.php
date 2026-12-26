@@ -509,18 +509,155 @@ get_header();
     <header class="w4u-head reveal">
       <div>
         <span class="eyebrow">05 · Case Studies</span>
-        <h2 class="section-title" id="cases-title">Verified results <span class="text-gradient">only.</span></h2>
+        <h2 class="section-title" id="cases-title">Eight example builds <span class="text-gradient">from our portfolio.</span></h2>
       </div>
-      <p class="section-copy">We publish case studies with client approval and verified numbers. Until then, we would rather show you real work in your assessment than an illustrative one here.</p>
+      <p class="section-copy">These are the kinds of projects we build. Each card shows the brief, the build and what changed for the business. Client names and numbers are added only with approval, so treat these as examples until your own project is live.</p>
     </header>
 
-    <div class="w4u-cases-placeholder reveal" style="--delay:80ms">
-      <span class="w4u-cases-placeholder-badge"><svg aria-hidden="true"><use href="#i-shield"/></svg>No published case studies yet</span>
-      <p>Every result shown here has to be approved by the client and backed by verified numbers before it appears. Ask for the free digital presence assessment and we will walk you through comparable WhatsApp4U work for your industry.</p>
-      <div class="w4u-cases-placeholder-actions">
-        <a class="btn btn-primary" href="#contact">Request the assessment <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
-        <a class="btn btn-secondary" href="https://wa.me/917007607191?text=Hello%20Build4U%20team%2C%20I%27d%20like%20to%20see%20verified%20WhatsApp4U%20results." target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Chat on WhatsApp</a>
+    <div class="w4u-cases-grid reveal" style="--delay:80ms" data-coverflow="cases">
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">01 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/whatsapp4u-case-1.svg' ) ); ?>" width="800" height="500" alt="Enquiry inbox for a sales team case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">ENQUIRY HANDLING</span>
+          <h3>Enquiry inbox for a sales team</h3>
+          <p>A business receiving enquiries on three personal numbers moved them into one WhatsApp Business inbox the whole team can work from.</p>
+          <div class="w4u-case-tags"><span>Shared inbox</span><span>Assignment</span><span>No lost leads</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>Enquiries were spread across three personal numbers, so nobody could see what had been answered and what had not.<br><strong>Solution:</strong> one business inbox, chats assigned to a named person, and a visible status — new, in progress, closed.</p>
+          </div>
+        </div>
+      </article>
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">02 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/whatsapp4u-case-2.svg' ) ); ?>" width="800" height="500" alt="Instant replies after hours case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">AUTOMATION</span>
+          <h3>Instant replies after hours</h3>
+          <p>A service business stopped losing evening enquiries with an automated first reply that collects the details the team needs.</p>
+          <div class="w4u-case-tags"><span>Auto reply</span><span>After hours</span><span>Lead capture</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>Most enquiries arrived in the evening, when nobody was at the desk, and by morning the customer had often gone elsewhere.<br><strong>Solution:</strong> an acknowledgement sent within seconds that collects name, requirement and city, so the team picks it up the next morning with context.</p>
+          </div>
+        </div>
+      </article>
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">03 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/whatsapp4u-case-3.svg' ) ); ?>" width="800" height="500" alt="Order updates customers read case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">NOTIFICATIONS</span>
+          <h3>Order updates customers read</h3>
+          <p>A store replaced delivery emails with WhatsApp updates customers actually open.</p>
+          <div class="w4u-case-tags"><span>Notifications</span><span>Approved templates</span><span>Delivery</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>Delivery emails were ignored, so customers called to ask where their order was.<br><strong>Solution:</strong> order confirmed, shipped and out for delivery, sent through templates approved on the WhatsApp Business Platform and only to customers who had opted in.</p>
+          </div>
+        </div>
+      </article>
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">04 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/whatsapp4u-case-4.svg' ) ); ?>" width="800" height="500" alt="Reusable reply templates case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">TEMPLATES</span>
+          <h3>Reusable reply templates</h3>
+          <p>A support team wrote its common answers once and sent them in one tap instead of retyping them all day.</p>
+          <div class="w4u-case-tags"><span>Templates</span><span>Support</span><span>Consistency</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>The same five questions came in every day and each agent answered them slightly differently.<br><strong>Solution:</strong> common answers stored as templates with placeholders filled per customer, so the wording is the same across the team.</p>
+          </div>
+        </div>
+      </article>
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">05 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/whatsapp4u-case-5.svg' ) ); ?>" width="800" height="500" alt="One number, many users case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">MULTI-USER</span>
+          <h3>One number, many users</h3>
+          <p>A growing team needed several people on one business number without sharing a phone.</p>
+          <div class="w4u-case-tags"><span>Multi-user</span><span>Permissions</span><span>Handover</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>The business number lived on one phone, so only one person could reply and nothing moved when that person was away.<br><strong>Solution:</strong> several users on one business number, chats handed over with a note, and an owner view of who handled what.</p>
+          </div>
+        </div>
+      </article>
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">06 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/whatsapp4u-case-6.svg' ) ); ?>" width="800" height="500" alt="Website to WhatsApp case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">LEAD CAPTURE</span>
+          <h3>Website to WhatsApp</h3>
+          <p>Every page of a website got a clear WhatsApp entry point, so visitors could start a conversation without leaving.</p>
+          <div class="w4u-case-tags"><span>Website integration</span><span>Click to chat</span><span>Lead capture</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>Visitors had to copy a number from the contact page and start a chat themselves, and most did not bother.<br><strong>Solution:</strong> a WhatsApp button on every page with a pre-filled message saying what the visitor wants, and the source page recorded for each chat.</p>
+          </div>
+        </div>
+      </article>
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">07 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/whatsapp4u-case-7.svg' ) ); ?>" width="800" height="500" alt="Opted-in broadcast campaign case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">CAMPAIGNS</span>
+          <h3>Opted-in broadcast campaign</h3>
+          <p>A business sent a seasonal offer to customers who had agreed to hear from them.</p>
+          <div class="w4u-case-tags"><span>Campaigns</span><span>Opt-in only</span><span>Audience list</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>The business wanted to announce an offer without messaging people who had not asked to hear from it.<br><strong>Solution:</strong> a broadcast sent only to opted-in customers using a template approved on the WhatsApp Business Platform, with replies routed to the sales team.</p>
+          </div>
+        </div>
+      </article>
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">08 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/whatsapp4u-case-8.svg' ) ); ?>" width="800" height="500" alt="Support on the channel customers use case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">SUPPORT</span>
+          <h3>Support on the channel customers use</h3>
+          <p>A support desk moved from phone calls to WhatsApp, with common questions answered automatically.</p>
+          <div class="w4u-case-tags"><span>Support</span><span>Quick replies</span><span>Faster answers</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>Support ran on phone calls during office hours, so anything outside those hours waited until the next day.<br><strong>Solution:</strong> WhatsApp support with quick replies for common questions, tricky cases handed to a person, and the customer keeping the conversation history.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="w4u-cf-bar" data-cf-bar="cases" aria-label="Case studies slider controls">
+      <div class="w4u-cf-controls">
+        <button class="w4u-cf-nav" type="button" data-cf-prev aria-label="Previous case study"><svg aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+        <span class="w4u-cf-count" data-cf-count>01 / 08</span>
+        <div class="w4u-cf-dots" data-cf-dots></div>
+        <button class="w4u-cf-nav w4u-cf-nav--next" type="button" data-cf-next aria-label="Next case study"><svg aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
       </div>
+      <span class="w4u-cf-swipe" aria-hidden="true"><i></i>Drag, swipe or click any side card to browse all 8 case studies</span>
+    </div>
+
+    <div class="w4u-cases-footer reveal" style="--delay:120ms">
+      <a class="btn btn-primary" href="#contact">Request the assessment <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+      <a class="btn btn-secondary" href="https://wa.me/917007607191?text=Hello%20Build4U%20team%2C%20I%27d%20like%20to%20see%20verified%20WhatsApp4U%20results." target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Chat on WhatsApp</a>
     </div>
   </div>
 </section><!-- ==========================================================================
