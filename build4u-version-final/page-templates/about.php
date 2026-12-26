@@ -233,11 +233,30 @@ get_header();
             <p>Clearer product discovery and faster, better-qualified RFQs.</p>
           </div>
         </div>
+        <div class="w4u-ind-svc">
+          <span class="w4u-ind-label">Relevant services</span>
+          <ul class="w4u-ind-svclist">
+            <li>
+              <a href="/services/website4u/">
+                <span class="w4u-ind-svcname">Website4U</span>
+                <span class="w4u-ind-svcdesc">Professional websites designed to attract visitors and convert them into enquiries — fast, mobile-first, and easy for the right customers to contact you through.</span>
+              </a>
+            </li>
+            <li>
+              <a href="/services/seo4u/">
+                <span class="w4u-ind-svcname">SEO4U</span>
+                <span class="w4u-ind-svcdesc">Build sustainable organic visibility and attract qualified search traffic.</span>
+              </a>
+            </li>
+            <li>
+              <a href="/services/whatsapp4u/">
+                <span class="w4u-ind-svcname">WhatsApp4U</span>
+                <span class="w4u-ind-svcdesc">Connect customer enquiries, sales, notifications and support through the WhatsApp Business Platform.</span>
+              </a>
+            </li>
+          </ul>
+        </div>
         <footer class="w4u-ind-panel-foot">
-          <div class="w4u-ind-services">
-            <span class="w4u-ind-label">Relevant services</span>
-            <ul class="w4u-ind-tags"><li><a href="/services/website4u/">Website4U</a></li><li><a href="/services/seo4u/">SEO4U</a></li><li><a href="/services/whatsapp4u/">WhatsApp4U</a></li></ul>
-          </div>
           <a class="btn btn-primary w4u-ind-cta" href="/contact/?industry=manufacturing">Talk to us about manufacturing <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
         </footer>
       </article>
@@ -260,11 +279,24 @@ get_header();
             <p>Faster responses and a shared view of enquiries.</p>
           </div>
         </div>
+        <div class="w4u-ind-svc">
+          <span class="w4u-ind-label">Relevant services</span>
+          <ul class="w4u-ind-svclist">
+            <li>
+              <a href="/services/whatsapp4u/">
+                <span class="w4u-ind-svcname">WhatsApp4U</span>
+                <span class="w4u-ind-svcdesc">Connect customer enquiries, sales, notifications and support through the WhatsApp Business Platform.</span>
+              </a>
+            </li>
+            <li>
+              <a href="/services/marketing4u/">
+                <span class="w4u-ind-svcname">Marketing4U</span>
+                <span class="w4u-ind-svcdesc">Use targeted and automated email communication to engage prospects and existing customers.</span>
+              </a>
+            </li>
+          </ul>
+        </div>
         <footer class="w4u-ind-panel-foot">
-          <div class="w4u-ind-services">
-            <span class="w4u-ind-label">Relevant services</span>
-            <ul class="w4u-ind-tags"><li><a href="/services/whatsapp4u/">WhatsApp4U</a></li><li><a href="/services/marketing4u/">Marketing4U</a></li></ul>
-          </div>
           <a class="btn btn-primary w4u-ind-cta" href="/contact/?industry=trading-and-distribution">Talk to us about trading &amp; distribution <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
         </footer>
       </article>
@@ -287,11 +319,30 @@ get_header();
             <p>A stronger first impression with overseas buyers.</p>
           </div>
         </div>
+        <div class="w4u-ind-svc">
+          <span class="w4u-ind-label">Relevant services</span>
+          <ul class="w4u-ind-svclist">
+            <li>
+              <a href="/services/website4u/">
+                <span class="w4u-ind-svcname">Website4U</span>
+                <span class="w4u-ind-svcdesc">Professional websites designed to attract visitors and convert them into enquiries — fast, mobile-first, and easy for the right customers to contact you through.</span>
+              </a>
+            </li>
+            <li>
+              <a href="/services/seo4u/">
+                <span class="w4u-ind-svcname">SEO4U</span>
+                <span class="w4u-ind-svcdesc">Build sustainable organic visibility and attract qualified search traffic.</span>
+              </a>
+            </li>
+            <li>
+              <a href="/services/smo4u/">
+                <span class="w4u-ind-svcname">SMO4U</span>
+                <span class="w4u-ind-svcdesc">Improve your brand presence, content consistency and engagement across social channels.</span>
+              </a>
+            </li>
+          </ul>
+        </div>
         <footer class="w4u-ind-panel-foot">
-          <div class="w4u-ind-services">
-            <span class="w4u-ind-label">Relevant services</span>
-            <ul class="w4u-ind-tags"><li><a href="/services/website4u/">Website4U</a></li><li><a href="/services/seo4u/">SEO4U</a></li><li><a href="/services/smo4u/">SMO4U</a></li></ul>
-          </div>
           <a class="btn btn-primary w4u-ind-cta" href="/contact/?industry=export-and-import">Talk to us about export &amp; import <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
         </footer>
       </article>
@@ -314,11 +365,30 @@ get_header();
             <p>More trust before the first meeting and steady follow-up.</p>
           </div>
         </div>
+        <div class="w4u-ind-svc">
+          <span class="w4u-ind-label">Relevant services</span>
+          <ul class="w4u-ind-svclist">
+            <li>
+              <a href="/services/website4u/">
+                <span class="w4u-ind-svcname">Website4U</span>
+                <span class="w4u-ind-svcdesc">Professional websites designed to attract visitors and convert them into enquiries — fast, mobile-first, and easy for the right customers to contact you through.</span>
+              </a>
+            </li>
+            <li>
+              <a href="/services/seo4u/">
+                <span class="w4u-ind-svcname">SEO4U</span>
+                <span class="w4u-ind-svcdesc">Build sustainable organic visibility and attract qualified search traffic.</span>
+              </a>
+            </li>
+            <li>
+              <a href="/services/marketing4u/">
+                <span class="w4u-ind-svcname">Marketing4U</span>
+                <span class="w4u-ind-svcdesc">Use targeted and automated email communication to engage prospects and existing customers.</span>
+              </a>
+            </li>
+          </ul>
+        </div>
         <footer class="w4u-ind-panel-foot">
-          <div class="w4u-ind-services">
-            <span class="w4u-ind-label">Relevant services</span>
-            <ul class="w4u-ind-tags"><li><a href="/services/website4u/">Website4U</a></li><li><a href="/services/seo4u/">SEO4U</a></li><li><a href="/services/marketing4u/">Marketing4U</a></li></ul>
-          </div>
           <a class="btn btn-primary w4u-ind-cta" href="/contact/?industry=professional-services">Talk to us about  Professional Services <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
         </footer>
       </article>
@@ -341,11 +411,30 @@ get_header();
             <p>More visibility to nearby customers and easier contact.</p>
           </div>
         </div>
+        <div class="w4u-ind-svc">
+          <span class="w4u-ind-label">Relevant services</span>
+          <ul class="w4u-ind-svclist">
+            <li>
+              <a href="/services/seo4u/">
+                <span class="w4u-ind-svcname">SEO4U</span>
+                <span class="w4u-ind-svcdesc">Build sustainable organic visibility and attract qualified search traffic.</span>
+              </a>
+            </li>
+            <li>
+              <a href="/services/smo4u/">
+                <span class="w4u-ind-svcname">SMO4U</span>
+                <span class="w4u-ind-svcdesc">Improve your brand presence, content consistency and engagement across social channels.</span>
+              </a>
+            </li>
+            <li>
+              <a href="/services/whatsapp4u/">
+                <span class="w4u-ind-svcname">WhatsApp4U</span>
+                <span class="w4u-ind-svcdesc">Connect customer enquiries, sales, notifications and support through the WhatsApp Business Platform.</span>
+              </a>
+            </li>
+          </ul>
+        </div>
         <footer class="w4u-ind-panel-foot">
-          <div class="w4u-ind-services">
-            <span class="w4u-ind-label">Relevant services</span>
-            <ul class="w4u-ind-tags"><li><a href="/services/seo4u/">SEO4U</a></li><li><a href="/services/smo4u/">SMO4U</a></li><li><a href="/services/whatsapp4u/">WhatsApp4U</a></li></ul>
-          </div>
           <a class="btn btn-primary w4u-ind-cta" href="/contact/?industry=retail">Talk to us about  Retail <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
         </footer>
       </article>
@@ -368,11 +457,30 @@ get_header();
             <p>Better conversion and more repeat purchases.</p>
           </div>
         </div>
+        <div class="w4u-ind-svc">
+          <span class="w4u-ind-label">Relevant services</span>
+          <ul class="w4u-ind-svclist">
+            <li>
+              <a href="/services/website4u/">
+                <span class="w4u-ind-svcname">Website4U</span>
+                <span class="w4u-ind-svcdesc">Professional websites designed to attract visitors and convert them into enquiries — fast, mobile-first, and easy for the right customers to contact you through.</span>
+              </a>
+            </li>
+            <li>
+              <a href="/services/whatsapp4u/">
+                <span class="w4u-ind-svcname">WhatsApp4U</span>
+                <span class="w4u-ind-svcdesc">Connect customer enquiries, sales, notifications and support through the WhatsApp Business Platform.</span>
+              </a>
+            </li>
+            <li>
+              <a href="/services/marketing4u/">
+                <span class="w4u-ind-svcname">Marketing4U</span>
+                <span class="w4u-ind-svcdesc">Use targeted and automated email communication to engage prospects and existing customers.</span>
+              </a>
+            </li>
+          </ul>
+        </div>
         <footer class="w4u-ind-panel-foot">
-          <div class="w4u-ind-services">
-            <span class="w4u-ind-label">Relevant services</span>
-            <ul class="w4u-ind-tags"><li><a href="/services/website4u/">Website4U</a></li><li><a href="/services/whatsapp4u/">WhatsApp4U</a></li><li><a href="/services/marketing4u/">Marketing4U</a></li></ul>
-          </div>
           <a class="btn btn-primary w4u-ind-cta" href="/contact/?industry=e-commerce">Talk to us about e-commerce <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
         </footer>
       </article>
@@ -395,11 +503,30 @@ get_header();
             <p>Quicker responses and more site visits scheduled.</p>
           </div>
         </div>
+        <div class="w4u-ind-svc">
+          <span class="w4u-ind-label">Relevant services</span>
+          <ul class="w4u-ind-svclist">
+            <li>
+              <a href="/services/website4u/">
+                <span class="w4u-ind-svcname">Website4U</span>
+                <span class="w4u-ind-svcdesc">Professional websites designed to attract visitors and convert them into enquiries — fast, mobile-first, and easy for the right customers to contact you through.</span>
+              </a>
+            </li>
+            <li>
+              <a href="/services/whatsapp4u/">
+                <span class="w4u-ind-svcname">WhatsApp4U</span>
+                <span class="w4u-ind-svcdesc">Connect customer enquiries, sales, notifications and support through the WhatsApp Business Platform.</span>
+              </a>
+            </li>
+            <li>
+              <a href="/services/smo4u/">
+                <span class="w4u-ind-svcname">SMO4U</span>
+                <span class="w4u-ind-svcdesc">Improve your brand presence, content consistency and engagement across social channels.</span>
+              </a>
+            </li>
+          </ul>
+        </div>
         <footer class="w4u-ind-panel-foot">
-          <div class="w4u-ind-services">
-            <span class="w4u-ind-label">Relevant services</span>
-            <ul class="w4u-ind-tags"><li><a href="/services/website4u/">Website4U</a></li><li><a href="/services/whatsapp4u/">WhatsApp4U</a></li><li><a href="/services/smo4u/">SMO4U</a></li></ul>
-          </div>
           <a class="btn btn-primary w4u-ind-cta" href="/contact/?industry=real-estate">Talk to us about real estate <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
         </footer>
       </article>
@@ -422,11 +549,30 @@ get_header();
             <p>More timely communication through the admissions cycle.</p>
           </div>
         </div>
+        <div class="w4u-ind-svc">
+          <span class="w4u-ind-label">Relevant services</span>
+          <ul class="w4u-ind-svclist">
+            <li>
+              <a href="/services/website4u/">
+                <span class="w4u-ind-svcname">Website4U</span>
+                <span class="w4u-ind-svcdesc">Professional websites designed to attract visitors and convert them into enquiries — fast, mobile-first, and easy for the right customers to contact you through.</span>
+              </a>
+            </li>
+            <li>
+              <a href="/services/smo4u/">
+                <span class="w4u-ind-svcname">SMO4U</span>
+                <span class="w4u-ind-svcdesc">Improve your brand presence, content consistency and engagement across social channels.</span>
+              </a>
+            </li>
+            <li>
+              <a href="/services/whatsapp4u/">
+                <span class="w4u-ind-svcname">WhatsApp4U</span>
+                <span class="w4u-ind-svcdesc">Connect customer enquiries, sales, notifications and support through the WhatsApp Business Platform.</span>
+              </a>
+            </li>
+          </ul>
+        </div>
         <footer class="w4u-ind-panel-foot">
-          <div class="w4u-ind-services">
-            <span class="w4u-ind-label">Relevant services</span>
-            <ul class="w4u-ind-tags"><li><a href="/services/website4u/">Website4U</a></li><li><a href="/services/smo4u/">SMO4U</a></li><li><a href="/services/whatsapp4u/">WhatsApp4U</a></li></ul>
-          </div>
           <a class="btn btn-primary w4u-ind-cta" href="/contact/?industry=education">Talk to us about education <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
         </footer>
       </article>
@@ -449,11 +595,30 @@ get_header();
             <p>Easier discovery and fewer missed appointments.</p>
           </div>
         </div>
+        <div class="w4u-ind-svc">
+          <span class="w4u-ind-label">Relevant services</span>
+          <ul class="w4u-ind-svclist">
+            <li>
+              <a href="/services/website4u/">
+                <span class="w4u-ind-svcname">Website4U</span>
+                <span class="w4u-ind-svcdesc">Professional websites designed to attract visitors and convert them into enquiries — fast, mobile-first, and easy for the right customers to contact you through.</span>
+              </a>
+            </li>
+            <li>
+              <a href="/services/seo4u/">
+                <span class="w4u-ind-svcname">SEO4U</span>
+                <span class="w4u-ind-svcdesc">Build sustainable organic visibility and attract qualified search traffic.</span>
+              </a>
+            </li>
+            <li>
+              <a href="/services/whatsapp4u/">
+                <span class="w4u-ind-svcname">WhatsApp4U</span>
+                <span class="w4u-ind-svcdesc">Connect customer enquiries, sales, notifications and support through the WhatsApp Business Platform.</span>
+              </a>
+            </li>
+          </ul>
+        </div>
         <footer class="w4u-ind-panel-foot">
-          <div class="w4u-ind-services">
-            <span class="w4u-ind-label">Relevant services</span>
-            <ul class="w4u-ind-tags"><li><a href="/services/website4u/">Website4U</a></li><li><a href="/services/seo4u/">SEO4U</a></li><li><a href="/services/whatsapp4u/">WhatsApp4U</a></li></ul>
-          </div>
           <a class="btn btn-primary w4u-ind-cta" href="/contact/?industry=healthcare">Talk to us about healthcare <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
         </footer>
       </article>
@@ -476,11 +641,30 @@ get_header();
             <p>Better local visibility and easier enquiries.</p>
           </div>
         </div>
+        <div class="w4u-ind-svc">
+          <span class="w4u-ind-label">Relevant services</span>
+          <ul class="w4u-ind-svclist">
+            <li>
+              <a href="/services/website4u/">
+                <span class="w4u-ind-svcname">Website4U</span>
+                <span class="w4u-ind-svcdesc">Professional websites designed to attract visitors and convert them into enquiries — fast, mobile-first, and easy for the right customers to contact you through.</span>
+              </a>
+            </li>
+            <li>
+              <a href="/services/seo4u/">
+                <span class="w4u-ind-svcname">SEO4U</span>
+                <span class="w4u-ind-svcdesc">Build sustainable organic visibility and attract qualified search traffic.</span>
+              </a>
+            </li>
+            <li>
+              <a href="/services/whatsapp4u/">
+                <span class="w4u-ind-svcname">WhatsApp4U</span>
+                <span class="w4u-ind-svcdesc">Connect customer enquiries, sales, notifications and support through the WhatsApp Business Platform.</span>
+              </a>
+            </li>
+          </ul>
+        </div>
         <footer class="w4u-ind-panel-foot">
-          <div class="w4u-ind-services">
-            <span class="w4u-ind-label">Relevant services</span>
-            <ul class="w4u-ind-tags"><li><a href="/services/website4u/">Website4U</a></li><li><a href="/services/seo4u/">SEO4U</a></li><li><a href="/services/whatsapp4u/">WhatsApp4U</a></li></ul>
-          </div>
           <a class="btn btn-primary w4u-ind-cta" href="/contact/?industry=local-businesses">Talk to us about local businesses <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
         </footer>
       </article>
