@@ -26,43 +26,43 @@ function build4u_faq_groups() {
 			'items' => array(
 				array(
 					'What digital services do you provide?',
-					'Five solutions that work on their own or together: Website4U (website development), WhatsApp4U (WhatsApp Business API), SEO4U (search engine optimisation), SMO4U (social media optimisation) and Marketing4U (email marketing).',
+					'Website development (Website4U), WhatsApp Business Platform solutions (WhatsApp4U), search engine optimisation (SEO4U), social media optimisation (SMO4U) and email marketing (Marketing4U).',
 				),
 				array(
 					'Can I choose only one service?',
-					'Yes. Start with one solution or combine them. Each is built to work with the others.',
+					'Yes. Start with the service that matters most now and add others when you are ready.',
 				),
 				array(
 					'Can you manage my website and digital marketing together?',
-					'Yes. Website, WhatsApp, search, social and email are planned together so your channels support each other instead of competing.',
+					'Yes. That is where we add the most value: one plan, one team and channels that work together.',
 				),
 				array(
 					'How do I know which service my business needs?',
-					'We start from the outcome you want — more leads, better communication, a stronger presence, B2B sales or retention — then combine the solutions that move it. The free digital presence assessment is the fastest way to find out.',
+					'Book a free consultation. We look at your goals and current presence, then recommend a starting point.',
 				),
 				array(
 					'Do you work with small businesses?',
-					'Yes. We help Indian SMEs, MSMEs, startups, manufacturers, traders, exporters, professional firms, and local and e-commerce businesses.',
+					'Yes. We work with SMEs, MSMEs, startups and growing companies, and size the plan to your stage.',
 				),
 				array(
 					'What information do you need before starting?',
-					'Your business, your audience, your current website and the enquiries you want more of. That is enough for us to review your needs and recommend a first step.',
+					'Your goals, target customers, existing website or social accounts if any, brand assets and key contacts.',
 				),
 				array(
 					'How do project timelines work?',
-					'We agree milestones before starting, so you know what happens in each stage rather than waiting for a surprise. Timelines depend on scope — a landing page moves faster than a full e-commerce build.',
+					'We agree milestones after discovery. Timelines depend on scope and how quickly content and approvals are available.',
 				),
 				array(
 					'Do you provide ongoing support?',
-					'Yes. Ongoing support after launch is part of how we work, and recurring services such as SEO, social, email campaigns, maintenance and support can be quoted alongside the build.',
+					'Yes. Maintenance, optimisation and campaign management are available as recurring services.',
 				),
 				array(
 					'Can existing websites be redesigned or optimised?',
-					'Yes. Website redesign is part of Website4U, and SEO4U can audit and improve an existing site without a full rebuild.',
+					'Yes. We audit what you have and recommend a redesign or targeted improvements.',
 				),
 				array(
 					'How can I request a proposal?',
-					'Request a consultation, or message us on WhatsApp. We review your requirement, contact you the way you prefer, and you receive a clear recommendation and quote.',
+					'Use the consultation form below or message us on WhatsApp. We will reply with next steps.',
 				),
 			),
 		),

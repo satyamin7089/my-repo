@@ -621,3 +621,402 @@ html.rd .footer-logo .brand-logo { width: clamp(142px, 13vw, 168px); }
 html.rd .drawer:not(.hero *) { border: 0 !important; }
 @media (max-width: 480px) { html.rd .site-header .logo .brand-logo { width: 130px; } }
 @media (max-height: 740px) { html.rd .drawer .drawer-nav > .drawer-sub { min-height: clamp(39px, 5.8vh, 45px); } }
+
+/* ==========================================================================
+   Free consultation popup — "Flexible plans"
+   Opened by the header button and the mobile drawer. Desktop shows the three
+   plans side by side; below 980px they become a centred cover flow you can
+   swipe, with the middle card at full scale and the neighbours peeking.
+   ========================================================================== */
+html.rd .b4u-plans-bg,
+html.rd .b4u-plans-bg * { box-sizing: border-box; }
+html.rd .b4u-plans-bg {
+  position: fixed;
+  inset: 0;
+  z-index: 3200;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(11, 22, 38, .72);
+  backdrop-filter: blur(10px) saturate(1.2);
+  -webkit-backdrop-filter: blur(10px) saturate(1.2);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity .3s ease, visibility .3s ease;
+  box-sizing: border-box;
+}
+html.rd .b4u-plans-bg.open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+html.rd .b4u-plans {
+  position: relative;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1120px;
+  max-height: min(90dvh, 940px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 40px 40px 36px;
+  border-radius: 10px;
+  background: #FFFFFF;
+  box-shadow: 0 40px 90px -30px rgba(11, 22, 38, .55), 0 12px 30px -14px rgba(0, 112, 143, .22), inset 0 1px 0 #FFFFFF;
+  transform: translateY(16px) scale(.985);
+  transition: transform .36s cubic-bezier(.22, 1, .36, 1);
+}
+html.rd .b4u-plans-bg.open .b4u-plans { transform: none; }
+html.rd .b4u-plans::-webkit-scrollbar { width: 8px; }
+html.rd .b4u-plans::-webkit-scrollbar-thumb { background: #D5E0EC; border-radius: 10px; }
+
+html.rd .b4u-plans-x {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  border: 1.5px solid var(--line);
+  border-radius: 10px;
+  background: #FFFFFF;
+  color: var(--text-soft);
+  cursor: pointer;
+  transition: background .22s ease, color .22s ease, border-color .22s ease, transform .22s ease;
+}
+html.rd .b4u-plans-x svg { width: 16px; height: 16px; }
+html.rd .b4u-plans-x:hover,
+html.rd .b4u-plans-x:focus-visible {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #FFFFFF;
+  transform: translateY(-2px);
+  outline: none;
+}
+
+html.rd .b4u-plans-head { max-width: 720px; margin-bottom: 30px; }
+html.rd .b4u-plans-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  padding: 5px 12px;
+  border-radius: 10px;
+  background: #EEF3F9;
+  color: var(--accent-text);
+  font-family: Inter, sans-serif;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+html.rd .b4u-plans-title {
+  margin: 0 0 10px;
+  color: var(--text);
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-size: clamp(26px, 3.2vw, 38px);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -.03em;
+}
+html.rd .b4u-plans-title span {
+  background: linear-gradient(135deg, #0096C7, #00D2FF);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+html.rd .b4u-plans-sub {
+  margin: 0;
+  max-width: 560px;
+  color: var(--muted);
+  font-family: Inter, sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* --- plan cards: three across on desktop --- */
+html.rd .b4u-plans-track {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  align-items: stretch;
+}
+html.rd .b4u-plan {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  padding: 26px 24px 24px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #FFFFFF;
+  box-shadow: 0 18px 40px -26px rgba(11, 22, 38, .30), inset 0 1px 0 #FFFFFF;
+  transition: transform .3s ease, box-shadow .3s ease, opacity .3s ease, border-color .3s ease;
+}
+html.rd .b4u-plan--featured {
+  border-color: rgba(0, 150, 199, .45);
+  background: linear-gradient(180deg, #F5FBFF 0%, #FFFFFF 58%);
+  box-shadow: 0 26px 54px -26px rgba(0, 112, 143, .38), inset 0 1px 0 #FFFFFF;
+}
+html.rd .b4u-plan-badge {
+  align-self: flex-start;
+  margin-bottom: 14px;
+  padding: 5px 12px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #0096C7, #00D2FF);
+  color: #FFFFFF;
+  font-family: Inter, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  line-height: 1.3;
+}
+html.rd .b4u-plan-name {
+  margin: 0 0 8px;
+  color: var(--text);
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -.02em;
+}
+html.rd .b4u-plan-tag {
+  margin: 0 0 18px;
+  min-height: 42px;
+  color: var(--muted);
+  font-family: Inter, sans-serif;
+  font-size: 13.5px;
+  line-height: 1.55;
+}
+html.rd .b4u-plan-price {
+  margin: 0 0 18px;
+  padding-top: 16px;
+  border-top: 1px solid #EDF2F8;
+  color: var(--accent-text);
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: -.01em;
+}
+html.rd .b4u-plan-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0 0 24px;
+  padding: 0;
+  list-style: none;
+}
+html.rd .b4u-plan-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: var(--text-soft);
+  font-family: Inter, sans-serif;
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+html.rd .b4u-plan-list li svg {
+  flex: 0 0 auto;
+  width: 15px;
+  height: 15px;
+  margin-top: 2px;
+  padding: 2px;
+  border-radius: 10px;
+  background: #EAF6FB;
+  color: var(--accent);
+}
+html.rd .b4u-plan-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  margin-top: auto;
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 10px;
+  background: #EEF3F9;
+  color: var(--accent-text);
+  font-family: Inter, sans-serif;
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: .01em;
+  cursor: pointer;
+  transition: background .22s ease, color .22s ease, transform .22s ease, box-shadow .22s ease;
+}
+html.rd .b4u-plan-cta svg { width: 15px; height: 15px; }
+html.rd .b4u-plan-cta:hover,
+html.rd .b4u-plan-cta:focus-visible {
+  background: linear-gradient(135deg, #0096C7, #00D2FF);
+  color: #FFFFFF;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px -12px rgba(0, 150, 199, .6);
+  outline: none;
+}
+html.rd .b4u-plan--featured .b4u-plan-cta {
+  background: linear-gradient(135deg, #0096C7, #00D2FF);
+  color: #FFFFFF;
+}
+html.rd .b4u-plan--featured .b4u-plan-cta:hover,
+html.rd .b4u-plan--featured .b4u-plan-cta:focus-visible {
+  filter: brightness(1.06);
+  box-shadow: 0 14px 30px -12px rgba(0, 150, 199, .7);
+}
+
+html.rd .b4u-plans-dots {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  margin-top: 18px;
+}
+html.rd .b4u-plans-dot {
+  width: 7px;
+  height: 7px;
+  padding: 0;
+  border: 0;
+  border-radius: 10px;
+  background: #D5E0EC;
+  cursor: pointer;
+  transition: width .25s ease, background .25s ease;
+}
+html.rd .b4u-plans-dot.is-active {
+  width: 22px;
+  background: linear-gradient(135deg, #0096C7, #00D2FF);
+}
+
+/* --- what a quote can include --- */
+html.rd .b4u-plans-quote {
+  margin-top: 34px;
+  padding-top: 28px;
+  border-top: 1px solid #EDF2F8;
+}
+html.rd .b4u-plans-quote-title {
+  margin: 0 0 18px;
+  color: var(--text);
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -.02em;
+}
+html.rd .b4u-plans-quote-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+html.rd .b4u-plans-quote-list li {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 16px 18px;
+  border-radius: 10px;
+  background: #F7FAFD;
+}
+html.rd .b4u-plans-quote-list strong {
+  color: var(--text);
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: -.01em;
+}
+html.rd .b4u-plans-quote-list span {
+  color: var(--muted);
+  font-family: Inter, sans-serif;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+/* --- mobile / tablet: the three cards become a cover flow --- */
+@media (max-width: 979px) {
+  html.rd .b4u-plans-bg { padding: 12px; }
+  html.rd .b4u-plans { padding: 28px 0 26px; max-height: 92dvh; }
+  html.rd .b4u-plans-x { top: 12px; right: 12px; width: 36px; height: 36px; }
+  html.rd .b4u-plans-head { padding: 0 20px; margin-bottom: 22px; }
+  html.rd .b4u-plans-sub { font-size: 14px; }
+
+  html.rd .b4u-plans-track {
+    display: flex;
+    gap: 14px;
+    align-items: stretch;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 11%;
+    padding: 6px 11% 10px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  html.rd .b4u-plans-track::-webkit-scrollbar { display: none; }
+  html.rd .b4u-plan {
+    flex: 0 0 min(78%, 330px);
+    scroll-snap-align: center;
+    transform: scale(.93);
+    opacity: .55;
+    box-shadow: 0 14px 30px -22px rgba(11, 22, 38, .35);
+  }
+  html.rd .b4u-plan.is-center {
+    transform: scale(1);
+    opacity: 1;
+    box-shadow: 0 26px 50px -24px rgba(11, 22, 38, .38), inset 0 1px 0 #FFFFFF;
+  }
+  html.rd .b4u-plan--featured.is-center {
+    box-shadow: 0 30px 58px -24px rgba(0, 112, 143, .42), inset 0 1px 0 #FFFFFF;
+  }
+  html.rd .b4u-plans-dots { display: flex; }
+  html.rd .b4u-plans-quote { margin: 24px 20px 0; padding-top: 22px; }
+  html.rd .b4u-plans-quote-list { grid-template-columns: 1fr; gap: 10px; }
+}
+@media (max-width: 560px) {
+  html.rd .b4u-plans { padding: 26px 0 22px; }
+  html.rd .b4u-plans-head { padding: 0 16px; }
+  html.rd .b4u-plans-track { padding-inline: 9%; scroll-padding-inline: 9%; }
+  html.rd .b4u-plan { flex-basis: min(82%, 320px); padding: 22px 20px 20px; }
+  html.rd .b4u-plan-name { font-size: 20px; }
+  html.rd .b4u-plans-quote { margin-inline: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html.rd .b4u-plans-bg,
+  html.rd .b4u-plans,
+  html.rd .b4u-plan,
+  html.rd .b4u-plan-cta,
+  html.rd .b4u-plans-x { transition: none !important; }
+  html.rd .b4u-plan { transform: none !important; opacity: 1 !important; }
+}
+
+/* Mobile drawer: the Free consultation trigger that opens the plans popup. */
+html.rd .drawer .drawer-plans {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: clamp(32px, 4.9vh, 40px);
+  padding: 0 14px;
+  border: 1.5px solid rgba(0, 150, 199, .35);
+  border-radius: 10px;
+  background: #F5FBFF;
+  color: #00708F;
+  font-family: Inter, sans-serif;
+  font-size: clamp(11px, 3.1vw, 13.5px);
+  font-weight: 750;
+  line-height: 1;
+  letter-spacing: -.01em;
+  cursor: pointer;
+  transition: background .2s ease, color .2s ease, border-color .2s ease, transform .2s ease;
+}
+html.rd .drawer .drawer-plans .icon { width: clamp(15px, 4.2vw, 17px); height: clamp(15px, 4.2vw, 17px); }
+html.rd .drawer .drawer-plans:hover,
+html.rd .drawer .drawer-plans:focus-visible {
+  background: #EAF6FB;
+  border-color: rgba(0, 150, 199, .6);
+  color: #00708F;
+  transform: translateY(-1px);
+  outline: 2px solid #0089d8 !important;
+  outline-offset: 2px;
+}

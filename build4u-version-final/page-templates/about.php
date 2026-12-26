@@ -1072,13 +1072,13 @@ get_header();
         <h3>
           <button class="faq-q w4u-pfaq-q" type="button" aria-expanded="true" aria-controls="abt-faq-answer-1">
             <span class="w4u-pfaq-num">01</span>
-            <span class="w4u-pfaq-question">What is Build4U?</span>
+            <span class="w4u-pfaq-question">What digital services do you provide?</span>
             <span class="w4u-pfaq-orb" aria-hidden="true"><svg class="icon"><use href="#i-chevron-down"/></svg></span>
           </button>
         </h3>
         <div class="faq-a w4u-pfaq-a" id="abt-faq-answer-1" aria-hidden="false">
           <div>
-            <p>Build4U.in is owned by ASRSBot Technology. We combine technology and marketing under one roof: websites, WhatsApp Business Platform, search visibility, social presence and email marketing for Indian SMEs.</p>
+            <p>Website development (Website4U), WhatsApp Business Platform solutions (WhatsApp4U), search engine optimisation (SEO4U), social media optimisation (SMO4U) and email marketing (Marketing4U).</p>
           </div>
         </div>
       </article>
@@ -1086,13 +1086,13 @@ get_header();
         <h3>
           <button class="faq-q w4u-pfaq-q" type="button" aria-expanded="false" aria-controls="abt-faq-answer-2">
             <span class="w4u-pfaq-num">02</span>
-            <span class="w4u-pfaq-question">Where is Build4U based?</span>
+            <span class="w4u-pfaq-question">Can I choose only one service?</span>
             <span class="w4u-pfaq-orb" aria-hidden="true"><svg class="icon"><use href="#i-chevron-down"/></svg></span>
           </button>
         </h3>
         <div class="faq-a w4u-pfaq-a" id="abt-faq-answer-2" aria-hidden="true" inert>
           <div>
-            <p>Build4U is based in Kanpur, Uttar Pradesh. We provide solutions for businesses looking to improve their websites, customer communication, online visibility and follow-up.</p>
+            <p>Yes. Start with the service that matters most now and add others when you are ready.</p>
           </div>
         </div>
       </article>
@@ -1100,13 +1100,13 @@ get_header();
         <h3>
           <button class="faq-q w4u-pfaq-q" type="button" aria-expanded="false" aria-controls="abt-faq-answer-3">
             <span class="w4u-pfaq-num">03</span>
-            <span class="w4u-pfaq-question">Who owns my website and business data?</span>
+            <span class="w4u-pfaq-question">Can you manage my website and digital marketing together?</span>
             <span class="w4u-pfaq-orb" aria-hidden="true"><svg class="icon"><use href="#i-chevron-down"/></svg></span>
           </button>
         </h3>
         <div class="faq-a w4u-pfaq-a" id="abt-faq-answer-3" aria-hidden="true" inert>
           <div>
-            <p>Your business accounts and digital assets remain under your ownership. We focus on transparent access, documented integrations, and solutions that give you control over your website, WhatsApp Business account, email tools and connected platforms.</p>
+            <p>Yes. That is where we add the most value: one plan, one team and channels that work together.</p>
           </div>
         </div>
       </article>
@@ -1114,13 +1114,13 @@ get_header();
         <h3>
           <button class="faq-q w4u-pfaq-q" type="button" aria-expanded="false" aria-controls="abt-faq-answer-4">
             <span class="w4u-pfaq-num">04</span>
-            <span class="w4u-pfaq-question">What solutions does Build4U offer?</span>
+            <span class="w4u-pfaq-question">How do I know which service my business needs?</span>
             <span class="w4u-pfaq-orb" aria-hidden="true"><svg class="icon"><use href="#i-chevron-down"/></svg></span>
           </button>
         </h3>
         <div class="faq-a w4u-pfaq-a" id="abt-faq-answer-4" aria-hidden="true" inert>
           <div>
-            <p>Build4U offers five connected solutions: Website4U for website development, WhatsApp4U for the WhatsApp Business Platform, SEO4U for search engine optimisation, SMO4U for social media optimisation, and Marketing4U for email marketing.</p>
+            <p>Book a free consultation. We look at your goals and current presence, then recommend a starting point.</p>
           </div>
         </div>
       </article>
@@ -1128,16 +1128,87 @@ get_header();
         <h3>
           <button class="faq-q w4u-pfaq-q" type="button" aria-expanded="false" aria-controls="abt-faq-answer-5">
             <span class="w4u-pfaq-num">05</span>
-            <span class="w4u-pfaq-question">How can I get started with Build4U?</span>
+            <span class="w4u-pfaq-question">Do you work with small businesses?</span>
             <span class="w4u-pfaq-orb" aria-hidden="true"><svg class="icon"><use href="#i-chevron-down"/></svg></span>
           </button>
         </h3>
         <div class="faq-a w4u-pfaq-a" id="abt-faq-answer-5" aria-hidden="true" inert>
           <div>
-            <p>Contact our team with your business requirements, existing website details, and goals. We can review your needs and discuss suitable website, WhatsApp, search, social or email solutions.</p>
+            <p>Yes. We work with SMEs, MSMEs, startups and growing companies, and size the plan to your stage.</p>
           </div>
         </div>
       </article>
+      <article class="faq w4u-pfaq-item">
+        <h3>
+          <button class="faq-q w4u-pfaq-q" type="button" aria-expanded="false" aria-controls="abt-faq-answer-6">
+            <span class="w4u-pfaq-num">06</span>
+            <span class="w4u-pfaq-question">What information do you need before starting?</span>
+            <span class="w4u-pfaq-orb" aria-hidden="true"><svg class="icon"><use href="#i-chevron-down"/></svg></span>
+          </button>
+        </h3>
+        <div class="faq-a w4u-pfaq-a" id="abt-faq-answer-6" aria-hidden="true" inert>
+          <div>
+            <p>Your goals, target customers, existing website or social accounts if any, brand assets and key contacts.</p>
+          </div>
+        </div>
+      </article>
+      <article class="faq w4u-pfaq-item">
+        <h3>
+          <button class="faq-q w4u-pfaq-q" type="button" aria-expanded="false" aria-controls="abt-faq-answer-7">
+            <span class="w4u-pfaq-num">07</span>
+            <span class="w4u-pfaq-question">How do project timelines work?</span>
+            <span class="w4u-pfaq-orb" aria-hidden="true"><svg class="icon"><use href="#i-chevron-down"/></svg></span>
+          </button>
+        </h3>
+        <div class="faq-a w4u-pfaq-a" id="abt-faq-answer-7" aria-hidden="true" inert>
+          <div>
+            <p>We agree milestones after discovery. Timelines depend on scope and how quickly content and approvals are available.</p>
+          </div>
+        </div>
+      </article>
+      <article class="faq w4u-pfaq-item">
+        <h3>
+          <button class="faq-q w4u-pfaq-q" type="button" aria-expanded="false" aria-controls="abt-faq-answer-8">
+            <span class="w4u-pfaq-num">08</span>
+            <span class="w4u-pfaq-question">Do you provide ongoing support?</span>
+            <span class="w4u-pfaq-orb" aria-hidden="true"><svg class="icon"><use href="#i-chevron-down"/></svg></span>
+          </button>
+        </h3>
+        <div class="faq-a w4u-pfaq-a" id="abt-faq-answer-8" aria-hidden="true" inert>
+          <div>
+            <p>Yes. Maintenance, optimisation and campaign management are available as recurring services.</p>
+          </div>
+        </div>
+      </article>
+      <article class="faq w4u-pfaq-item">
+        <h3>
+          <button class="faq-q w4u-pfaq-q" type="button" aria-expanded="false" aria-controls="abt-faq-answer-9">
+            <span class="w4u-pfaq-num">09</span>
+            <span class="w4u-pfaq-question">Can existing websites be redesigned or optimised?</span>
+            <span class="w4u-pfaq-orb" aria-hidden="true"><svg class="icon"><use href="#i-chevron-down"/></svg></span>
+          </button>
+        </h3>
+        <div class="faq-a w4u-pfaq-a" id="abt-faq-answer-9" aria-hidden="true" inert>
+          <div>
+            <p>Yes. We audit what you have and recommend a redesign or targeted improvements.</p>
+          </div>
+        </div>
+      </article>
+      <article class="faq w4u-pfaq-item">
+        <h3>
+          <button class="faq-q w4u-pfaq-q" type="button" aria-expanded="false" aria-controls="abt-faq-answer-10">
+            <span class="w4u-pfaq-num">10</span>
+            <span class="w4u-pfaq-question">How can I request a proposal?</span>
+            <span class="w4u-pfaq-orb" aria-hidden="true"><svg class="icon"><use href="#i-chevron-down"/></svg></span>
+          </button>
+        </h3>
+        <div class="faq-a w4u-pfaq-a" id="abt-faq-answer-10" aria-hidden="true" inert>
+          <div>
+            <p>Use the consultation form below or message us on WhatsApp. We will reply with next steps.</p>
+          </div>
+        </div>
+      </article>
+
     </div>
   </div>
 
