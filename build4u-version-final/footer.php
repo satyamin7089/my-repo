@@ -99,6 +99,70 @@ ob_start();
     </form>
   </div>
 </div>
+<div class="b4u-plans-bg" id="build4u-plans" role="dialog" aria-modal="true" aria-labelledby="plans-title" aria-hidden="true" data-lenis-prevent="true">
+  <div class="b4u-plans" role="document">
+    <button class="b4u-plans-x" type="button" aria-label="Close plans"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"></path></svg></button>
+    <header class="b4u-plans-head">
+      <span class="b4u-plans-eyebrow">Build4U plans</span>
+      <h2 class="b4u-plans-title" id="plans-title">Flexible <span>plans</span></h2>
+      <p class="b4u-plans-sub">Every business is different, so every plan is quoted to your scope.</p>
+    </header>
+
+    <div class="b4u-plans-track" data-plans-track tabindex="0" aria-label="Plan cards — swipe or use the arrow keys">
+      <article class="b4u-plan">
+        <h3 class="b4u-plan-name">Starter</h3>
+        <p class="b4u-plan-tag">For small businesses establishing their digital presence.</p>
+        <p class="b4u-plan-price">Custom quote</p>
+        <ul class="b4u-plan-list">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12 4 4L19 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Business website or landing page</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12 4 4L19 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Google Business Profile setup</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12 4 4L19 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>WhatsApp chat button</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12 4 4L19 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Basic analytics</span></li>
+        </ul>
+        <button class="b4u-plan-cta" type="button" data-plans-quote="Starter">Get Custom Quote <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+      </article>
+      <article class="b4u-plan b4u-plan--featured">
+        <span class="b4u-plan-badge">Recommended for lead generation</span>
+        <h3 class="b4u-plan-name">Growth</h3>
+        <p class="b4u-plan-tag">For businesses actively generating and nurturing leads.</p>
+        <p class="b4u-plan-price">Custom quote</p>
+        <ul class="b4u-plan-list">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12 4 4L19 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Everything in Starter</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12 4 4L19 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Ongoing SEO</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12 4 4L19 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Social media optimisation</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12 4 4L19 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Email newsletters and nurture</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12 4 4L19 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>WhatsApp Business Platform setup</span></li>
+        </ul>
+        <button class="b4u-plan-cta" type="button" data-plans-quote="Growth">Get Custom Quote <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+      </article>
+      <article class="b4u-plan">
+        <h3 class="b4u-plan-name">Scale</h3>
+        <p class="b4u-plan-tag">For businesses needing higher automation, integrations and ongoing optimisation.</p>
+        <p class="b4u-plan-price">Custom quote</p>
+        <ul class="b4u-plan-list">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12 4 4L19 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Everything in Growth</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12 4 4L19 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>CRM and automation integrations</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12 4 4L19 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Multi-user WhatsApp workflows</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12 4 4L19 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Advanced segmentation</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12 4 4L19 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Conversion optimisation</span></li>
+        </ul>
+        <button class="b4u-plan-cta" type="button" data-plans-quote="Scale">Get Custom Quote <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+      </article>
+    </div>
+
+    <div class="b4u-plans-dots" data-plans-dots aria-hidden="true"></div>
+
+    <div class="b4u-plans-quote">
+      <h3 class="b4u-plans-quote-title">What a quote can include</h3>
+      <ul class="b4u-plans-quote-list">
+        <li><strong>One-time implementation</strong><span>Design, development, setup and integrations.</span></li>
+        <li><strong>Recurring service</strong><span>SEO, social, email campaigns, maintenance and support.</span></li>
+        <li><strong>Third-party platform</strong><span>Domain, hosting, WhatsApp/Meta messaging, email sending tools; billed by the provider.</span></li>
+        <li><strong>Optional add-ons</strong><span>Content writing, photography, paid ads management, extra integrations.</span></li>
+      </ul>
+    </div>
+  </div>
+</div>
 </div>
 <?php endif; ?>
 

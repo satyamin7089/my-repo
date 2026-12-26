@@ -78,7 +78,7 @@ ob_start();
       <nav class="nav-links" aria-label="Primary">
         <?php build4u_render_desktop_nav(); ?></nav>
       <div class="nav-actions">
-        <a href="<?php echo esc_url( home_url( '/#commandZone' ) ); ?>" class="nav-demo"><span class="pulse" aria-hidden="true"></span>Live demo</a><button type="button" class="btn btn-ghost btn-sm nav-cta-desktop">Free consultation<svg class="icon " width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button><button type="button" class="icon-btn" aria-label="Open menu" aria-expanded="false" aria-controls="build4u-drawer"><svg class="icon " width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
+        <a href="<?php echo esc_url( home_url( '/#commandZone' ) ); ?>" class="nav-demo"><span class="pulse" aria-hidden="true"></span>Live demo</a><button type="button" class="btn btn-ghost btn-sm nav-cta-desktop" data-plans-open aria-haspopup="dialog" aria-controls="build4u-plans">Free consultation<svg class="icon " width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button><button type="button" class="icon-btn" aria-label="Open menu" aria-expanded="false" aria-controls="build4u-drawer"><svg class="icon " width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
       </div>
     </div>
     <?php build4u_render_desktop_panels(); ?>
@@ -94,6 +94,7 @@ ob_start();
       <?php build4u_render_drawer_nav(); ?></nav>
     <div class="drawer-footer">
       <div class="drawer-help"><span class="drawer-help-icon"><?php echo build4u_navigation_icon( 'headset', 27 ); ?></span><span class="drawer-help-copy"><strong>Need Help?</strong><small>Our team is here to assist you.</small></span><a class="drawer-chat" href="https://wa.me/917007607191?text=Hello%2C%20I&#x27;d%20like%20to%20discuss%20digital%20services%20for%20my%20business." target="_blank" rel="noopener noreferrer" aria-label="Live Chat on WhatsApp">Live Chat <?php echo build4u_navigation_icon( 'chevron-right', 12 ); ?></a></div>
+      <button class="drawer-plans" type="button" data-plans-open aria-haspopup="dialog" aria-controls="build4u-plans"><?php echo build4u_navigation_icon( 'rocket', 16 ); ?>Free consultation</button>
       <a class="drawer-start" href="<?php echo esc_url( home_url( '/contact/' ) ); ?>"><?php echo build4u_navigation_icon( 'rocket', 18 ); ?>Get Started</a>
     </div>
   </aside>

@@ -213,10 +213,12 @@
       event.preventDefault();
       open(link);
     }));
-    $$('.nav-cta-desktop, .hero-ctas .btn, .center-cta .btn, .btn-primary').forEach((button) => {
+    $$('.hero-ctas .btn, .center-cta .btn, .btn-primary').forEach((button) => {
       if (button.closest('.modal-bg') || button.matches('a') || button.type === 'submit') return;
       button.addEventListener('click', () => open(button));
     });
+    modal._b4uOpen = open;
+    modal._b4uClose = close;
     $('form', modal)?.addEventListener('submit', (event) => {
       event.preventDefault();
       const name = $('#cname', modal)?.value.trim() || '';
@@ -226,6 +228,116 @@
       window.open('https://wa.me/917007607191?text=' + encodeURIComponent(message), '_blank', 'noopener,noreferrer');
       close();
     });
+  }
+  function initPlansModal() {
+    const bg = $('#build4u-plans');
+    if (!bg) return;
+    const track = $('[data-plans-track]', bg);
+    const dotsWrap = $('[data-plans-dots]', bg);
+    const cards = track ? $$('.b4u-plan', track) : [];
+    const contact = $('.modal-bg#contact');
+    let previousFocus = null;
+
+    const isMobile = () => window.matchMedia('(max-width: 979px)').matches;
+
+    const syncState = () => {
+      if (!track || !cards.length) return;
+      const trackBox = track.getBoundingClientRect();
+      const mid = trackBox.left + trackBox.width / 2;
+      let best = 0;
+      let bestDist = Infinity;
+      cards.forEach((card, i) => {
+        const box = card.getBoundingClientRect();
+        const dist = Math.abs(box.left + box.width / 2 - mid);
+        if (dist < bestDist) { bestDist = dist; best = i; }
+      });
+      cards.forEach((card, i) => card.classList.toggle('is-center', i === best));
+      if (dotsWrap) {
+        $$('.b4u-plans-dot', dotsWrap).forEach((dot, i) => {
+          const active = i === best;
+          dot.classList.toggle('is-active', active);
+          if (active) dot.setAttribute('aria-current', 'true');
+          else dot.removeAttribute('aria-current');
+        });
+      }
+    };
+
+    const buildDots = () => {
+      if (!dotsWrap || !cards.length || dotsWrap.childElementCount) return;
+      cards.forEach((card, i) => {
+        const dot = document.createElement('button');
+        const label = $('.b4u-plan-name', card)?.textContent.trim() || 'plan ' + (i + 1);
+        dot.type = 'button';
+        dot.className = 'b4u-plans-dot';
+        dot.setAttribute('aria-label', 'Show the ' + label + ' plan');
+        dot.addEventListener('click', () => {
+          card.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+        });
+        dotsWrap.appendChild(dot);
+      });
+    };
+
+    const open = (trigger) => {
+      previousFocus = trigger || document.activeElement;
+      buildDots();
+      bg.classList.add('open');
+      bg.setAttribute('aria-hidden', 'false');
+      bg.inert = false;
+      document.body.classList.add('modal-open');
+      requestAnimationFrame(() => {
+        if (isMobile() && track) track.scrollLeft = 0;
+        syncState();
+      });
+      $('.b4u-plans-x', bg)?.focus({ preventScroll: true });
+    };
+
+    const close = () => {
+      if (!bg.classList.contains('open')) return;
+      bg.classList.remove('open');
+      bg.setAttribute('aria-hidden', 'true');
+      bg.inert = true;
+      document.body.classList.remove('modal-open');
+      previousFocus?.focus({ preventScroll: true });
+    };
+
+    bg.inert = true;
+
+    $$('[data-plans-open]').forEach((trigger) => trigger.addEventListener('click', () => open(trigger)));
+    $('.b4u-plans-x', bg)?.addEventListener('click', close);
+    bg.addEventListener('click', (event) => { if (event.target === bg) close(); });
+    if (track) {
+      track.addEventListener('scroll', syncState, { passive: true });
+      track.addEventListener('keydown', (event) => {
+        if (!isMobile() || !cards.length) return;
+        const current = cards.findIndex((card) => card.classList.contains('is-center'));
+        const at = current < 0 ? 0 : current;
+        if (event.key === 'ArrowRight' && at < cards.length - 1) {
+          event.preventDefault();
+          cards[at + 1].scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+        } else if (event.key === 'ArrowLeft' && at > 0) {
+          event.preventDefault();
+          cards[at - 1].scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+        }
+      });
+    }
+    $$('[data-plans-quote]', bg).forEach((button) => button.addEventListener('click', () => {
+      const returnTo = previousFocus;
+      close();
+      if (contact && typeof contact._b4uOpen === 'function') contact._b4uOpen(returnTo);
+    }));
+    document.addEventListener('keydown', (event) => {
+      if (!bg.classList.contains('open')) return;
+      if (event.key === 'Escape') { event.preventDefault(); close(); return; }
+      if (event.key !== 'Tab') return;
+      const focusable = $$('button, a[href], [tabindex]:not([tabindex="-1"])', bg)
+        .filter((item) => !item.disabled);
+      if (!focusable.length) return;
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
+      else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+    });
+    window.addEventListener('resize', syncState, { passive: true });
   }
   function initIndustries() {
     $$('[data-industries]').forEach((section) => {
@@ -300,7 +412,7 @@
       sections.forEach((sec) => ro.observe(sec));
     }
   }
-  function init() { clearLegacyThemePreference(); initDesktopMenu(); initDrawer(); initFaqs(); initScrollEffects(); initStackDeckOffsets(); initModal(); initIndustries(); initContactForm(); initNewsletter(); }
+  function init() { clearLegacyThemePreference(); initDesktopMenu(); initDrawer(); initFaqs(); initScrollEffects(); initStackDeckOffsets(); initModal(); initPlansModal(); initIndustries(); initContactForm(); initNewsletter(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init, { once: true });
   else init();
 })();
