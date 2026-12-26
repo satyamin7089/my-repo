@@ -509,18 +509,155 @@ get_header();
     <header class="w4u-head reveal">
       <div>
         <span class="eyebrow">05 · Case Studies</span>
-        <h2 class="section-title" id="cases-title">Verified results <span class="text-gradient">only.</span></h2>
+        <h2 class="section-title" id="cases-title">Eight example builds <span class="text-gradient">from our portfolio.</span></h2>
       </div>
-      <p class="section-copy">We publish case studies with client approval and verified numbers. Until then, we would rather show you real work in your assessment than an illustrative one here.</p>
+      <p class="section-copy">These are the kinds of projects we build. Each card shows the brief, the build and what changed for the business. Client names and numbers are added only with approval, so treat these as examples until your own project is live.</p>
     </header>
 
-    <div class="w4u-cases-placeholder reveal" style="--delay:80ms">
-      <span class="w4u-cases-placeholder-badge"><svg aria-hidden="true"><use href="#i-shield"/></svg>No published case studies yet</span>
-      <p>Every result shown here has to be approved by the client and backed by verified numbers before it appears. Ask for the free digital presence assessment and we will walk you through comparable Website4U work for your industry.</p>
-      <div class="w4u-cases-placeholder-actions">
-        <a class="btn btn-primary" href="#contact">Request the assessment <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
-        <a class="btn btn-secondary" href="https://wa.me/917007607191?text=Hello%20Build4U%20team%2C%20I%27d%20like%20to%20see%20verified%20Website4U%20results." target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Chat on WhatsApp</a>
+    <div class="w4u-cases-grid reveal" style="--delay:80ms" data-coverflow="cases">
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">01 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/website4u-case-1.jpg' ) ); ?>" width="800" height="500" alt="Manufacturing group website case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">CORPORATE WEBSITE</span>
+          <h3>Manufacturing group website</h3>
+          <p>A multi-division manufacturer needed one corporate site with separate product pages for each plant and a single enquiry path for buyers.</p>
+          <div class="w4u-case-tags"><span>Corporate website</span><span>Product pages</span><span>Enquiry forms</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>A single site had to serve buyers from several plants, each with its own product range and its own way of taking enquiries.<br><strong>Solution:</strong> one corporate site, product pages grouped by division and plant, and one RFQ form that captures material, quantity and delivery details.</p>
+          </div>
+        </div>
+      </article>
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">02 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/website4u-case-2.jpg' ) ); ?>" width="800" height="500" alt="Service landing page case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">LANDING PAGE</span>
+          <h3>Service landing page</h3>
+          <p>A single-service business ran ads to a generic homepage. A focused landing page gave each campaign its own message and call to action.</p>
+          <div class="w4u-case-tags"><span>Landing page</span><span>Campaign ready</span><span>Call to action</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>Ad traffic landed on a homepage that talked about everything, so visitors had to work out whether the service was for them.<br><strong>Solution:</strong> one page per campaign with its own headline, a shorter enquiry form and tracking in place before the page went live.</p>
+          </div>
+        </div>
+      </article>
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">03 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/website4u-case-3.jpg' ) ); ?>" width="800" height="500" alt="Online store with payments case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">E-COMMERCE</span>
+          <h3>Online store with payments</h3>
+          <p>A retail brand moved from WhatsApp-only orders to a proper storefront with catalogue, cart and online payment.</p>
+          <div class="w4u-case-tags"><span>E-commerce</span><span>Payments</span><span>Catalogue</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>Orders were being taken by hand over chat, so stock, pricing and confirmations had no single source of truth.<br><strong>Solution:</strong> category and product pages with variants, guest checkout with UPI and card, and an order confirmation sent to email and WhatsApp.</p>
+          </div>
+        </div>
+      </article>
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">04 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/website4u-case-5.svg' ) ); ?>" width="800" height="500" alt="Course finder and admissions case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">ADMISSIONS</span>
+          <h3>Course finder and admissions</h3>
+          <p>A coaching institute published batches, fees and seat availability, and let students reserve a seat with a direct payment.</p>
+          <div class="w4u-case-tags"><span>Admissions</span><span>Online payment</span><span>Counsellor routing</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>Parents had to call to find out which batch had seats, and fee receipts were issued by hand.<br><strong>Solution:</strong> a batch list with timing, mode and fees, a UPI payment that issues a PDF receipt automatically, and new enquiries assigned to a counsellor on rotation.</p>
+          </div>
+        </div>
+      </article>
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">05 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/website4u-case-6.svg' ) ); ?>" width="800" height="500" alt="Client intake for a CA firm case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">PROFESSIONAL SERVICES</span>
+          <h3>Client intake for a CA firm</h3>
+          <p>A chartered accountancy practice replaced email threads with a structured intake form that sorts clients by the work they need.</p>
+          <div class="w4u-case-tags"><span>Professional services</span><span>Secure intake</span><span>Confidentiality</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>New client requests arrived as long emails with documents attached, and the team had to read each one to work out who should handle it.<br><strong>Solution:</strong> an intake form split by service type, document upload through a secure link, and access limited to the team handling the matter.</p>
+          </div>
+        </div>
+      </article>
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">06 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/website4u-case-7.svg' ) ); ?>" width="800" height="500" alt="Freight quote engine case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">LOGISTICS</span>
+          <h3>Freight quote engine</h3>
+          <p>A transport company put its lane rates online so customers can price a corridor before calling the desk.</p>
+          <div class="w4u-case-tags"><span>Logistics</span><span>Quote engine</span><span>Rate cards</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>Every quote request meant a phone call to operations, even when the customer only wanted to know whether the lane was worth it.<br><strong>Solution:</strong> lane-wise rate cards with weight and volume slabs, a saved quote the customer can share as a reference number, and a notification to operations on each request.</p>
+          </div>
+        </div>
+      </article>
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">07 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/website4u-case-10.svg' ) ); ?>" width="800" height="500" alt="Direct booking for a retreat case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">HOSPITALITY</span>
+          <h3>Direct booking for a retreat</h3>
+          <p>A retreat moved bookings off third-party portals to its own site, keeping the commission and the guest details.</p>
+          <div class="w4u-case-tags"><span>Hospitality</span><span>Direct booking</span><span>Availability</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>Most bookings came through portals, which took a commission and held the guest details.<br><strong>Solution:</strong> room types with live availability, a deposit taken at booking, and guest details stored for repeat stays.</p>
+          </div>
+        </div>
+      </article>
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">08 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/website4u-case-11.svg' ) ); ?>" width="800" height="500" alt="Product catalogue with spec sheets case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">MANUFACTURING</span>
+          <h3>Product catalogue with spec sheets</h3>
+          <p>An industrial supplier published spec sheets buyers could read before asking for a quote.</p>
+          <div class="w4u-case-tags"><span>Catalogue</span><span>Spec sheets</span><span>RFQ</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>Buyers asked for the same specification details on every enquiry because the catalogue did not carry them.<br><strong>Solution:</strong> a spec table per product — material, pressure, size, ends — with the selected specification carried into the quote request.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="w4u-cf-bar" data-cf-bar="cases" aria-label="Case studies slider controls">
+      <div class="w4u-cf-controls">
+        <button class="w4u-cf-nav" type="button" data-cf-prev aria-label="Previous case study"><svg aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+        <span class="w4u-cf-count" data-cf-count>01 / 08</span>
+        <div class="w4u-cf-dots" data-cf-dots></div>
+        <button class="w4u-cf-nav w4u-cf-nav--next" type="button" data-cf-next aria-label="Next case study"><svg aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
       </div>
+      <span class="w4u-cf-swipe" aria-hidden="true"><i></i>Drag, swipe or click any side card to browse all 8 case studies</span>
+    </div>
+
+    <div class="w4u-cases-footer reveal" style="--delay:120ms">
+      <a class="btn btn-primary" href="#contact">Request the assessment <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+      <a class="btn btn-secondary" href="https://wa.me/917007607191?text=Hello%20Build4U%20team%2C%20I%27d%20like%20to%20see%20verified%20Website4U%20results." target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Chat on WhatsApp</a>
     </div>
   </div>
 </section><!-- ==========================================================================

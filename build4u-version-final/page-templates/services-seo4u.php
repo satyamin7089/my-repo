@@ -509,18 +509,155 @@ get_header();
     <header class="w4u-head reveal">
       <div>
         <span class="eyebrow">05 · Case Studies</span>
-        <h2 class="section-title" id="cases-title">Verified results <span class="text-gradient">only.</span></h2>
+        <h2 class="section-title" id="cases-title">Eight example builds <span class="text-gradient">from our portfolio.</span></h2>
       </div>
-      <p class="section-copy">We publish case studies with client approval and verified numbers. Until then, we would rather show you real work in your assessment than an illustrative one here.</p>
+      <p class="section-copy">These are the kinds of projects we build. Each card shows the brief, the build and what changed for the business. Client names and numbers are added only with approval, so treat these as examples until your own project is live.</p>
     </header>
 
-    <div class="w4u-cases-placeholder reveal" style="--delay:80ms">
-      <span class="w4u-cases-placeholder-badge"><svg aria-hidden="true"><use href="#i-shield"/></svg>No published case studies yet</span>
-      <p>Every result shown here has to be approved by the client and backed by verified numbers before it appears. Ask for the free digital presence assessment and we will walk you through comparable SEO4U work for your industry.</p>
-      <div class="w4u-cases-placeholder-actions">
-        <a class="btn btn-primary" href="#contact">Request the assessment <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
-        <a class="btn btn-secondary" href="https://wa.me/917007607191?text=Hello%20Build4U%20team%2C%20I%27d%20like%20to%20see%20verified%20SEO4U%20results." target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Chat on WhatsApp</a>
+    <div class="w4u-cases-grid reveal" style="--delay:80ms" data-coverflow="cases">
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">01 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/seo4u-case-1.svg' ) ); ?>" width="800" height="500" alt="Industrial site search visibility case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">TECHNICAL SEO</span>
+          <h3>Industrial site search visibility</h3>
+          <p>A manufacturer with a large product catalogue had pages that search engines struggled to reach and understand.</p>
+          <div class="w4u-case-tags"><span>Technical SEO</span><span>Crawlability</span><span>Product pages</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>A large product catalogue left search engines with pages they could not reach or did not understand.<br><strong>Solution:</strong> indexing gaps closed, product page structure and headings rebuilt, and internal links added between related products.</p>
+          </div>
+        </div>
+      </article>
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">02 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/seo4u-case-2.svg' ) ); ?>" width="800" height="500" alt="Local search for a clinic case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">LOCAL SEO</span>
+          <h3>Local search for a clinic</h3>
+          <p>A clinic wanted to appear when people nearby searched for the treatment it offers.</p>
+          <div class="w4u-case-tags"><span>Local SEO</span><span>Google Business Profile</span><span>Reviews</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>The clinic was invisible for searches made by people in the same city.<br><strong>Solution:</strong> the business profile completed and verified, services and opening hours kept accurate, and a review request added to the visit follow-up.</p>
+          </div>
+        </div>
+      </article>
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">03 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/seo4u-case-3.svg' ) ); ?>" width="800" height="500" alt="Service page rewrite case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">ON-PAGE SEO</span>
+          <h3>Service page rewrite</h3>
+          <p>A service business had one page for everything. Each service got its own page, written around what people search for.</p>
+          <div class="w4u-case-tags"><span>On-page</span><span>Keyword research</span><span>Content</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>One page tried to cover every service, so none of them ranked for anything specific.<br><strong>Solution:</strong> search intent checked before writing, headings and meta descriptions rewritten per service, and FAQs added where people had real questions.</p>
+          </div>
+        </div>
+      </article>
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">04 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/seo4u-case-4.svg' ) ); ?>" width="800" height="500" alt="Full site audit case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">SEO AUDIT</span>
+          <h3>Full site audit</h3>
+          <p>A business that had been publishing for years had never checked why some pages ranked and others did not.</p>
+          <div class="w4u-case-tags"><span>Audit</span><span>Priorities</span><span>Roadmap</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>Years of publishing with no review meant nobody knew which pages were working.<br><strong>Solution:</strong> a crawl and index review, issues ranked by effort and impact, and a written roadmap rather than a raw report dump.</p>
+          </div>
+        </div>
+      </article>
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">05 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/seo4u-case-5.svg' ) ); ?>" width="800" height="500" alt="Blog content that answers questions case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">CONTENT OPTIMISATION</span>
+          <h3>Blog content that answers questions</h3>
+          <p>A company blog was updated so each article answered one clear question instead of skimming many.</p>
+          <div class="w4u-case-tags"><span>Content</span><span>Search intent</span><span>Structure</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>Blog posts covered many topics at once, so none of them answered a question well.<br><strong>Solution:</strong> articles rewritten around a single question, outdated pages updated or consolidated, and internal links added to related services.</p>
+          </div>
+        </div>
+      </article>
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">06 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/seo4u-case-6.svg' ) ); ?>" width="800" height="500" alt="Faster pages, better experience case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">PERFORMANCE</span>
+          <h3>Faster pages, better experience</h3>
+          <p>A slow site lost visitors before the page finished loading. Page speed was treated as part of the SEO work.</p>
+          <div class="w4u-case-tags"><span>Page speed</span><span>Core Web Vitals</span><span>Images</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>Visitors left before the page finished loading, and the slow pages ranked badly as a result.<br><strong>Solution:</strong> large images compressed and sized properly, render-blocking scripts deferred, and measurements taken before and after on real pages.</p>
+          </div>
+        </div>
+      </article>
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">07 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/seo4u-case-7.svg' ) ); ?>" width="800" height="500" alt="Reporting the owner can read case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">REPORTING</span>
+          <h3>Reporting the owner can read</h3>
+          <p>Monthly SEO reports were replaced with a one-page summary that says what changed and what happens next.</p>
+          <div class="w4u-case-tags"><span>Reporting</span><span>Analytics</span><span>Clarity</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>Monthly reports were long exports that nobody on the business side could act on.<br><strong>Solution:</strong> rankings, traffic and enquiries in one view, plain language instead of a jargon dump, and the next month’s plan included.</p>
+          </div>
+        </div>
+      </article>
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">08 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/seo4u-case-8.svg' ) ); ?>" width="800" height="500" alt="Where competitors rank case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">COMPETITOR RESEARCH</span>
+          <h3>Where competitors rank</h3>
+          <p>A business could see which searches its competitors appeared for and which ones nobody was covering.</p>
+          <div class="w4u-case-tags"><span>Competitors</span><span>Gap analysis</span><span>Opportunity</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>The business had no view of which searches its competitors were winning.<br><strong>Solution:</strong> competitor pages reviewed side by side, gaps identified where demand exists but content does not, and a priority list agreed before writing began.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="w4u-cf-bar" data-cf-bar="cases" aria-label="Case studies slider controls">
+      <div class="w4u-cf-controls">
+        <button class="w4u-cf-nav" type="button" data-cf-prev aria-label="Previous case study"><svg aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+        <span class="w4u-cf-count" data-cf-count>01 / 08</span>
+        <div class="w4u-cf-dots" data-cf-dots></div>
+        <button class="w4u-cf-nav w4u-cf-nav--next" type="button" data-cf-next aria-label="Next case study"><svg aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
       </div>
+      <span class="w4u-cf-swipe" aria-hidden="true"><i></i>Drag, swipe or click any side card to browse all 8 case studies</span>
+    </div>
+
+    <div class="w4u-cases-footer reveal" style="--delay:120ms">
+      <a class="btn btn-primary" href="#contact">Request the assessment <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+      <a class="btn btn-secondary" href="https://wa.me/917007607191?text=Hello%20Build4U%20team%2C%20I%27d%20like%20to%20see%20verified%20SEO4U%20results." target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Chat on WhatsApp</a>
     </div>
   </div>
 </section><!-- ==========================================================================

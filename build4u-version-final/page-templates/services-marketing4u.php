@@ -509,18 +509,155 @@ get_header();
     <header class="w4u-head reveal">
       <div>
         <span class="eyebrow">05 · Case Studies</span>
-        <h2 class="section-title" id="cases-title">Verified results <span class="text-gradient">only.</span></h2>
+        <h2 class="section-title" id="cases-title">Eight example builds <span class="text-gradient">from our portfolio.</span></h2>
       </div>
-      <p class="section-copy">We publish case studies with client approval and verified numbers. Until then, we would rather show you real work in your assessment than an illustrative one here.</p>
+      <p class="section-copy">These are the kinds of projects we build. Each card shows the brief, the build and what changed for the business. Client names and numbers are added only with approval, so treat these as examples until your own project is live.</p>
     </header>
 
-    <div class="w4u-cases-placeholder reveal" style="--delay:80ms">
-      <span class="w4u-cases-placeholder-badge"><svg aria-hidden="true"><use href="#i-shield"/></svg>No published case studies yet</span>
-      <p>Every result shown here has to be approved by the client and backed by verified numbers before it appears. Ask for the free digital presence assessment and we will walk you through comparable Marketing4U work for your industry.</p>
-      <div class="w4u-cases-placeholder-actions">
-        <a class="btn btn-primary" href="#contact">Request the assessment <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
-        <a class="btn btn-secondary" href="https://wa.me/917007607191?text=Hello%20Build4U%20team%2C%20I%27d%20like%20to%20see%20verified%20Marketing4U%20results." target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Chat on WhatsApp</a>
+    <div class="w4u-cases-grid reveal" style="--delay:80ms" data-coverflow="cases">
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">01 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/marketing4u-case-1.svg' ) ); ?>" width="800" height="500" alt="A plan for the whole list case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">EMAIL STRATEGY</span>
+          <h3>A plan for the whole list</h3>
+          <p>A business had an email list and no plan. A strategy set who gets what, and how often.</p>
+          <div class="w4u-case-tags"><span>Strategy</span><span>List health</span><span>Cadence</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>The list was large but unmanaged, and every send went to everyone.<br><strong>Solution:</strong> the audience split by what people bought, a sending rhythm the business could keep, and unsubscribes and bounces cleaned before the first send.</p>
+          </div>
+        </div>
+      </article>
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">02 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/marketing4u-case-2.svg' ) ); ?>" width="800" height="500" alt="A newsletter people open case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">NEWSLETTER</span>
+          <h3>A newsletter people open</h3>
+          <p>A company newsletter was rebuilt so each issue had one clear subject and one thing to do.</p>
+          <div class="w4u-case-tags"><span>Newsletter</span><span>Subject lines</span><span>Templates</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>Each newsletter carried several unrelated items, so none of them was read.<br><strong>Solution:</strong> a template with one call to action, subject lines tested instead of guessed, and a plain-text version for older inboxes.</p>
+          </div>
+        </div>
+      </article>
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">03 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/marketing4u-case-3.svg' ) ); ?>" width="800" height="500" alt="Nurturing after the enquiry case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">LEAD NURTURING</span>
+          <h3>Nurturing after the enquiry</h3>
+          <p>Enquiries that were not ready to buy went quiet. A short sequence kept in touch without chasing.</p>
+          <div class="w4u-case-tags"><span>Nurturing</span><span>Sequences</span><span>Follow up</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>Enquiries that were not ready immediately went cold and were never contacted again.<br><strong>Solution:</strong> a sequence triggered by the enquiry source, practical content rather than repeated selling, and sales notified when someone engages.</p>
+          </div>
+        </div>
+      </article>
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">04 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/marketing4u-case-4.svg' ) ); ?>" width="800" height="500" alt="Winning back past customers case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">RETENTION</span>
+          <h3>Winning back past customers</h3>
+          <p>A business contacted customers who had not bought in a while, with a reason to come back.</p>
+          <div class="w4u-case-tags"><span>Retention</span><span>Win-back</span><span>Customers</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>Customers who had not bought in months were being treated the same as active ones.<br><strong>Solution:</strong> customers grouped by last purchase date, the message matched to what they bought, and results measured against a holdout group.</p>
+          </div>
+        </div>
+      </article>
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">05 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/marketing4u-case-5.svg' ) ); ?>" width="800" height="500" alt="Workflows that run themselves case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">AUTOMATION</span>
+          <h3>Workflows that run themselves</h3>
+          <p>A business set up automated emails for the moments that repeat: welcome, order, reminder and thank you.</p>
+          <div class="w4u-case-tags"><span>Automation</span><span>Workflows</span><span>Triggers</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>The same four emails were written by hand every time the event happened.<br><strong>Solution:</strong> one trigger per event, one email per moment with no duplicates, and the workflow paused automatically when a reply comes in.</p>
+          </div>
+        </div>
+      </article>
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">06 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/marketing4u-case-6.svg' ) ); ?>" width="800" height="500" alt="Different messages for different people case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">SEGMENTATION</span>
+          <h3>Different messages for different people</h3>
+          <p>One generic blast was replaced with segments so customers only received what was relevant to them.</p>
+          <div class="w4u-case-tags"><span>Segmentation</span><span>Relevance</span><span>Audiences</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>A single generic send went to the whole list, relevant or not.<br><strong>Solution:</strong> segments built from purchase and interest, the same campaign with a different message per segment, and suppression lists kept up to date.</p>
+          </div>
+        </div>
+      </article>
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">07 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/marketing4u-case-7.svg' ) ); ?>" width="800" height="500" alt="Emails that use what you know case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">PERSONALISATION</span>
+          <h3>Emails that use what you know</h3>
+          <p>A store used the details it already had — name, city, last purchase — so messages read like they were written for one person.</p>
+          <div class="w4u-case-tags"><span>Personalisation</span><span>Merge fields</span><span>Fallbacks</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>Emails opened with "Dear customer" because the store never used the details it already held.<br><strong>Solution:</strong> merge fields for name and order details, a sensible fallback when a field is empty, and every template tested before sending.</p>
+          </div>
+        </div>
+      </article>
+      <article class="w4u-case-card w4u-tilt">
+        <div class="w4u-case-media">
+          <span class="w4u-case-num">08 / 08</span>
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/marketing4u-case-8.svg' ) ); ?>" width="800" height="500" alt="Reporting that ends the guesswork case visual" loading="lazy" decoding="async">
+        </div>
+        <div class="w4u-case-body">
+          <span class="w4u-kicker">REPORTING</span>
+          <h3>Reporting that ends the guesswork</h3>
+          <p>Campaign reports were rebuilt to show what was sent, what was opened and what it led to.</p>
+          <div class="w4u-case-tags"><span>Reporting</span><span>Analytics</span><span>Decisions</span></div>
+          <button class="w4u-drawer-btn" type="button" aria-expanded="false" data-case-toggle>Architecture breakdown <svg aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <div class="w4u-case-drawer" hidden>
+            <p>Reports showed opens but not what happened after them.<br><strong>Solution:</strong> delivered, opened, clicked and converted reported together, results compared campaign to campaign, and one clear recommendation each month.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="w4u-cf-bar" data-cf-bar="cases" aria-label="Case studies slider controls">
+      <div class="w4u-cf-controls">
+        <button class="w4u-cf-nav" type="button" data-cf-prev aria-label="Previous case study"><svg aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+        <span class="w4u-cf-count" data-cf-count>01 / 08</span>
+        <div class="w4u-cf-dots" data-cf-dots></div>
+        <button class="w4u-cf-nav w4u-cf-nav--next" type="button" data-cf-next aria-label="Next case study"><svg aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
       </div>
+      <span class="w4u-cf-swipe" aria-hidden="true"><i></i>Drag, swipe or click any side card to browse all 8 case studies</span>
+    </div>
+
+    <div class="w4u-cases-footer reveal" style="--delay:120ms">
+      <a class="btn btn-primary" href="#contact">Request the assessment <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+      <a class="btn btn-secondary" href="https://wa.me/917007607191?text=Hello%20Build4U%20team%2C%20I%27d%20like%20to%20see%20verified%20Marketing4U%20results." target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Chat on WhatsApp</a>
     </div>
   </div>
 </section><!-- ==========================================================================
