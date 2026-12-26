@@ -29,7 +29,7 @@ $build4u_desc  = build4u_seo_description( $build4u_data );
 <meta charset="<?php bloginfo( 'charset' ); ?>">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="color-scheme" content="light">
-<link rel="icon" type="image/png" href="<?php echo esc_url( build4u_theme_asset_url( 'assets/brand/icon.png' ) ); ?>">
+<link rel="icon" type="image/webp" href="<?php echo esc_url( home_url( '/wp-content/uploads/2026/12/build4u-site-icon-v2.webp' ) ); ?>">
 
 <title><?php echo esc_html( $build4u_title ); ?></title>
 <?php if ( '' !== $build4u_desc ) : ?>

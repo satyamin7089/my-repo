@@ -937,27 +937,38 @@ html.rd .b4u-plans-quote-list span {
   html.rd .b4u-plans-bg { padding: 12px; }
   html.rd .b4u-plans { padding: 28px 0 26px; max-height: 92dvh; }
   html.rd .b4u-plans-x { top: 12px; right: 12px; width: 36px; height: 36px; }
-  html.rd .b4u-plans-head { padding: 0 20px; margin-bottom: 22px; }
-  html.rd .b4u-plans-sub { font-size: 14px; }
 
+  /* On a phone the headline and the line under it are dropped; the popup keeps
+     just the "Build4U plans" label so the cards start higher up the screen. */
+  html.rd .b4u-plans-head { padding: 0 20px; margin-bottom: 18px; }
+  html.rd .b4u-plans-title,
+  html.rd .b4u-plans-sub { display: none; }
+  html.rd .b4u-plans-eyebrow { margin-bottom: 0; }
+
+  /* Cover flow. The centred card is 95% of the track, so the 5% left over is
+     where the neighbouring cards peek in. The padding is capped at (100% - 480px)
+     / 2 so a card never grows past 480px on a wide tablet - the cap still leaves
+     the card centred, it just widens the peek instead of the card. */
   html.rd .b4u-plans-track {
     display: flex;
-    gap: 14px;
+    gap: 0;
     align-items: stretch;
     overflow-x: auto;
     overscroll-behavior-x: contain;
     scroll-snap-type: x mandatory;
-    scroll-padding-inline: 11%;
-    padding: 6px 11% 10px;
+    scroll-padding-inline: max(2.5%, calc((100% - 480px) / 2));
+    padding: 6px max(2.5%, calc((100% - 480px) / 2)) 10px;
     -webkit-overflow-scrolling: touch;
     scrollbar-width: none;
   }
   html.rd .b4u-plans-track::-webkit-scrollbar { display: none; }
   html.rd .b4u-plan {
-    flex: 0 0 min(78%, 330px);
+    flex: 0 0 min(100%, 480px);
     scroll-snap-align: center;
-    transform: scale(.93);
-    opacity: .55;
+    /* kept shallow: a deeper scale would shrink the card away from the 2.5%
+       peek and leave the neighbouring cards invisible */
+    transform: scale(.98);
+    opacity: .6;
     box-shadow: 0 14px 30px -22px rgba(11, 22, 38, .35);
   }
   html.rd .b4u-plan.is-center {
@@ -975,8 +986,7 @@ html.rd .b4u-plans-quote-list span {
 @media (max-width: 560px) {
   html.rd .b4u-plans { padding: 26px 0 22px; }
   html.rd .b4u-plans-head { padding: 0 16px; }
-  html.rd .b4u-plans-track { padding-inline: 9%; scroll-padding-inline: 9%; }
-  html.rd .b4u-plan { flex-basis: min(82%, 320px); padding: 22px 20px 20px; }
+  html.rd .b4u-plan { padding: 22px 20px 20px; }
   html.rd .b4u-plan-name { font-size: 20px; }
   html.rd .b4u-plans-quote { margin-inline: 16px; }
 }
